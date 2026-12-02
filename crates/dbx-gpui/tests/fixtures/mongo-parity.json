@@ -1,0 +1,6678 @@
+{
+  "generatedBy": "scripts/gpui/mongo-parity.mjs",
+  "gridRows": [
+    {
+      "columnTypes": [
+        "number",
+        "number",
+        "number",
+        "number"
+      ],
+      "columns": [
+        "_id",
+        "a",
+        "b",
+        "c"
+      ],
+      "documents": [
+        "{\"a\":1,\"_id\":1}",
+        "{\"b\":2,\"a\":3,\"c\":4}"
+      ],
+      "name": "id first then first seen",
+      "previousColumns": [],
+      "rows": [
+        [
+          1,
+          1,
+          "",
+          ""
+        ],
+        [
+          "",
+          3,
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "columnTypes": [
+        "number",
+        "",
+        ""
+      ],
+      "columns": [
+        "_id",
+        "a",
+        "b"
+      ],
+      "documents": [
+        "{\"_id\":1,\"a\":null}",
+        "{\"_id\":2,\"b\":\"x\"}"
+      ],
+      "name": "a missing field is blank and an explicit null is the sentinel",
+      "previousColumns": [],
+      "rows": [
+        [
+          1,
+          "\u0000dbx:mongo-document-grid:null",
+          ""
+        ],
+        [
+          2,
+          "",
+          "x"
+        ]
+      ]
+    },
+    {
+      "columnTypes": [
+        "number",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "columns": [
+        "_id",
+        "o",
+        "l",
+        "e",
+        "n"
+      ],
+      "documents": [
+        "{\"_id\":1,\"o\":{\"x\":1,\"y\":[1,\"z\"]},\"l\":[1,2],\"e\":{},\"n\":[]}"
+      ],
+      "name": "object and array cells are compact JSON",
+      "previousColumns": [],
+      "rows": [
+        [
+          1,
+          "{\"x\":1,\"y\":[1,\"z\"]}",
+          "[1,2]",
+          "{}",
+          "[]"
+        ]
+      ]
+    },
+    {
+      "columnTypes": [
+        ""
+      ],
+      "columns": [
+        "_id"
+      ],
+      "documents": [
+        "{\"_id\":{\"$oid\":\"507f1f77bcf86cd799439011\"}}",
+        "{\"_id\":\"plain\"}",
+        "{\"_id\":7}",
+        "{\"_id\":{\"$numberLong\":\"5\"}}",
+        "{\"_id\":{\"k\":1}}",
+        "{\"_id\":null}",
+        "{\"_id\":true}"
+      ],
+      "name": "id forms",
+      "previousColumns": [],
+      "rows": [
+        [
+          "507f1f77bcf86cd799439011"
+        ],
+        [
+          "plain"
+        ],
+        [
+          7
+        ],
+        [
+          "NumberLong(\"5\")"
+        ],
+        [
+          "{\"k\":1}"
+        ],
+        [
+          "\u0000dbx:mongo-document-grid:null"
+        ],
+        [
+          true
+        ]
+      ]
+    },
+    {
+      "columnTypes": [
+        "number",
+        "int64",
+        "",
+        "int32",
+        "double"
+      ],
+      "columns": [
+        "_id",
+        "n",
+        "d",
+        "i",
+        "f"
+      ],
+      "documents": [
+        "{\"_id\":1,\"n\":{\"$numberLong\":\"5\"},\"d\":{\"$date\":\"2024-01-01T00:00:00Z\"},\"i\":{\"$numberInt\":\"3\"},\"f\":{\"$numberDouble\":\"1.5\"}}"
+      ],
+      "name": "number long and extended cells",
+      "previousColumns": [],
+      "rows": [
+        [
+          1,
+          "NumberLong(\"5\")",
+          "{\"$date\":\"2024-01-01T00:00:00Z\"}",
+          "{\"$numberInt\":\"3\"}",
+          "{\"$numberDouble\":\"1.5\"}"
+        ]
+      ]
+    },
+    {
+      "columnTypes": [
+        "number",
+        "",
+        ""
+      ],
+      "columns": [
+        "_id",
+        "s",
+        "t"
+      ],
+      "documents": [
+        "{\"_id\":1,\"s\":\"\\u0000dbx:mongo-document-grid:null\",\"t\":\"NULL\"}"
+      ],
+      "name": "reserved strings are escaped",
+      "previousColumns": [],
+      "rows": [
+        [
+          1,
+          "\u0000dbx:mongo-document-grid:string:\u0000dbx:mongo-document-grid:null",
+          "NULL"
+        ]
+      ]
+    },
+    {
+      "columnTypes": [
+        "number",
+        "",
+        "number",
+        "number",
+        "",
+        "number"
+      ],
+      "columns": [
+        "_id",
+        "b",
+        "n",
+        "f",
+        "s",
+        "z"
+      ],
+      "documents": [
+        "{\"_id\":1,\"b\":true,\"n\":-3,\"f\":2.5,\"s\":\"text\",\"z\":0}"
+      ],
+      "name": "scalars",
+      "previousColumns": [],
+      "rows": [
+        [
+          1,
+          true,
+          -3,
+          2.5,
+          "text",
+          0
+        ]
+      ]
+    },
+    {
+      "columnTypes": [
+        "number",
+        "number",
+        "int64",
+        ""
+      ],
+      "columns": [
+        "_id",
+        "a",
+        "b",
+        "c"
+      ],
+      "documents": [
+        "{\"_id\":1,\"a\":1,\"b\":{\"$numberLong\":\"2\"},\"c\":\"x\"}",
+        "{\"_id\":2,\"a\":{\"$numberLong\":\"3\"},\"b\":{\"$numberLong\":\"4\"},\"c\":null}"
+      ],
+      "name": "numeric column types",
+      "previousColumns": [],
+      "rows": [
+        [
+          1,
+          1,
+          "NumberLong(\"2\")",
+          "x"
+        ],
+        [
+          2,
+          "NumberLong(\"3\")",
+          "NumberLong(\"4\")",
+          "\u0000dbx:mongo-document-grid:null"
+        ]
+      ]
+    },
+    {
+      "columnTypes": [
+        ""
+      ],
+      "columns": [
+        "_id"
+      ],
+      "documents": [],
+      "name": "never loaded and empty",
+      "previousColumns": [],
+      "rows": []
+    },
+    {
+      "columnTypes": null,
+      "columns": [
+        "_id",
+        "a",
+        "b"
+      ],
+      "documents": [],
+      "name": "empty keeps the established columns",
+      "previousColumns": [
+        "_id",
+        "a",
+        "b"
+      ],
+      "rows": []
+    },
+    {
+      "columnTypes": null,
+      "columns": [
+        "_id",
+        "name",
+        "age"
+      ],
+      "documents": [],
+      "name": "emptied collection keeps real columns",
+      "previousColumns": [
+        "_id",
+        "name",
+        "age"
+      ],
+      "rows": []
+    },
+    {
+      "columnTypes": [
+        "number",
+        "number",
+        "number"
+      ],
+      "columns": [
+        "_id",
+        "名",
+        "a b"
+      ],
+      "documents": [
+        "{\"_id\":1,\"名\":1,\"a b\":2}"
+      ],
+      "name": "unicode and spaced keys",
+      "previousColumns": [],
+      "rows": [
+        [
+          1,
+          1,
+          2
+        ]
+      ]
+    }
+  ],
+  "knownDivergences": {
+    "provider": [
+      {
+        "name": "preview c {\"a\":9007199254740993} undefined",
+        "reason": "Vue's JSON.parse rounds the integer in the preview; the Rust preview prints the integer literal."
+      }
+    ],
+    "queryInput": [
+      {
+        "input": "{\"a\":1e400}",
+        "reason": "Vue's JSON.parse reads 1e400 as Infinity and JSON.stringify writes null; the strict-JSON fallback keeps the literal 1e400 (json5 rejects it as too large) and the backend refuses it."
+      },
+      {
+        "input": "{\"a\":Infinity}",
+        "reason": "json5 reads Infinity (and NaN) as a number that serde_json stores as null; Vue's normaliser leaves it and JSON.parse rejects the text."
+      },
+      {
+        "input": "{\"a\":NaN}",
+        "reason": "json5 reads NaN as a number that serde_json stores as null; Vue's JSON.parse rejects the text."
+      },
+      {
+        "input": "{a:0x10}",
+        "reason": "json5 reads hexadecimal integers (16); Vue's normaliser leaves the text and JSON.parse rejects it."
+      },
+      {
+        "input": "{\"a\":+1}",
+        "reason": "json5 allows a leading plus sign; JSON.parse rejects it."
+      },
+      {
+        "input": "{\"a\": .5}",
+        "reason": "json5 allows a number starting with a dot; JSON.parse rejects it."
+      },
+      {
+        "input": "{\"a\":1.}",
+        "reason": "json5 allows a trailing dot after the integer part; JSON.parse rejects it."
+      },
+      {
+        "input": "sort:{'a':1}",
+        "reason": "The sort text goes through Vue's quoteUnquotedObjectKeys, which does not read single-quoted keys; the Rust sort uses the same json5 normaliser as the filter."
+      }
+    ],
+    "values": [
+      {
+        "name": "parse \"{\\\"a\\\":9007199254740993}\"",
+        "reason": "Vue's JSON.parse rounds the integer to 9007199254740992; the Rust parse keeps the literal."
+      }
+    ]
+  },
+  "provider": [
+    {
+      "args": {
+        "total": 5,
+        "totalIsExact": true
+      },
+      "fn": "documentsLabel",
+      "name": "label 5 true",
+      "result": "mongo.documents:5"
+    },
+    {
+      "args": {
+        "total": 5,
+        "totalIsExact": false
+      },
+      "fn": "documentsLabel",
+      "name": "label 5 false",
+      "result": "≈mongo.documents:5"
+    },
+    {
+      "args": {
+        "total": 0,
+        "totalIsExact": true
+      },
+      "fn": "documentsLabel",
+      "name": "label 0 true",
+      "result": "mongo.documents:0"
+    },
+    {
+      "args": {
+        "total": 0,
+        "totalIsExact": false
+      },
+      "fn": "documentsLabel",
+      "name": "label 0 false",
+      "result": "≈mongo.documents:0"
+    },
+    {
+      "args": {
+        "total": 10000000,
+        "totalIsExact": false
+      },
+      "fn": "documentsLabel",
+      "name": "label 10000000 false",
+      "result": "≈mongo.documents:10000000"
+    },
+    {
+      "args": {
+        "total": 1234567,
+        "totalIsExact": true
+      },
+      "fn": "documentsLabel",
+      "name": "label 1234567 true",
+      "result": "mongo.documents:1234567"
+    },
+    {
+      "args": {
+        "collection": "users",
+        "limit": 100,
+        "skip": 0
+      },
+      "fn": "queryPreview",
+      "name": "preview users undefined undefined",
+      "result": "db.getCollection(\"users\").find({}).skip(0).limit(100)"
+    },
+    {
+      "args": {
+        "collection": "users",
+        "filterJson": "",
+        "limit": 100,
+        "skip": 0,
+        "sortJson": ""
+      },
+      "fn": "queryPreview",
+      "name": "preview users  ",
+      "result": "db.getCollection(\"users\").find({}).skip(0).limit(100)"
+    },
+    {
+      "args": {
+        "collection": "users",
+        "filterJson": "{}",
+        "limit": 50,
+        "skip": 20,
+        "sortJson": "  "
+      },
+      "fn": "queryPreview",
+      "name": "preview users {}   ",
+      "result": "db.getCollection(\"users\").find({}).skip(20).limit(50)"
+    },
+    {
+      "args": {
+        "collection": "us\"ers",
+        "filterJson": "{\"a\":1}",
+        "limit": 50,
+        "skip": 20,
+        "sortJson": "{\"a\":-1}"
+      },
+      "fn": "queryPreview",
+      "name": "preview us\"ers {\"a\":1} {\"a\":-1}",
+      "result": "db.getCollection(\"us\\\"ers\").find({\"a\":1}).sort({\"a\":-1}).skip(20).limit(50)"
+    },
+    {
+      "args": {
+        "collection": "c",
+        "filterJson": "{\"_id\":{\"$oid\":\"507f1f77bcf86cd799439011\"}}",
+        "limit": 10,
+        "skip": 0
+      },
+      "fn": "queryPreview",
+      "name": "preview c {\"_id\":{\"$oid\":\"507f1f77bcf86cd799439011\"}} undefined",
+      "result": "db.getCollection(\"c\").find({\"_id\":ObjectId(\"507f1f77bcf86cd799439011\")}).skip(0).limit(10)"
+    },
+    {
+      "args": {
+        "collection": "c",
+        "filterJson": "{\"d\":{\"$date\":\"2024-01-01T00:00:00Z\"}}",
+        "limit": 10,
+        "skip": 0,
+        "sortJson": "{\"d\":1}"
+      },
+      "fn": "queryPreview",
+      "name": "preview c {\"d\":{\"$date\":\"2024-01-01T00:00:00Z\"}} {\"d\":1}",
+      "result": "db.getCollection(\"c\").find({\"d\":ISODate(\"2024-01-01T00:00:00Z\")}).sort({\"d\":1}).skip(0).limit(10)"
+    },
+    {
+      "args": {
+        "collection": "c",
+        "filterJson": "{\"n\":{\"$numberLong\":\"5\"}}",
+        "limit": 10,
+        "skip": 0
+      },
+      "fn": "queryPreview",
+      "name": "preview c {\"n\":{\"$numberLong\":\"5\"}} undefined",
+      "result": "db.getCollection(\"c\").find({\"n\":NumberLong(\"5\")}).skip(0).limit(10)"
+    },
+    {
+      "args": {
+        "collection": "c",
+        "filterJson": "{a:1}",
+        "limit": 10,
+        "skip": 0
+      },
+      "fn": "queryPreview",
+      "name": "preview c {a:1} undefined",
+      "result": "db.getCollection(\"c\").find({a:1}).skip(0).limit(10)"
+    },
+    {
+      "args": {
+        "collection": "c",
+        "filterJson": "  {\"a\":1}  ",
+        "limit": 10,
+        "skip": 0,
+        "sortJson": "  {b:1}  "
+      },
+      "fn": "queryPreview",
+      "name": "preview c   {\"a\":1}     {b:1}  ",
+      "result": "db.getCollection(\"c\").find({\"a\":1}).sort({b:1}).skip(0).limit(10)"
+    },
+    {
+      "args": {
+        "collection": "c",
+        "filterJson": "{\"a\":1.5,\"b\":[1,2,{\"c\":null}],\"e\":true}",
+        "limit": 25,
+        "skip": 5
+      },
+      "fn": "queryPreview",
+      "name": "preview c {\"a\":1.5,\"b\":[1,2,{\"c\":null}],\"e\":true} undefined",
+      "result": "db.getCollection(\"c\").find({\"a\":1.5,\"b\":[1,2,{\"c\":null}],\"e\":true}).skip(5).limit(25)"
+    },
+    {
+      "args": {
+        "collection": "c",
+        "filterJson": "{\"r\":{\"$regularExpression\":{\"pattern\":\"a\",\"options\":\"i\"}}}",
+        "limit": 10,
+        "skip": 0
+      },
+      "fn": "queryPreview",
+      "name": "preview c {\"r\":{\"$regularExpression\":{\"pattern\":\"a\",\"options\":\"i\"}}} undefined",
+      "result": "db.getCollection(\"c\").find({\"r\":EJSON.deserialize({\"$regularExpression\":{\"pattern\":\"a\",\"options\":\"i\"}})}).skip(0).limit(10)"
+    },
+    {
+      "args": {
+        "collection": "c",
+        "filterJson": "{\"a\":1.0}",
+        "limit": 10,
+        "skip": 0
+      },
+      "fn": "queryPreview",
+      "name": "preview c {\"a\":1.0} undefined",
+      "result": "db.getCollection(\"c\").find({\"a\":1}).skip(0).limit(10)"
+    },
+    {
+      "args": {
+        "collection": "c",
+        "filterJson": "{\"a\":9007199254740993}",
+        "limit": 10,
+        "skip": 0
+      },
+      "fn": "queryPreview",
+      "name": "preview c {\"a\":9007199254740993} undefined",
+      "result": "db.getCollection(\"c\").find({\"a\":9007199254740992}).skip(0).limit(10)"
+    },
+    {
+      "args": {
+        "collection": "c",
+        "filterJson": "{\"a b\":\"x\\ny\",\"名\":1}",
+        "limit": 10,
+        "skip": 0,
+        "sortJson": "{\"a b\":-1}"
+      },
+      "fn": "queryPreview",
+      "name": "preview c {\"a b\":\"x\\ny\",\"名\":1} {\"a b\":-1}",
+      "result": "db.getCollection(\"c\").find({\"a b\":\"x\\ny\",\"名\":1}).sort({\"a b\":-1}).skip(0).limit(10)"
+    },
+    {
+      "args": {
+        "collection": "c",
+        "filterJson": "[1,2]",
+        "limit": 10,
+        "skip": 0
+      },
+      "fn": "queryPreview",
+      "name": "preview c [1,2] undefined",
+      "result": "db.getCollection(\"c\").find([1,2]).skip(0).limit(10)"
+    },
+    {
+      "args": {
+        "collection": "c",
+        "filterJson": "null",
+        "limit": 10,
+        "skip": 0,
+        "sortJson": "5"
+      },
+      "fn": "queryPreview",
+      "name": "preview c null 5",
+      "result": "db.getCollection(\"c\").find(null).sort(5).skip(0).limit(10)"
+    },
+    {
+      "args": {
+        "collection": "名前",
+        "limit": 10,
+        "skip": 0
+      },
+      "fn": "queryPreview",
+      "name": "preview 名前 undefined undefined",
+      "result": "db.getCollection(\"名前\").find({}).skip(0).limit(10)"
+    },
+    {
+      "args": {
+        "collection": "c",
+        "filterJson": "{\"$or\":[{\"a\":1},{\"b\":{\"$gt\":5}}]}",
+        "limit": 100,
+        "skip": 100
+      },
+      "fn": "queryPreview",
+      "name": "preview c {\"$or\":[{\"a\":1},{\"b\":{\"$gt\":5}}]} undefined",
+      "result": "db.getCollection(\"c\").find({\"$or\":[{\"a\":1},{\"b\":{\"$gt\":5}}]}).skip(100).limit(100)"
+    },
+    {
+      "args": [
+        "name",
+        "asc"
+      ],
+      "fn": "sortInputForColumn",
+      "name": "sort name asc",
+      "result": "{\"name\":1}"
+    },
+    {
+      "args": [
+        "name",
+        "desc"
+      ],
+      "fn": "sortInputForColumn",
+      "name": "sort name desc",
+      "result": "{\"name\":-1}"
+    },
+    {
+      "args": [
+        "name",
+        null
+      ],
+      "fn": "sortInputForColumn",
+      "name": "sort name undefined",
+      "result": ""
+    },
+    {
+      "args": [
+        "a\"b",
+        "asc"
+      ],
+      "fn": "sortInputForColumn",
+      "name": "sort a\"b asc",
+      "result": "{\"a\\\"b\":1}"
+    },
+    {
+      "args": [
+        "",
+        "asc"
+      ],
+      "fn": "sortInputForColumn",
+      "name": "sort  asc",
+      "result": "{\"\":1}"
+    },
+    {
+      "args": [
+        "a.b",
+        "desc"
+      ],
+      "fn": "sortInputForColumn",
+      "name": "sort a.b desc",
+      "result": "{\"a.b\":-1}"
+    },
+    {
+      "args": [
+        "名",
+        "asc"
+      ],
+      "fn": "sortInputForColumn",
+      "name": "sort 名 asc",
+      "result": "{\"名\":1}"
+    },
+    {
+      "args": [
+        "__proto__",
+        "asc"
+      ],
+      "fn": "sortInputForColumn",
+      "name": "sort __proto__ asc",
+      "result": "{\"__proto__\":1}"
+    },
+    {
+      "args": [],
+      "fn": "labels",
+      "name": "labels",
+      "result": {
+        "filter": "find",
+        "sort": "sort"
+      }
+    }
+  ],
+  "queryInput": {
+    "filter": [
+      {
+        "filterJson": null,
+        "formatted": "{}",
+        "input": "",
+        "ok": true,
+        "value": "{}"
+      },
+      {
+        "filterJson": null,
+        "formatted": "{}",
+        "input": "   ",
+        "ok": true,
+        "value": "{}"
+      },
+      {
+        "filterJson": null,
+        "formatted": "{}",
+        "input": "{}",
+        "ok": true,
+        "value": "{}"
+      },
+      {
+        "filterJson": "{\"a\":1}",
+        "formatted": "{\n  \"a\": 1\n}",
+        "input": "{\"a\":1}",
+        "ok": true,
+        "value": "{\"a\":1}"
+      },
+      {
+        "filterJson": "{\"a\":1}",
+        "formatted": "{\n  \"a\": 1\n}",
+        "input": "  {\"a\":1}  ",
+        "ok": true,
+        "value": "{\"a\":1}"
+      },
+      {
+        "filterJson": "{\"a\":1}",
+        "formatted": "{\n  \"a\": 1\n}",
+        "input": "{a:1}",
+        "ok": true,
+        "value": "{\"a\":1}"
+      },
+      {
+        "filterJson": "{\"a\":1}",
+        "formatted": "{\n  \"a\": 1\n}",
+        "input": "{'a':1}",
+        "ok": true,
+        "value": "{\"a\":1}"
+      },
+      {
+        "filterJson": "{\"a\":1}",
+        "formatted": "{\n  \"a\": 1\n}",
+        "input": "{\"a\":1,}",
+        "ok": true,
+        "value": "{\"a\":1}"
+      },
+      {
+        "filterJson": "{\"a\":1,\"b\":\"x\"}",
+        "formatted": "{\n  \"a\": 1,\n  \"b\": \"x\"\n}",
+        "input": "{ a: 1, b: \"x\" }",
+        "ok": true,
+        "value": "{\"a\":1,\"b\":\"x\"}"
+      },
+      {
+        "filterJson": "{\"a\":9007199254740991}",
+        "formatted": "{\n  \"a\": 9007199254740991\n}",
+        "input": "{\"a\":9007199254740991}",
+        "ok": true,
+        "value": "{\"a\":9007199254740991}"
+      },
+      {
+        "filterJson": "{\"a\":{\"$numberLong\":\"9007199254740992\"}}",
+        "formatted": "{\n  \"a\": {\n    \"$numberLong\": \"9007199254740992\"\n  }\n}",
+        "input": "{\"a\":9007199254740992}",
+        "ok": true,
+        "value": "{\"a\":{\"$numberLong\":\"9007199254740992\"}}"
+      },
+      {
+        "filterJson": "{\"a\":{\"$numberLong\":\"9007199254740993\"}}",
+        "formatted": "{\n  \"a\": {\n    \"$numberLong\": \"9007199254740993\"\n  }\n}",
+        "input": "{\"a\":9007199254740993}",
+        "ok": true,
+        "value": "{\"a\":{\"$numberLong\":\"9007199254740993\"}}"
+      },
+      {
+        "filterJson": "{\"a\":{\"$numberLong\":\"-9007199254740993\"}}",
+        "formatted": "{\n  \"a\": {\n    \"$numberLong\": \"-9007199254740993\"\n  }\n}",
+        "input": "{\"a\":-9007199254740993}",
+        "ok": true,
+        "value": "{\"a\":{\"$numberLong\":\"-9007199254740993\"}}"
+      },
+      {
+        "filterJson": "{\"a\":{\"$numberLong\":\"9223372036854775807\"}}",
+        "formatted": "{\n  \"a\": {\n    \"$numberLong\": \"9223372036854775807\"\n  }\n}",
+        "input": "{\"a\":9223372036854775807}",
+        "ok": true,
+        "value": "{\"a\":{\"$numberLong\":\"9223372036854775807\"}}"
+      },
+      {
+        "filterJson": "{\"a\":\"9223372036854775808\"}",
+        "formatted": "{\n  \"a\": \"9223372036854775808\"\n}",
+        "input": "{\"a\":9223372036854775808}",
+        "ok": true,
+        "value": "{\"a\":\"9223372036854775808\"}"
+      },
+      {
+        "filterJson": "{\"a\":\"-9223372036854775809\"}",
+        "formatted": "{\n  \"a\": \"-9223372036854775809\"\n}",
+        "input": "{\"a\":-9223372036854775809}",
+        "ok": true,
+        "value": "{\"a\":\"-9223372036854775809\"}"
+      },
+      {
+        "filterJson": "{\"a\":\"18446744073709551616\"}",
+        "formatted": "{\n  \"a\": \"18446744073709551616\"\n}",
+        "input": "{\"a\":18446744073709551616}",
+        "ok": true,
+        "value": "{\"a\":\"18446744073709551616\"}"
+      },
+      {
+        "filterJson": "{\"a\":\"123456789012345678901234567890\"}",
+        "formatted": "{\n  \"a\": \"123456789012345678901234567890\"\n}",
+        "input": "{\"a\":123456789012345678901234567890}",
+        "ok": true,
+        "value": "{\"a\":\"123456789012345678901234567890\"}"
+      },
+      {
+        "filterJson": "{\"a\":\"9007199254740993\"}",
+        "formatted": "{\n  \"a\": \"9007199254740993\"\n}",
+        "input": "{\"a\":\"9007199254740993\"}",
+        "ok": true,
+        "value": "{\"a\":\"9007199254740993\"}"
+      },
+      {
+        "filterJson": "{\"a\":[{\"$numberLong\":\"9007199254740993\"},1]}",
+        "formatted": "{\n  \"a\": [\n    {\n      \"$numberLong\": \"9007199254740993\"\n    },\n    1\n  ]\n}",
+        "input": "{\"a\":[9007199254740993,1]}",
+        "ok": true,
+        "value": "{\"a\":[{\"$numberLong\":\"9007199254740993\"},1]}"
+      },
+      {
+        "filterJson": "{\"9007199254740993\":1}",
+        "formatted": "{\n  \"9007199254740993\": 1\n}",
+        "input": "{\"9007199254740993\":1}",
+        "ok": true,
+        "value": "{\"9007199254740993\":1}"
+      },
+      {
+        "filterJson": "{\"a\":1.5}",
+        "formatted": "{\n  \"a\": 1.5\n}",
+        "input": "{\"a\":1.5}",
+        "ok": true,
+        "value": "{\"a\":1.5}"
+      },
+      {
+        "filterJson": "{\"a\":1000}",
+        "formatted": "{\n  \"a\": 1000\n}",
+        "input": "{\"a\":1e3}",
+        "ok": true,
+        "value": "{\"a\":1000}"
+      },
+      {
+        "filterJson": "{\"a\":1e+21}",
+        "formatted": "{\n  \"a\": 1e+21\n}",
+        "input": "{\"a\":1E21}",
+        "ok": true,
+        "value": "{\"a\":1e+21}"
+      },
+      {
+        "filterJson": "{\"a\":1}",
+        "formatted": "{\n  \"a\": 1\n}",
+        "input": "{\"a\":1.0}",
+        "ok": true,
+        "value": "{\"a\":1}"
+      },
+      {
+        "filterJson": "{\"a\":0.30000000000000004}",
+        "formatted": "{\n  \"a\": 0.30000000000000004\n}",
+        "input": "{\"a\":0.30000000000000004}",
+        "ok": true,
+        "value": "{\"a\":0.30000000000000004}"
+      },
+      {
+        "filterJson": "{\"a\":0}",
+        "formatted": "{\n  \"a\": 0\n}",
+        "input": "{\"a\":-0}",
+        "ok": true,
+        "value": "{\"a\":0}"
+      },
+      {
+        "filterJson": "{\"a\":null}",
+        "formatted": "{\n  \"a\": null\n}",
+        "input": "{\"a\":1e400}",
+        "ok": true,
+        "value": "{\"a\":{\"$number\":\"Infinity\"}}"
+      },
+      {
+        "filterJson": "{\"_id\":{\"$oid\":\"507f1f77bcf86cd799439011\"}}",
+        "formatted": "{\n  \"_id\": {\n    \"$oid\": \"507f1f77bcf86cd799439011\"\n  }\n}",
+        "input": "{\"_id\":ObjectId(\"507f1f77bcf86cd799439011\")}",
+        "ok": true,
+        "value": "{\"_id\":{\"$oid\":\"507f1f77bcf86cd799439011\"}}"
+      },
+      {
+        "filterJson": "{\"d\":{\"$date\":\"2024-01-02T03:04:05Z\"}}",
+        "formatted": "{\n  \"d\": {\n    \"$date\": \"2024-01-02T03:04:05Z\"\n  }\n}",
+        "input": "{\"d\":ISODate(\"2024-01-02T03:04:05Z\")}",
+        "ok": true,
+        "value": "{\"d\":{\"$date\":\"2024-01-02T03:04:05Z\"}}"
+      },
+      {
+        "filterJson": "{\"d\":{\"$date\":\"2024-01-02\"}}",
+        "formatted": "{\n  \"d\": {\n    \"$date\": \"2024-01-02\"\n  }\n}",
+        "input": "{\"d\":new Date(\"2024-01-02\")}",
+        "ok": true,
+        "value": "{\"d\":{\"$date\":\"2024-01-02\"}}"
+      },
+      {
+        "filterJson": "{\"n\":{\"$numberLong\":\"9007199254740993\"}}",
+        "formatted": "{\n  \"n\": {\n    \"$numberLong\": \"9007199254740993\"\n  }\n}",
+        "input": "{\"n\":NumberLong(\"9007199254740993\")}",
+        "ok": true,
+        "value": "{\"n\":{\"$numberLong\":\"9007199254740993\"}}"
+      },
+      {
+        "filterJson": "{\"n\":{\"$numberInt\":\"5\"}}",
+        "formatted": "{\n  \"n\": {\n    \"$numberInt\": \"5\"\n  }\n}",
+        "input": "{\"n\":NumberInt(5)}",
+        "ok": true,
+        "value": "{\"n\":{\"$numberInt\":\"5\"}}"
+      },
+      {
+        "filterJson": "{\"n\":{\"$numberDecimal\":\"1.5\"}}",
+        "formatted": "{\n  \"n\": {\n    \"$numberDecimal\": \"1.5\"\n  }\n}",
+        "input": "{\"n\":NumberDecimal(\"1.5\")}",
+        "ok": true,
+        "value": "{\"n\":{\"$numberDecimal\":\"1.5\"}}"
+      },
+      {
+        "filterJson": "{\"x\":{\"$uuid\":\"123e4567-e89b-12d3-a456-426614174000\"}}",
+        "formatted": "{\n  \"x\": {\n    \"$uuid\": \"123e4567-e89b-12d3-a456-426614174000\"\n  }\n}",
+        "input": "{\"x\":UUID(\"123e4567-e89b-12d3-a456-426614174000\")}",
+        "ok": true,
+        "value": "{\"x\":{\"$uuid\":\"123e4567-e89b-12d3-a456-426614174000\"}}"
+      },
+      {
+        "filterJson": "{\"b\":{\"$binary\":{\"base64\":\"AA==\",\"subType\":\"00\"}}}",
+        "formatted": "{\n  \"b\": {\n    \"$binary\": {\n      \"base64\": \"AA==\",\n      \"subType\": \"00\"\n    }\n  }\n}",
+        "input": "{\"b\":BinData(0,\"AA==\")}",
+        "ok": true,
+        "value": "{\"b\":{\"$binary\":{\"base64\":\"AA==\",\"subType\":\"00\"}}}"
+      },
+      {
+        "filterJson": "{\"name\":{\"$regularExpression\":{\"pattern\":\"^a\",\"options\":\"i\"}}}",
+        "formatted": "{\n  \"name\": {\n    \"$regularExpression\": {\n      \"pattern\": \"^a\",\n      \"options\": \"i\"\n    }\n  }\n}",
+        "input": "{name:/^a/i}",
+        "ok": true,
+        "value": "{\"name\":{\"$regularExpression\":{\"pattern\":\"^a\",\"options\":\"i\"}}}"
+      },
+      {
+        "filterJson": "{\"name\":{\"$regularExpression\":{\"pattern\":\"a\\\\/b\",\"options\":\"\"}}}",
+        "formatted": "{\n  \"name\": {\n    \"$regularExpression\": {\n      \"pattern\": \"a\\\\/b\",\n      \"options\": \"\"\n    }\n  }\n}",
+        "input": "{name:/a\\/b/}",
+        "ok": true,
+        "value": "{\"name\":{\"$regularExpression\":{\"pattern\":\"a\\\\/b\",\"options\":\"\"}}}"
+      },
+      {
+        "filterJson": "{\"$or\":[{\"a\":1},{\"b\":{\"$gt\":5}}]}",
+        "formatted": "{\n  \"$or\": [\n    {\n      \"a\": 1\n    },\n    {\n      \"b\": {\n        \"$gt\": 5\n      }\n    }\n  ]\n}",
+        "input": "{\"$or\":[{\"a\":1},{\"b\":{\"$gt\":5}}]}",
+        "ok": true,
+        "value": "{\"$or\":[{\"a\":1},{\"b\":{\"$gt\":5}}]}"
+      },
+      {
+        "filterJson": null,
+        "formatted": "{}",
+        "input": "[1,2]",
+        "ok": true,
+        "value": "{}"
+      },
+      {
+        "filterJson": null,
+        "formatted": "{}",
+        "input": "\"x\"",
+        "ok": true,
+        "value": "{}"
+      },
+      {
+        "filterJson": null,
+        "formatted": "{}",
+        "input": "42",
+        "ok": true,
+        "value": "{}"
+      },
+      {
+        "filterJson": null,
+        "formatted": "{}",
+        "input": "null",
+        "ok": true,
+        "value": "{}"
+      },
+      {
+        "filterJson": null,
+        "formatted": "{}",
+        "input": "true",
+        "ok": true,
+        "value": "{}"
+      },
+      {
+        "error": "Expected property name or '}' in JSON at position 1 (line 1 column 2)",
+        "input": "{"
+      },
+      {
+        "error": "Unexpected token '}', \"{\"a\":}\" is not valid JSON",
+        "input": "{\"a\":}"
+      },
+      {
+        "error": "Unexpected token 'a', \"abc\" is not valid JSON",
+        "input": "abc"
+      },
+      {
+        "error": "Unexpected non-whitespace character after JSON at position 8 (line 1 column 9)",
+        "input": "{\"a\":1} extra"
+      },
+      {
+        "filterJson": "{\"a\":1}",
+        "formatted": "{\n  \"a\": 1\n}",
+        "input": "{// c\n a:1}",
+        "ok": true,
+        "value": "{\"a\":1}"
+      },
+      {
+        "filterJson": "{\"a\":1}",
+        "formatted": "{\n  \"a\": 1\n}",
+        "input": "{/* c */ a: 1}",
+        "ok": true,
+        "value": "{\"a\":1}"
+      },
+      {
+        "error": "Unexpected token 'I', \"{\"a\":Infinity}\" is not valid JSON",
+        "input": "{\"a\":Infinity}"
+      },
+      {
+        "error": "Unexpected token 'N', \"{\"a\":NaN}\" is not valid JSON",
+        "input": "{\"a\":NaN}"
+      },
+      {
+        "error": "Expected property name or '}' in JSON at position 1 (line 1 column 2)",
+        "input": "{a:0x10}"
+      },
+      {
+        "error": "Unexpected token '+', \"{\"a\":+1}\" is not valid JSON",
+        "input": "{\"a\":+1}"
+      },
+      {
+        "error": "Unexpected token '.', \"{\"a\": .5}\" is not valid JSON",
+        "input": "{\"a\": .5}"
+      },
+      {
+        "error": "Unterminated fractional number in JSON at position 7 (line 1 column 8)",
+        "input": "{\"a\":1.}"
+      },
+      {
+        "filterJson": "{\"s\":\"it's\"}",
+        "formatted": "{\n  \"s\": \"it's\"\n}",
+        "input": "{\"s\":'it\\'s'}",
+        "ok": true,
+        "value": "{\"s\":\"it's\"}"
+      },
+      {
+        "filterJson": "{\"a\":\"line\\nbreak\"}",
+        "formatted": "{\n  \"a\": \"line\\nbreak\"\n}",
+        "input": "{\"a\":\"line\\nbreak\"}",
+        "ok": true,
+        "value": "{\"a\":\"line\\nbreak\"}"
+      },
+      {
+        "filterJson": "{\"k\":{\"nested\":{\"deep\":[1,2,{\"x\":null}]}}}",
+        "formatted": "{\n  \"k\": {\n    \"nested\": {\n      \"deep\": [\n        1,\n        2,\n        {\n          \"x\": null\n        }\n      ]\n    }\n  }\n}",
+        "input": "{\"k\":{\"nested\":{\"deep\":[1,2,{\"x\":null}]}}}",
+        "ok": true,
+        "value": "{\"k\":{\"nested\":{\"deep\":[1,2,{\"x\":null}]}}}"
+      },
+      {
+        "error": "Unexpected token 'u', \"{\"a\":undefined}\" is not valid JSON",
+        "input": "{\"a\":undefined}"
+      },
+      {
+        "filterJson": "{\"a\":2}",
+        "formatted": "{\n  \"a\": 2\n}",
+        "input": "{\"a\":1,\"a\":2}",
+        "ok": true,
+        "value": "{\"a\":2}"
+      },
+      {
+        "filterJson": "{\"emoji\":\"😀\",\"名前\":\"値\"}",
+        "formatted": "{\n  \"emoji\": \"😀\",\n  \"名前\": \"値\"\n}",
+        "input": "{\"emoji\":\"😀\",\"名前\":\"値\"}",
+        "ok": true,
+        "value": "{\"emoji\":\"😀\",\"名前\":\"値\"}"
+      }
+    ],
+    "sort": [
+      {
+        "input": "",
+        "json": null,
+        "ok": true
+      },
+      {
+        "input": "  ",
+        "json": null,
+        "ok": true
+      },
+      {
+        "input": "{}",
+        "json": null,
+        "ok": true
+      },
+      {
+        "input": "{\"a\":1}",
+        "json": "{\"a\":1}",
+        "ok": true
+      },
+      {
+        "input": "{a:-1}",
+        "json": "{\"a\":-1}",
+        "ok": true
+      },
+      {
+        "input": "{\"a\":1,\"b\":-1}",
+        "json": "{\"a\":1,\"b\":-1}",
+        "ok": true
+      },
+      {
+        "error": "Expected property name or '}' in JSON at position 1 (line 1 column 2)",
+        "input": "{'a':1}"
+      },
+      {
+        "input": "{\"a\":9007199254740993}",
+        "json": "{\"a\":\"9007199254740993\"}",
+        "ok": true
+      },
+      {
+        "input": "[1]",
+        "json": null,
+        "ok": true
+      },
+      {
+        "error": "Expected property name or '}' in JSON at position 1 (line 1 column 2)",
+        "input": "{"
+      },
+      {
+        "error": "Unexpected token 'a', \"abc\" is not valid JSON",
+        "input": "abc"
+      }
+    ]
+  },
+  "sourceHashes": {
+    "lib/app/documentStoreProvider.ts": "e9699e2191babb3c9cecbfd042157d43ca1f1413386e3b983485756340d86fd0",
+    "lib/document/documentQueryTotals.ts": "abbc7c470c133af88d86320a711f3f6ac19b2cb2de8b6852f023e30cfbd7e0c5",
+    "lib/document/elasticsearchDocumentTotals.ts": "e44fe95c9fac45e7d276088d723ffedafe7936b8158e46ae9bed2a59ddcc51f3",
+    "lib/mongo/mongoDocumentValues.ts": "338fa68c8be7137eaa355b81c1ebb4b4b9b71ee4127751a95ca34be80ebc0ee2",
+    "lib/tabs/documentBrowserStateCache.ts": "271930bc2329da3211c3d8313a2f306a5e506f04a22e67956752449bca48f6f2"
+  },
+  "statePayloads": [
+    {
+      "holds": {
+        "a": true
+      },
+      "name": "round trip keeps the payload",
+      "ops": [
+        {
+          "key": "a",
+          "op": "save",
+          "rows": 2
+        }
+      ]
+    },
+    {
+      "holds": {
+        "a": false
+      },
+      "name": "a conditions-only save drops the payload",
+      "ops": [
+        {
+          "key": "a",
+          "op": "save",
+          "rows": 2
+        },
+        {
+          "key": "a",
+          "op": "save",
+          "rows": null
+        }
+      ]
+    },
+    {
+      "holds": {
+        "a": true
+      },
+      "name": "a payload at the row bound is kept",
+      "ops": [
+        {
+          "key": "a",
+          "op": "save",
+          "rows": 2000
+        }
+      ]
+    },
+    {
+      "holds": {
+        "a": false
+      },
+      "name": "a payload over the row bound is dropped",
+      "ops": [
+        {
+          "key": "a",
+          "op": "save",
+          "rows": 2001
+        }
+      ]
+    },
+    {
+      "holds": {
+        "a": false
+      },
+      "name": "an oversized save replaces a held payload",
+      "ops": [
+        {
+          "key": "a",
+          "op": "save",
+          "rows": 2
+        },
+        {
+          "key": "a",
+          "op": "save",
+          "rows": 2001
+        }
+      ]
+    },
+    {
+      "holds": {
+        "payload-0": false,
+        "payload-1": false,
+        "payload-2": true,
+        "payload-3": true,
+        "payload-4": true,
+        "payload-5": true,
+        "payload-6": true,
+        "payload-7": true,
+        "payload-8": true,
+        "payload-9": true
+      },
+      "name": "the eight most recent payloads are kept",
+      "ops": [
+        {
+          "key": "payload-0",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-1",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-2",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-3",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-4",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-5",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-6",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-7",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-8",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-9",
+          "op": "save",
+          "rows": 1
+        }
+      ]
+    },
+    {
+      "holds": {
+        "payload-0": true,
+        "payload-1": true,
+        "payload-2": true,
+        "payload-3": true,
+        "payload-4": true,
+        "payload-5": true,
+        "payload-6": true,
+        "payload-7": true
+      },
+      "name": "exactly eight payloads are all kept",
+      "ops": [
+        {
+          "key": "payload-0",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-1",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-2",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-3",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-4",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-5",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-6",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-7",
+          "op": "save",
+          "rows": 1
+        }
+      ]
+    },
+    {
+      "holds": {
+        "payload-0": true,
+        "payload-1": false,
+        "payload-2": true,
+        "payload-3": true,
+        "payload-4": true,
+        "payload-5": true,
+        "payload-6": true,
+        "payload-7": true,
+        "payload-8": true
+      },
+      "name": "a restore refreshes recency",
+      "ops": [
+        {
+          "key": "payload-0",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-1",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-2",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-3",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-4",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-5",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-6",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-7",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-0",
+          "op": "restore"
+        },
+        {
+          "key": "payload-8",
+          "op": "save",
+          "rows": 1
+        }
+      ]
+    },
+    {
+      "holds": {
+        "payload-0": true,
+        "payload-1": false,
+        "payload-2": true,
+        "payload-3": true,
+        "payload-4": true,
+        "payload-5": true,
+        "payload-6": true,
+        "payload-7": true,
+        "payload-8": true
+      },
+      "name": "a save refreshes recency",
+      "ops": [
+        {
+          "key": "payload-0",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-1",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-2",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-3",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-4",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-5",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-6",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-7",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-0",
+          "op": "save",
+          "rows": 3
+        },
+        {
+          "key": "payload-8",
+          "op": "save",
+          "rows": 1
+        }
+      ]
+    },
+    {
+      "holds": {
+        "cond-only": false,
+        "payload-0": false,
+        "payload-1": true,
+        "payload-2": true,
+        "payload-3": true,
+        "payload-4": true,
+        "payload-5": true,
+        "payload-6": true,
+        "payload-7": true,
+        "payload-8": true
+      },
+      "name": "a restore of a tab without a payload changes nothing",
+      "ops": [
+        {
+          "key": "payload-0",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-1",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-2",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-3",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-4",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-5",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-6",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-7",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "cond-only",
+          "op": "save",
+          "rows": null
+        },
+        {
+          "key": "cond-only",
+          "op": "restore"
+        },
+        {
+          "key": "payload-8",
+          "op": "save",
+          "rows": 1
+        }
+      ]
+    },
+    {
+      "holds": {
+        "c1": false,
+        "c2": false,
+        "payload-0": true,
+        "payload-1": true,
+        "payload-2": true,
+        "payload-3": true,
+        "payload-4": true,
+        "payload-5": true,
+        "payload-6": true,
+        "payload-7": true
+      },
+      "name": "conditions-only saves do not count toward the eight",
+      "ops": [
+        {
+          "key": "payload-0",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-1",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-2",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-3",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-4",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-5",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-6",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-7",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "c1",
+          "op": "save",
+          "rows": null
+        },
+        {
+          "key": "c2",
+          "op": "save",
+          "rows": null
+        }
+      ]
+    },
+    {
+      "holds": {
+        "a": false
+      },
+      "name": "clear removes a payload",
+      "ops": [
+        {
+          "key": "a",
+          "op": "save",
+          "rows": 2
+        },
+        {
+          "key": "a",
+          "op": "clear"
+        }
+      ]
+    },
+    {
+      "holds": {
+        "payload-0": true,
+        "payload-1": true,
+        "payload-2": true,
+        "payload-3": false,
+        "payload-4": true,
+        "payload-5": true,
+        "payload-6": true,
+        "payload-7": true,
+        "payload-8": true
+      },
+      "name": "a cleared tab frees a slot",
+      "ops": [
+        {
+          "key": "payload-0",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-1",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-2",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-3",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-4",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-5",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-6",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-7",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-3",
+          "op": "clear"
+        },
+        {
+          "key": "payload-8",
+          "op": "save",
+          "rows": 1
+        }
+      ]
+    },
+    {
+      "holds": {
+        "big": false,
+        "payload-0": true,
+        "payload-1": true,
+        "payload-2": true,
+        "payload-3": true,
+        "payload-4": true,
+        "payload-5": true,
+        "payload-6": true,
+        "payload-7": true
+      },
+      "name": "oversized saves do not evict",
+      "ops": [
+        {
+          "key": "payload-0",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-1",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-2",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-3",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-4",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-5",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-6",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-7",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "big",
+          "op": "save",
+          "rows": 3000
+        }
+      ]
+    },
+    {
+      "holds": {
+        "a": true,
+        "b": false,
+        "c": false
+      },
+      "name": "tab states are isolated",
+      "ops": [
+        {
+          "key": "a",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "b",
+          "op": "save",
+          "rows": null
+        },
+        {
+          "key": "c",
+          "op": "save",
+          "rows": 2000
+        },
+        {
+          "key": "c",
+          "op": "clear"
+        }
+      ]
+    },
+    {
+      "holds": {
+        "payload-0": false,
+        "payload-1": false,
+        "payload-10": false,
+        "payload-11": false,
+        "payload-12": true,
+        "payload-13": true,
+        "payload-14": true,
+        "payload-15": true,
+        "payload-16": true,
+        "payload-17": true,
+        "payload-18": true,
+        "payload-19": true,
+        "payload-2": false,
+        "payload-3": false,
+        "payload-4": false,
+        "payload-5": false,
+        "payload-6": false,
+        "payload-7": false,
+        "payload-8": false,
+        "payload-9": false
+      },
+      "name": "twenty tabs",
+      "ops": [
+        {
+          "key": "payload-0",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-1",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-2",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-3",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-4",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-5",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-6",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-7",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-8",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-9",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-10",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-11",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-12",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-13",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-14",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-15",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-16",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-17",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-18",
+          "op": "save",
+          "rows": 1
+        },
+        {
+          "key": "payload-19",
+          "op": "save",
+          "rows": 1
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "clamp": [
+      {
+        "page": 0,
+        "pageSize": 10,
+        "paginationTotal": null,
+        "result": 0
+      },
+      {
+        "page": 5,
+        "pageSize": 10,
+        "paginationTotal": null,
+        "result": 5
+      },
+      {
+        "page": -3,
+        "pageSize": 10,
+        "paginationTotal": null,
+        "result": 0
+      },
+      {
+        "page": 0,
+        "pageSize": 10,
+        "paginationTotal": 0,
+        "result": 0
+      },
+      {
+        "page": 4,
+        "pageSize": 10,
+        "paginationTotal": 0,
+        "result": 0
+      },
+      {
+        "page": 0,
+        "pageSize": 10,
+        "paginationTotal": 1,
+        "result": 0
+      },
+      {
+        "page": 3,
+        "pageSize": 10,
+        "paginationTotal": 1,
+        "result": 0
+      },
+      {
+        "page": 1,
+        "pageSize": 10,
+        "paginationTotal": 11,
+        "result": 1
+      },
+      {
+        "page": 2,
+        "pageSize": 10,
+        "paginationTotal": 11,
+        "result": 1
+      },
+      {
+        "page": 1,
+        "pageSize": 10,
+        "paginationTotal": 10,
+        "result": 0
+      },
+      {
+        "page": 9,
+        "pageSize": 10,
+        "paginationTotal": 100,
+        "result": 9
+      },
+      {
+        "page": 10,
+        "pageSize": 10,
+        "paginationTotal": 100,
+        "result": 9
+      },
+      {
+        "page": 99,
+        "pageSize": 10,
+        "paginationTotal": 101,
+        "result": 10
+      },
+      {
+        "page": 11,
+        "pageSize": 10,
+        "paginationTotal": 101,
+        "result": 10
+      },
+      {
+        "page": 30,
+        "pageSize": 333,
+        "paginationTotal": 10000,
+        "result": 30
+      },
+      {
+        "page": 31,
+        "pageSize": 333,
+        "paginationTotal": 10000,
+        "result": 30
+      },
+      {
+        "page": 7,
+        "pageSize": 0,
+        "paginationTotal": 25,
+        "result": 7
+      },
+      {
+        "page": 7,
+        "pageSize": 1,
+        "paginationTotal": 25,
+        "result": 7
+      },
+      {
+        "page": 100,
+        "pageSize": 500,
+        "paginationTotal": 658320,
+        "result": 100
+      },
+      {
+        "page": 1316,
+        "pageSize": 500,
+        "paginationTotal": 658320,
+        "result": 1316
+      },
+      {
+        "page": 1317,
+        "pageSize": 500,
+        "paginationTotal": 658320,
+        "result": 1316
+      }
+    ],
+    "harvest": [
+      {
+        "args": [
+          42,
+          true
+        ],
+        "fn": "resolveDocumentQueryTotals",
+        "result": {
+          "paginationTotal": 42,
+          "total": 42,
+          "totalIsExact": true
+        },
+        "test": "document/documentQueryTotals.spec.ts > document query totals > uses exact totals as the pagination bound"
+      },
+      {
+        "args": [
+          {
+            "page": 3,
+            "pageSize": 10,
+            "paginationTotal": 42,
+            "rowCount": 10
+          }
+        ],
+        "fn": "canGoNextDocumentPage",
+        "result": true,
+        "test": "document/documentQueryTotals.spec.ts > document query totals > uses exact totals as the pagination bound"
+      },
+      {
+        "args": [
+          {
+            "page": 4,
+            "pageSize": 10,
+            "paginationTotal": 42,
+            "rowCount": 2
+          }
+        ],
+        "fn": "canGoNextDocumentPage",
+        "result": false,
+        "test": "document/documentQueryTotals.spec.ts > document query totals > uses exact totals as the pagination bound"
+      },
+      {
+        "args": [
+          10000000,
+          false
+        ],
+        "fn": "resolveDocumentQueryTotals",
+        "result": {
+          "total": 10000000,
+          "totalIsExact": false
+        },
+        "test": "document/documentQueryTotals.spec.ts > document query totals > does not use estimated totals as the pagination bound"
+      },
+      {
+        "args": [
+          {
+            "page": 999999,
+            "pageSize": 10,
+            "rowCount": 10
+          }
+        ],
+        "fn": "canGoNextDocumentPage",
+        "result": true,
+        "test": "document/documentQueryTotals.spec.ts > document query totals > does not use estimated totals as the pagination bound"
+      },
+      {
+        "args": [
+          {
+            "page": 1000000,
+            "pageSize": 10,
+            "rowCount": 3
+          }
+        ],
+        "fn": "canGoNextDocumentPage",
+        "result": false,
+        "test": "document/documentQueryTotals.spec.ts > document query totals > does not use estimated totals as the pagination bound"
+      },
+      {
+        "args": [
+          {
+            "page": 0,
+            "pageSize": 500,
+            "rowCount": 0
+          }
+        ],
+        "fn": "exactTotalFromIncompleteDocumentPage",
+        "result": 0,
+        "test": "document/documentQueryTotals.spec.ts > document query totals > treats a short page as an exact total even when the backend estimate is inexact"
+      },
+      {
+        "args": [
+          {
+            "page": 0,
+            "pageSize": 500,
+            "rowCount": 1
+          }
+        ],
+        "fn": "exactTotalFromIncompleteDocumentPage",
+        "result": 1,
+        "test": "document/documentQueryTotals.spec.ts > document query totals > treats a short page as an exact total even when the backend estimate is inexact"
+      },
+      {
+        "args": [
+          1,
+          false,
+          {
+            "page": 0,
+            "pageSize": 500,
+            "rowCount": 1
+          }
+        ],
+        "fn": "resolveDocumentQueryTotals",
+        "result": {
+          "paginationTotal": 1,
+          "total": 1,
+          "totalIsExact": true
+        },
+        "test": "document/documentQueryTotals.spec.ts > document query totals > treats a short page as an exact total even when the backend estimate is inexact"
+      },
+      {
+        "args": [
+          50,
+          false,
+          {
+            "page": 1,
+            "pageSize": 500,
+            "rowCount": 12
+          }
+        ],
+        "fn": "resolveDocumentQueryTotals",
+        "result": {
+          "paginationTotal": 512,
+          "total": 512,
+          "totalIsExact": true
+        },
+        "test": "document/documentQueryTotals.spec.ts > document query totals > treats a short page as an exact total even when the backend estimate is inexact"
+      },
+      {
+        "args": [
+          658320,
+          false,
+          {
+            "page": 0,
+            "pageSize": 500,
+            "rowCount": 500
+          }
+        ],
+        "fn": "resolveDocumentQueryTotals",
+        "result": {
+          "total": 658320,
+          "totalIsExact": false
+        },
+        "test": "document/documentQueryTotals.spec.ts > document query totals > treats a short page as an exact total even when the backend estimate is inexact"
+      },
+      {
+        "args": [
+          {
+            "page": 1,
+            "pageSize": 500,
+            "rowCount": 0
+          }
+        ],
+        "fn": "exactTotalFromIncompleteDocumentPage",
+        "result": null,
+        "test": "document/documentQueryTotals.spec.ts > document query totals > does not infer an exact total from an empty page after the first page"
+      },
+      {
+        "args": [
+          658320,
+          false,
+          {
+            "page": 1,
+            "pageSize": 500,
+            "rowCount": 0
+          }
+        ],
+        "fn": "resolveDocumentQueryTotals",
+        "result": {
+          "total": 658320,
+          "totalIsExact": false
+        },
+        "test": "document/documentQueryTotals.spec.ts > document query totals > does not infer an exact total from an empty page after the first page"
+      },
+      {
+        "args": [
+          {
+            "collection": "collection-a",
+            "connectionId": "connection-a",
+            "database": "database-a",
+            "filter": "{\"active\":true}",
+            "generation": 3
+          },
+          {
+            "collection": "collection-a",
+            "connectionId": "connection-a",
+            "database": "database-a",
+            "filter": "{\"active\":true}",
+            "generation": 3
+          }
+        ],
+        "fn": "isSameDocumentQueryTotalCountRequest",
+        "result": true,
+        "test": "document/documentQueryTotals.spec.ts > document query totals > matches exact-count requests across identity, filter, and generation"
+      },
+      {
+        "args": [
+          {
+            "collection": "collection-a",
+            "connectionId": "connection-a",
+            "database": "database-a",
+            "filter": "{\"active\":true}",
+            "generation": 3
+          },
+          {
+            "collection": "collection-a",
+            "connectionId": "connection-b",
+            "database": "database-a",
+            "filter": "{\"active\":true}",
+            "generation": 3
+          }
+        ],
+        "fn": "isSameDocumentQueryTotalCountRequest",
+        "result": false,
+        "test": "document/documentQueryTotals.spec.ts > document query totals > matches exact-count requests across identity, filter, and generation"
+      },
+      {
+        "args": [
+          {
+            "collection": "collection-a",
+            "connectionId": "connection-a",
+            "database": "database-a",
+            "filter": "{\"active\":true}",
+            "generation": 3
+          },
+          {
+            "collection": "collection-a",
+            "connectionId": "connection-a",
+            "database": "database-b",
+            "filter": "{\"active\":true}",
+            "generation": 3
+          }
+        ],
+        "fn": "isSameDocumentQueryTotalCountRequest",
+        "result": false,
+        "test": "document/documentQueryTotals.spec.ts > document query totals > matches exact-count requests across identity, filter, and generation"
+      },
+      {
+        "args": [
+          {
+            "collection": "collection-a",
+            "connectionId": "connection-a",
+            "database": "database-a",
+            "filter": "{\"active\":true}",
+            "generation": 3
+          },
+          {
+            "collection": "collection-b",
+            "connectionId": "connection-a",
+            "database": "database-a",
+            "filter": "{\"active\":true}",
+            "generation": 3
+          }
+        ],
+        "fn": "isSameDocumentQueryTotalCountRequest",
+        "result": false,
+        "test": "document/documentQueryTotals.spec.ts > document query totals > matches exact-count requests across identity, filter, and generation"
+      },
+      {
+        "args": [
+          {
+            "collection": "collection-a",
+            "connectionId": "connection-a",
+            "database": "database-a",
+            "filter": "{\"active\":true}",
+            "generation": 3
+          },
+          {
+            "collection": "collection-a",
+            "connectionId": "connection-a",
+            "database": "database-a",
+            "generation": 3
+          }
+        ],
+        "fn": "isSameDocumentQueryTotalCountRequest",
+        "result": false,
+        "test": "document/documentQueryTotals.spec.ts > document query totals > matches exact-count requests across identity, filter, and generation"
+      },
+      {
+        "args": [
+          {
+            "collection": "collection-a",
+            "connectionId": "connection-a",
+            "database": "database-a",
+            "filter": "{\"active\":true}",
+            "generation": 3
+          },
+          {
+            "collection": "collection-a",
+            "connectionId": "connection-a",
+            "database": "database-a",
+            "filter": "{\"active\":true}",
+            "generation": 4
+          }
+        ],
+        "fn": "isSameDocumentQueryTotalCountRequest",
+        "result": false,
+        "test": "document/documentQueryTotals.spec.ts > document query totals > matches exact-count requests across identity, filter, and generation"
+      },
+      {
+        "args": [
+          30,
+          333,
+          10000
+        ],
+        "fn": "clampDocumentPage",
+        "result": 30,
+        "test": "document/elasticsearchDocumentTotals.spec.ts > Elasticsearch document totals > clamps the final request without exceeding the conservative page cap"
+      },
+      {
+        "args": [
+          31,
+          333,
+          10000
+        ],
+        "fn": "clampDocumentPage",
+        "result": 30,
+        "test": "document/elasticsearchDocumentTotals.spec.ts > Elasticsearch document totals > clamps the final request without exceeding the conservative page cap"
+      }
+    ],
+    "next": [
+      {
+        "options": {
+          "page": 0,
+          "pageSize": 10,
+          "paginationTotal": 10,
+          "rowCount": 10
+        },
+        "result": false
+      },
+      {
+        "options": {
+          "page": 0,
+          "pageSize": 10,
+          "paginationTotal": 11,
+          "rowCount": 10
+        },
+        "result": true
+      },
+      {
+        "options": {
+          "page": 3,
+          "pageSize": 10,
+          "paginationTotal": 42,
+          "rowCount": 10
+        },
+        "result": true
+      },
+      {
+        "options": {
+          "page": 4,
+          "pageSize": 10,
+          "paginationTotal": 42,
+          "rowCount": 2
+        },
+        "result": false
+      },
+      {
+        "options": {
+          "page": 0,
+          "pageSize": 10,
+          "rowCount": 10
+        },
+        "result": true
+      },
+      {
+        "options": {
+          "page": 0,
+          "pageSize": 10,
+          "rowCount": 9
+        },
+        "result": false
+      },
+      {
+        "options": {
+          "page": 5,
+          "pageSize": 10,
+          "rowCount": 0
+        },
+        "result": false
+      },
+      {
+        "options": {
+          "page": 0,
+          "pageSize": 10,
+          "paginationTotal": 0,
+          "rowCount": 0
+        },
+        "result": false
+      }
+    ],
+    "resolve": [
+      {
+        "page": null,
+        "result": {
+          "paginationTotal": 0,
+          "total": 0,
+          "totalIsExact": true
+        },
+        "total": 0,
+        "totalIsExact": true
+      },
+      {
+        "page": {
+          "page": 3,
+          "pageSize": 10,
+          "rowCount": 10
+        },
+        "result": {
+          "paginationTotal": 42,
+          "total": 42,
+          "totalIsExact": true
+        },
+        "total": 42,
+        "totalIsExact": true
+      },
+      {
+        "page": {
+          "page": 0,
+          "pageSize": 10,
+          "rowCount": 3
+        },
+        "result": {
+          "paginationTotal": 3,
+          "total": 3,
+          "totalIsExact": true
+        },
+        "total": 42,
+        "totalIsExact": false
+      },
+      {
+        "page": {
+          "page": 2,
+          "pageSize": 10,
+          "rowCount": 3
+        },
+        "result": {
+          "paginationTotal": 23,
+          "total": 23,
+          "totalIsExact": true
+        },
+        "total": 42,
+        "totalIsExact": false
+      },
+      {
+        "page": {
+          "page": 2,
+          "pageSize": 10,
+          "rowCount": 10
+        },
+        "result": {
+          "total": 42,
+          "totalIsExact": false
+        },
+        "total": 42,
+        "totalIsExact": false
+      },
+      {
+        "page": {
+          "page": 2,
+          "pageSize": 10,
+          "rowCount": 0
+        },
+        "result": {
+          "total": 42,
+          "totalIsExact": false
+        },
+        "total": 42,
+        "totalIsExact": false
+      },
+      {
+        "page": {
+          "page": 0,
+          "pageSize": 10,
+          "rowCount": 0
+        },
+        "result": {
+          "paginationTotal": 0,
+          "total": 0,
+          "totalIsExact": true
+        },
+        "total": 42,
+        "totalIsExact": false
+      },
+      {
+        "page": {
+          "page": 0,
+          "pageSize": 0,
+          "rowCount": 0
+        },
+        "result": {
+          "total": 42,
+          "totalIsExact": false
+        },
+        "total": 42,
+        "totalIsExact": false
+      },
+      {
+        "page": {
+          "page": 0,
+          "pageSize": 10,
+          "rowCount": 11
+        },
+        "result": {
+          "total": 42,
+          "totalIsExact": false
+        },
+        "total": 42,
+        "totalIsExact": false
+      },
+      {
+        "page": {
+          "page": 0,
+          "pageSize": 10,
+          "rowCount": 3
+        },
+        "result": {
+          "paginationTotal": 7,
+          "total": 7,
+          "totalIsExact": true
+        },
+        "total": 7,
+        "totalIsExact": true
+      },
+      {
+        "page": null,
+        "result": {
+          "total": 1000000,
+          "totalIsExact": false
+        },
+        "total": 1000000,
+        "totalIsExact": false
+      },
+      {
+        "page": {
+          "page": 1,
+          "pageSize": 5,
+          "rowCount": 4
+        },
+        "result": {
+          "paginationTotal": 9,
+          "total": 9,
+          "totalIsExact": true
+        },
+        "total": 5,
+        "totalIsExact": false
+      }
+    ]
+  },
+  "values": [
+    {
+      "args": [
+        "NULL"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"NULL\"",
+      "result": null
+    },
+    {
+      "args": [
+        " NULL "
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \" NULL \"",
+      "result": null
+    },
+    {
+      "args": [
+        "null"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"null\"",
+      "result": null
+    },
+    {
+      "args": [
+        " Null "
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \" Null \"",
+      "result": null
+    },
+    {
+      "args": [
+        "true"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"true\"",
+      "result": true
+    },
+    {
+      "args": [
+        " true "
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \" true \"",
+      "result": true
+    },
+    {
+      "args": [
+        "TRUE"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"TRUE\"",
+      "result": true
+    },
+    {
+      "args": [
+        "false"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"false\"",
+      "result": false
+    },
+    {
+      "args": [
+        "False"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"False\"",
+      "result": false
+    },
+    {
+      "args": [
+        "ISODate(\"2024-01-02T03:04:05Z\")"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"ISODate(\\\"2024-01-02T03:04:05Z\\\")\"",
+      "result": {
+        "$date": "2024-01-02T03:04:05Z"
+      }
+    },
+    {
+      "args": [
+        " ISODate( \"2024-01-02T03:04:05Z\" ) "
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \" ISODate( \\\"2024-01-02T03:04:05Z\\\" ) \"",
+      "result": {
+        "$date": "2024-01-02T03:04:05Z"
+      }
+    },
+    {
+      "args": [
+        "new Date('2024-01-02')"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"new Date('2024-01-02')\"",
+      "result": {
+        "$date": "2024-01-02"
+      }
+    },
+    {
+      "args": [
+        "new Date(\"2024-01-02T00:00:00.000Z\")"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"new Date(\\\"2024-01-02T00:00:00.000Z\\\")\"",
+      "result": {
+        "$date": "2024-01-02T00:00:00.000Z"
+      }
+    },
+    {
+      "args": [
+        "ISODate(\"\")"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"ISODate(\\\"\\\")\"",
+      "result": "ISODate(\"\")"
+    },
+    {
+      "args": [
+        "ISODate(\"a')"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"ISODate(\\\"a')\"",
+      "result": "ISODate(\"a')"
+    },
+    {
+      "args": [
+        "ISODate('x\"y')"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"ISODate('x\\\"y')\"",
+      "result": {
+        "$date": "x\"y"
+      }
+    },
+    {
+      "args": [
+        "isodate(\"2024\")"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"isodate(\\\"2024\\\")\"",
+      "result": "isodate(\"2024\")"
+    },
+    {
+      "args": [
+        "NumberLong(\"9007199254740993\")"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"NumberLong(\\\"9007199254740993\\\")\"",
+      "result": {
+        "$numberLong": "9007199254740993"
+      }
+    },
+    {
+      "args": [
+        "NumberLong('-5')"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"NumberLong('-5')\"",
+      "result": {
+        "$numberLong": "-5"
+      }
+    },
+    {
+      "args": [
+        " NumberLong( \"12\" ) "
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \" NumberLong( \\\"12\\\" ) \"",
+      "result": {
+        "$numberLong": "12"
+      }
+    },
+    {
+      "args": [
+        "NumberLong(\"abc\")"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"NumberLong(\\\"abc\\\")\"",
+      "result": "NumberLong(\"abc\")"
+    },
+    {
+      "args": [
+        "NumberLong(5)"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"NumberLong(5)\"",
+      "result": "NumberLong(5)"
+    },
+    {
+      "args": [
+        "NumberLong(\"\")"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"NumberLong(\\\"\\\")\"",
+      "result": "NumberLong(\"\")"
+    },
+    {
+      "args": [
+        "42"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"42\"",
+      "result": 42
+    },
+    {
+      "args": [
+        " 42 "
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \" 42 \"",
+      "result": 42
+    },
+    {
+      "args": [
+        "-7"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"-7\"",
+      "result": -7
+    },
+    {
+      "args": [
+        "0"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"0\"",
+      "result": 0
+    },
+    {
+      "args": [
+        "-0"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"-0\"",
+      "result": 0
+    },
+    {
+      "args": [
+        "0012"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"0012\"",
+      "result": 12
+    },
+    {
+      "args": [
+        "9007199254740991"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"9007199254740991\"",
+      "result": 9007199254740991
+    },
+    {
+      "args": [
+        "9007199254740992"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"9007199254740992\"",
+      "result": {
+        "$numberLong": "9007199254740992"
+      }
+    },
+    {
+      "args": [
+        "-9007199254740991"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"-9007199254740991\"",
+      "result": -9007199254740991
+    },
+    {
+      "args": [
+        "-9007199254740992"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"-9007199254740992\"",
+      "result": {
+        "$numberLong": "-9007199254740992"
+      }
+    },
+    {
+      "args": [
+        "9007199254740993"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"9007199254740993\"",
+      "result": {
+        "$numberLong": "9007199254740993"
+      }
+    },
+    {
+      "args": [
+        "-9007199254740993"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"-9007199254740993\"",
+      "result": {
+        "$numberLong": "-9007199254740993"
+      }
+    },
+    {
+      "args": [
+        "9223372036854775807"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"9223372036854775807\"",
+      "result": {
+        "$numberLong": "9223372036854775807"
+      }
+    },
+    {
+      "args": [
+        "9223372036854775808"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"9223372036854775808\"",
+      "result": "9223372036854775808"
+    },
+    {
+      "args": [
+        "-9223372036854775808"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"-9223372036854775808\"",
+      "result": {
+        "$numberLong": "-9223372036854775808"
+      }
+    },
+    {
+      "args": [
+        "-9223372036854775809"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"-9223372036854775809\"",
+      "result": "-9223372036854775809"
+    },
+    {
+      "args": [
+        "123456789012345678901234567890123456789012345"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"123456789012345678901234567890123456789012345\"",
+      "result": "123456789012345678901234567890123456789012345"
+    },
+    {
+      "args": [
+        "1.10"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"1.10\"",
+      "result": 1.1
+    },
+    {
+      "args": [
+        "0.30000000000000004"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"0.30000000000000004\"",
+      "result": 0.30000000000000004
+    },
+    {
+      "args": [
+        "-1.50"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"-1.50\"",
+      "result": -1.5
+    },
+    {
+      "args": [
+        "100.0"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"100.0\"",
+      "result": 100
+    },
+    {
+      "args": [
+        "1."
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"1.\"",
+      "result": "1."
+    },
+    {
+      "args": [
+        ".5"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \".5\"",
+      "result": ".5"
+    },
+    {
+      "args": [
+        "1.5e3"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"1.5e3\"",
+      "result": "1.5e3"
+    },
+    {
+      "args": [
+        "1e5"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"1e5\"",
+      "result": "1e5"
+    },
+    {
+      "args": [
+        "1,5"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"1,5\"",
+      "result": "1,5"
+    },
+    {
+      "args": [
+        "+5"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"+5\"",
+      "result": "+5"
+    },
+    {
+      "args": [
+        "0x10"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"0x10\"",
+      "result": "0x10"
+    },
+    {
+      "args": [
+        "1000000000000000000000.5"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"1000000000000000000000.5\"",
+      "result": 1e+21
+    },
+    {
+      "args": [
+        "0.000000123"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"0.000000123\"",
+      "result": 1.23e-7
+    },
+    {
+      "args": [
+        "{\"a\":1}"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"{\\\"a\\\":1}\"",
+      "result": {
+        "a": 1
+      }
+    },
+    {
+      "args": [
+        "{\"a\":1.10}"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"{\\\"a\\\":1.10}\"",
+      "result": {
+        "a": 1.1
+      }
+    },
+    {
+      "args": [
+        "{\"a\":9007199254740993}"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"{\\\"a\\\":9007199254740993}\"",
+      "result": {
+        "a": 9007199254740992
+      }
+    },
+    {
+      "args": [
+        "{ \"a\" : [1, 2] }"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"{ \\\"a\\\" : [1, 2] }\"",
+      "result": {
+        "a": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "args": [
+        "[1,"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"[1,\"",
+      "result": "[1,"
+    },
+    {
+      "args": [
+        "[1,2,3]"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"[1,2,3]\"",
+      "result": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "args": [
+        "[]"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"[]\"",
+      "result": []
+    },
+    {
+      "args": [
+        "{}"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"{}\"",
+      "result": {}
+    },
+    {
+      "args": [
+        "\"x\""
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"\\\"x\\\"\"",
+      "result": "x"
+    },
+    {
+      "args": [
+        "\"ISODate(\\\"2024-01-02T00:00:00Z\\\")\""
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"\\\"ISODate(\\\\\\\"2024-01-02T00:00:00Z\\\\\\\")\\\"\"",
+      "result": {
+        "$date": "2024-01-02T00:00:00Z"
+      }
+    },
+    {
+      "args": [
+        "{\"d\":\"ISODate(\\\"2024\\\")\"}"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"{\\\"d\\\":\\\"ISODate(\\\\\\\"2024\\\\\\\")\\\"}\"",
+      "result": {
+        "d": "ISODate(\"2024\")"
+      }
+    },
+    {
+      "args": [
+        "{a:1}"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"{a:1}\"",
+      "result": "{a:1}"
+    },
+    {
+      "args": [
+        "\"unterminated"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"\\\"unterminated\"",
+      "result": "\"unterminated"
+    },
+    {
+      "args": [
+        "{\"$date\":\"2024-01-02\"}"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"{\\\"$date\\\":\\\"2024-01-02\\\"}\"",
+      "result": {
+        "$date": "2024-01-02"
+      }
+    },
+    {
+      "args": [
+        "hello"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"hello\"",
+      "result": "hello"
+    },
+    {
+      "args": [
+        " hello "
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \" hello \"",
+      "result": " hello "
+    },
+    {
+      "args": [
+        ""
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"\"",
+      "result": ""
+    },
+    {
+      "args": [
+        " "
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \" \"",
+      "result": " "
+    },
+    {
+      "args": [
+        "NULLx"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"NULLx\"",
+      "result": "NULLx"
+    },
+    {
+      "args": [
+        "truex"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"truex\"",
+      "result": "truex"
+    },
+    {
+      "args": [
+        "ISODate"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"ISODate\"",
+      "result": "ISODate"
+    },
+    {
+      "args": [
+        "12abc"
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse \"12abc\"",
+      "result": "12abc"
+    },
+    {
+      "args": [
+        5
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse raw 5",
+      "result": 5
+    },
+    {
+      "args": [
+        5.5
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse raw 5.5",
+      "result": 5.5
+    },
+    {
+      "args": [
+        0
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse raw 0",
+      "result": 0
+    },
+    {
+      "args": [
+        true
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse raw true",
+      "result": true
+    },
+    {
+      "args": [
+        false
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse raw false",
+      "result": false
+    },
+    {
+      "args": [
+        null
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse raw null",
+      "result": null
+    },
+    {
+      "args": [
+        1e+21
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse raw 1e+21",
+      "result": 1e+21
+    },
+    {
+      "args": [
+        -3
+      ],
+      "fn": "parseMongoDocumentInputValue",
+      "name": "parse raw -3",
+      "result": -3
+    },
+    {
+      "args": [
+        null
+      ],
+      "fn": "mongoDocumentDisplayValue",
+      "name": "display null",
+      "result": null
+    },
+    {
+      "args": [
+        null
+      ],
+      "fn": "mongoDocumentGridValue",
+      "name": "grid value null",
+      "result": "\u0000dbx:mongo-document-grid:null"
+    },
+    {
+      "args": [
+        null
+      ],
+      "fn": "mongoDocumentGridEditorText",
+      "name": "grid editor text null",
+      "result": null
+    },
+    {
+      "args": [
+        null
+      ],
+      "fn": "mongoDocumentGridDisplayText",
+      "name": "grid display text null",
+      "result": null
+    },
+    {
+      "args": [
+        null
+      ],
+      "fn": "mongoDocumentGridExternalValue",
+      "name": "grid external null",
+      "result": null
+    },
+    {
+      "args": [
+        "NULL"
+      ],
+      "fn": "mongoDocumentDisplayValue",
+      "name": "display \"NULL\"",
+      "result": "NULL"
+    },
+    {
+      "args": [
+        "NULL"
+      ],
+      "fn": "mongoDocumentGridValue",
+      "name": "grid value \"NULL\"",
+      "result": "NULL"
+    },
+    {
+      "args": [
+        "NULL"
+      ],
+      "fn": "mongoDocumentGridEditorText",
+      "name": "grid editor text \"NULL\"",
+      "result": null
+    },
+    {
+      "args": [
+        "NULL"
+      ],
+      "fn": "mongoDocumentGridDisplayText",
+      "name": "grid display text \"NULL\"",
+      "result": "\"NULL\""
+    },
+    {
+      "args": [
+        "NULL"
+      ],
+      "fn": "mongoDocumentGridExternalValue",
+      "name": "grid external \"NULL\"",
+      "result": "NULL"
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:null"
+      ],
+      "fn": "mongoDocumentDisplayValue",
+      "name": "display \"\\u0000dbx:mongo-document-grid:null\"",
+      "result": "\u0000dbx:mongo-document-grid:null"
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:null"
+      ],
+      "fn": "mongoDocumentGridValue",
+      "name": "grid value \"\\u0000dbx:mongo-document-grid:null\"",
+      "result": "\u0000dbx:mongo-document-grid:string:\u0000dbx:mongo-document-grid:null"
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:null"
+      ],
+      "fn": "mongoDocumentGridEditorText",
+      "name": "grid editor text \"\\u0000dbx:mongo-document-grid:null\"",
+      "result": "NULL"
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:null"
+      ],
+      "fn": "mongoDocumentGridDisplayText",
+      "name": "grid display text \"\\u0000dbx:mongo-document-grid:null\"",
+      "result": "NULL"
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:null"
+      ],
+      "fn": "mongoDocumentGridExternalValue",
+      "name": "grid external \"\\u0000dbx:mongo-document-grid:null\"",
+      "result": null
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:string:literal"
+      ],
+      "fn": "mongoDocumentDisplayValue",
+      "name": "display \"\\u0000dbx:mongo-document-grid:string:literal\"",
+      "result": "\u0000dbx:mongo-document-grid:string:literal"
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:string:literal"
+      ],
+      "fn": "mongoDocumentGridValue",
+      "name": "grid value \"\\u0000dbx:mongo-document-grid:string:literal\"",
+      "result": "\u0000dbx:mongo-document-grid:string:\u0000dbx:mongo-document-grid:string:literal"
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:string:literal"
+      ],
+      "fn": "mongoDocumentGridEditorText",
+      "name": "grid editor text \"\\u0000dbx:mongo-document-grid:string:literal\"",
+      "result": "literal"
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:string:literal"
+      ],
+      "fn": "mongoDocumentGridDisplayText",
+      "name": "grid display text \"\\u0000dbx:mongo-document-grid:string:literal\"",
+      "result": "\"literal\""
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:string:literal"
+      ],
+      "fn": "mongoDocumentGridExternalValue",
+      "name": "grid external \"\\u0000dbx:mongo-document-grid:string:literal\"",
+      "result": "literal"
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:other"
+      ],
+      "fn": "mongoDocumentDisplayValue",
+      "name": "display \"\\u0000dbx:mongo-document-grid:other\"",
+      "result": "\u0000dbx:mongo-document-grid:other"
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:other"
+      ],
+      "fn": "mongoDocumentGridValue",
+      "name": "grid value \"\\u0000dbx:mongo-document-grid:other\"",
+      "result": "\u0000dbx:mongo-document-grid:string:\u0000dbx:mongo-document-grid:other"
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:other"
+      ],
+      "fn": "mongoDocumentGridEditorText",
+      "name": "grid editor text \"\\u0000dbx:mongo-document-grid:other\"",
+      "result": null
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:other"
+      ],
+      "fn": "mongoDocumentGridDisplayText",
+      "name": "grid display text \"\\u0000dbx:mongo-document-grid:other\"",
+      "result": null
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:other"
+      ],
+      "fn": "mongoDocumentGridExternalValue",
+      "name": "grid external \"\\u0000dbx:mongo-document-grid:other\"",
+      "result": "\u0000dbx:mongo-document-grid:other"
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:"
+      ],
+      "fn": "mongoDocumentDisplayValue",
+      "name": "display \"\\u0000dbx:mongo-document-grid:\"",
+      "result": "\u0000dbx:mongo-document-grid:"
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:"
+      ],
+      "fn": "mongoDocumentGridValue",
+      "name": "grid value \"\\u0000dbx:mongo-document-grid:\"",
+      "result": "\u0000dbx:mongo-document-grid:string:\u0000dbx:mongo-document-grid:"
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:"
+      ],
+      "fn": "mongoDocumentGridEditorText",
+      "name": "grid editor text \"\\u0000dbx:mongo-document-grid:\"",
+      "result": null
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:"
+      ],
+      "fn": "mongoDocumentGridDisplayText",
+      "name": "grid display text \"\\u0000dbx:mongo-document-grid:\"",
+      "result": null
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:"
+      ],
+      "fn": "mongoDocumentGridExternalValue",
+      "name": "grid external \"\\u0000dbx:mongo-document-grid:\"",
+      "result": "\u0000dbx:mongo-document-grid:"
+    },
+    {
+      "args": [
+        "plain"
+      ],
+      "fn": "mongoDocumentDisplayValue",
+      "name": "display \"plain\"",
+      "result": "plain"
+    },
+    {
+      "args": [
+        "plain"
+      ],
+      "fn": "mongoDocumentGridValue",
+      "name": "grid value \"plain\"",
+      "result": "plain"
+    },
+    {
+      "args": [
+        "plain"
+      ],
+      "fn": "mongoDocumentGridEditorText",
+      "name": "grid editor text \"plain\"",
+      "result": null
+    },
+    {
+      "args": [
+        "plain"
+      ],
+      "fn": "mongoDocumentGridDisplayText",
+      "name": "grid display text \"plain\"",
+      "result": null
+    },
+    {
+      "args": [
+        "plain"
+      ],
+      "fn": "mongoDocumentGridExternalValue",
+      "name": "grid external \"plain\"",
+      "result": "plain"
+    },
+    {
+      "args": [
+        ""
+      ],
+      "fn": "mongoDocumentDisplayValue",
+      "name": "display \"\"",
+      "result": ""
+    },
+    {
+      "args": [
+        ""
+      ],
+      "fn": "mongoDocumentGridValue",
+      "name": "grid value \"\"",
+      "result": ""
+    },
+    {
+      "args": [
+        ""
+      ],
+      "fn": "mongoDocumentGridEditorText",
+      "name": "grid editor text \"\"",
+      "result": null
+    },
+    {
+      "args": [
+        ""
+      ],
+      "fn": "mongoDocumentGridDisplayText",
+      "name": "grid display text \"\"",
+      "result": null
+    },
+    {
+      "args": [
+        ""
+      ],
+      "fn": "mongoDocumentGridExternalValue",
+      "name": "grid external \"\"",
+      "result": ""
+    },
+    {
+      "args": [
+        5
+      ],
+      "fn": "mongoDocumentDisplayValue",
+      "name": "display 5",
+      "result": 5
+    },
+    {
+      "args": [
+        5
+      ],
+      "fn": "mongoDocumentGridValue",
+      "name": "grid value 5",
+      "result": 5
+    },
+    {
+      "args": [
+        5
+      ],
+      "fn": "mongoDocumentGridEditorText",
+      "name": "grid editor text 5",
+      "result": null
+    },
+    {
+      "args": [
+        5
+      ],
+      "fn": "mongoDocumentGridDisplayText",
+      "name": "grid display text 5",
+      "result": null
+    },
+    {
+      "args": [
+        5
+      ],
+      "fn": "mongoDocumentGridExternalValue",
+      "name": "grid external 5",
+      "result": 5
+    },
+    {
+      "args": [
+        true
+      ],
+      "fn": "mongoDocumentDisplayValue",
+      "name": "display true",
+      "result": true
+    },
+    {
+      "args": [
+        true
+      ],
+      "fn": "mongoDocumentGridValue",
+      "name": "grid value true",
+      "result": true
+    },
+    {
+      "args": [
+        true
+      ],
+      "fn": "mongoDocumentGridEditorText",
+      "name": "grid editor text true",
+      "result": null
+    },
+    {
+      "args": [
+        true
+      ],
+      "fn": "mongoDocumentGridDisplayText",
+      "name": "grid display text true",
+      "result": null
+    },
+    {
+      "args": [
+        true
+      ],
+      "fn": "mongoDocumentGridExternalValue",
+      "name": "grid external true",
+      "result": true
+    },
+    {
+      "args": [
+        {
+          "$numberLong": "5"
+        }
+      ],
+      "fn": "mongoDocumentDisplayValue",
+      "name": "display {\"$numberLong\":\"5\"}",
+      "result": "NumberLong(\"5\")"
+    },
+    {
+      "args": [
+        {
+          "$numberLong": "5"
+        }
+      ],
+      "fn": "mongoDocumentGridValue",
+      "name": "grid value {\"$numberLong\":\"5\"}",
+      "result": "NumberLong(\"5\")"
+    },
+    {
+      "args": [
+        {
+          "$numberLong": "5"
+        }
+      ],
+      "fn": "mongoDocumentGridEditorText",
+      "name": "grid editor text {\"$numberLong\":\"5\"}",
+      "result": null
+    },
+    {
+      "args": [
+        {
+          "$numberLong": "5"
+        }
+      ],
+      "fn": "mongoDocumentGridDisplayText",
+      "name": "grid display text {\"$numberLong\":\"5\"}",
+      "result": null
+    },
+    {
+      "args": [
+        {
+          "$numberLong": "5"
+        }
+      ],
+      "fn": "mongoDocumentGridExternalValue",
+      "name": "grid external {\"$numberLong\":\"5\"}",
+      "result": {
+        "$numberLong": "5"
+      }
+    },
+    {
+      "args": [
+        {
+          "$numberLong": 5
+        }
+      ],
+      "fn": "mongoDocumentDisplayValue",
+      "name": "display {\"$numberLong\":5}",
+      "result": {
+        "$numberLong": 5
+      }
+    },
+    {
+      "args": [
+        {
+          "$numberLong": 5
+        }
+      ],
+      "fn": "mongoDocumentGridValue",
+      "name": "grid value {\"$numberLong\":5}",
+      "result": {
+        "$numberLong": 5
+      }
+    },
+    {
+      "args": [
+        {
+          "$numberLong": 5
+        }
+      ],
+      "fn": "mongoDocumentGridEditorText",
+      "name": "grid editor text {\"$numberLong\":5}",
+      "result": null
+    },
+    {
+      "args": [
+        {
+          "$numberLong": 5
+        }
+      ],
+      "fn": "mongoDocumentGridDisplayText",
+      "name": "grid display text {\"$numberLong\":5}",
+      "result": null
+    },
+    {
+      "args": [
+        {
+          "$numberLong": 5
+        }
+      ],
+      "fn": "mongoDocumentGridExternalValue",
+      "name": "grid external {\"$numberLong\":5}",
+      "result": {
+        "$numberLong": 5
+      }
+    },
+    {
+      "args": [
+        {
+          "$numberLong": "5",
+          "x": 1
+        }
+      ],
+      "fn": "mongoDocumentDisplayValue",
+      "name": "display {\"$numberLong\":\"5\",\"x\":1}",
+      "result": {
+        "$numberLong": "5",
+        "x": 1
+      }
+    },
+    {
+      "args": [
+        {
+          "$numberLong": "5",
+          "x": 1
+        }
+      ],
+      "fn": "mongoDocumentGridValue",
+      "name": "grid value {\"$numberLong\":\"5\",\"x\":1}",
+      "result": {
+        "$numberLong": "5",
+        "x": 1
+      }
+    },
+    {
+      "args": [
+        {
+          "$numberLong": "5",
+          "x": 1
+        }
+      ],
+      "fn": "mongoDocumentGridEditorText",
+      "name": "grid editor text {\"$numberLong\":\"5\",\"x\":1}",
+      "result": null
+    },
+    {
+      "args": [
+        {
+          "$numberLong": "5",
+          "x": 1
+        }
+      ],
+      "fn": "mongoDocumentGridDisplayText",
+      "name": "grid display text {\"$numberLong\":\"5\",\"x\":1}",
+      "result": null
+    },
+    {
+      "args": [
+        {
+          "$numberLong": "5",
+          "x": 1
+        }
+      ],
+      "fn": "mongoDocumentGridExternalValue",
+      "name": "grid external {\"$numberLong\":\"5\",\"x\":1}",
+      "result": {
+        "$numberLong": "5",
+        "x": 1
+      }
+    },
+    {
+      "args": [
+        {
+          "a": 1
+        }
+      ],
+      "fn": "mongoDocumentDisplayValue",
+      "name": "display {\"a\":1}",
+      "result": {
+        "a": 1
+      }
+    },
+    {
+      "args": [
+        {
+          "a": 1
+        }
+      ],
+      "fn": "mongoDocumentGridValue",
+      "name": "grid value {\"a\":1}",
+      "result": {
+        "a": 1
+      }
+    },
+    {
+      "args": [
+        {
+          "a": 1
+        }
+      ],
+      "fn": "mongoDocumentGridEditorText",
+      "name": "grid editor text {\"a\":1}",
+      "result": null
+    },
+    {
+      "args": [
+        {
+          "a": 1
+        }
+      ],
+      "fn": "mongoDocumentGridDisplayText",
+      "name": "grid display text {\"a\":1}",
+      "result": null
+    },
+    {
+      "args": [
+        {
+          "a": 1
+        }
+      ],
+      "fn": "mongoDocumentGridExternalValue",
+      "name": "grid external {\"a\":1}",
+      "result": {
+        "a": 1
+      }
+    },
+    {
+      "args": [
+        [
+          1
+        ]
+      ],
+      "fn": "mongoDocumentDisplayValue",
+      "name": "display [1]",
+      "result": [
+        1
+      ]
+    },
+    {
+      "args": [
+        [
+          1
+        ]
+      ],
+      "fn": "mongoDocumentGridValue",
+      "name": "grid value [1]",
+      "result": [
+        1
+      ]
+    },
+    {
+      "args": [
+        [
+          1
+        ]
+      ],
+      "fn": "mongoDocumentGridEditorText",
+      "name": "grid editor text [1]",
+      "result": null
+    },
+    {
+      "args": [
+        [
+          1
+        ]
+      ],
+      "fn": "mongoDocumentGridDisplayText",
+      "name": "grid display text [1]",
+      "result": null
+    },
+    {
+      "args": [
+        [
+          1
+        ]
+      ],
+      "fn": "mongoDocumentGridExternalValue",
+      "name": "grid external [1]",
+      "result": [
+        1
+      ]
+    },
+    {
+      "args": [
+        {
+          "$oid": "507f1f77bcf86cd799439011"
+        }
+      ],
+      "fn": "mongoDocumentDisplayValue",
+      "name": "display {\"$oid\":\"507f1f77bcf86cd799439011\"}",
+      "result": {
+        "$oid": "507f1f77bcf86cd799439011"
+      }
+    },
+    {
+      "args": [
+        {
+          "$oid": "507f1f77bcf86cd799439011"
+        }
+      ],
+      "fn": "mongoDocumentGridValue",
+      "name": "grid value {\"$oid\":\"507f1f77bcf86cd799439011\"}",
+      "result": {
+        "$oid": "507f1f77bcf86cd799439011"
+      }
+    },
+    {
+      "args": [
+        {
+          "$oid": "507f1f77bcf86cd799439011"
+        }
+      ],
+      "fn": "mongoDocumentGridEditorText",
+      "name": "grid editor text {\"$oid\":\"507f1f77bcf86cd799439011\"}",
+      "result": null
+    },
+    {
+      "args": [
+        {
+          "$oid": "507f1f77bcf86cd799439011"
+        }
+      ],
+      "fn": "mongoDocumentGridDisplayText",
+      "name": "grid display text {\"$oid\":\"507f1f77bcf86cd799439011\"}",
+      "result": null
+    },
+    {
+      "args": [
+        {
+          "$oid": "507f1f77bcf86cd799439011"
+        }
+      ],
+      "fn": "mongoDocumentGridExternalValue",
+      "name": "grid external {\"$oid\":\"507f1f77bcf86cd799439011\"}",
+      "result": {
+        "$oid": "507f1f77bcf86cd799439011"
+      }
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:null"
+      ],
+      "fn": "mongoDocumentGridInputValue",
+      "name": "grid input \"\\u0000dbx:mongo-document-grid:null\"",
+      "result": "\u0000dbx:mongo-document-grid:null"
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:string:x"
+      ],
+      "fn": "mongoDocumentGridInputValue",
+      "name": "grid input \"\\u0000dbx:mongo-document-grid:string:x\"",
+      "result": "\u0000dbx:mongo-document-grid:string:x"
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:string:"
+      ],
+      "fn": "mongoDocumentGridInputValue",
+      "name": "grid input \"\\u0000dbx:mongo-document-grid:string:\"",
+      "result": "\u0000dbx:mongo-document-grid:string:"
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:foo"
+      ],
+      "fn": "mongoDocumentGridInputValue",
+      "name": "grid input \"\\u0000dbx:mongo-document-grid:foo\"",
+      "result": "\u0000dbx:mongo-document-grid:string:\u0000dbx:mongo-document-grid:foo"
+    },
+    {
+      "args": [
+        "\u0000dbx:mongo-document-grid:"
+      ],
+      "fn": "mongoDocumentGridInputValue",
+      "name": "grid input \"\\u0000dbx:mongo-document-grid:\"",
+      "result": "\u0000dbx:mongo-document-grid:string:\u0000dbx:mongo-document-grid:"
+    },
+    {
+      "args": [
+        "NULL"
+      ],
+      "fn": "mongoDocumentGridInputValue",
+      "name": "grid input \"NULL\"",
+      "result": "NULL"
+    },
+    {
+      "args": [
+        "plain"
+      ],
+      "fn": "mongoDocumentGridInputValue",
+      "name": "grid input \"plain\"",
+      "result": "plain"
+    },
+    {
+      "args": [
+        ""
+      ],
+      "fn": "mongoDocumentGridInputValue",
+      "name": "grid input \"\"",
+      "result": ""
+    },
+    {
+      "args": [
+        [
+          [
+            0,
+            "\u0000dbx:mongo-document-grid:null"
+          ]
+        ],
+        [
+          "value"
+        ],
+        {
+          "value": "before"
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "paste roundtrip null",
+      "result": {
+        "$set": {
+          "value": null
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            0,
+            "\u0000dbx:mongo-document-grid:string:\u0000dbx:mongo-document-grid:null"
+          ]
+        ],
+        [
+          "value"
+        ],
+        {
+          "value": "before"
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "paste roundtrip \"\\u0000dbx:mongo-document-grid:null\"",
+      "result": {
+        "$set": {
+          "value": "\u0000dbx:mongo-document-grid:null"
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            0,
+            "\u0000dbx:mongo-document-grid:string:\u0000dbx:mongo-document-grid:string:literal"
+          ]
+        ],
+        [
+          "value"
+        ],
+        {
+          "value": "before"
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "paste roundtrip \"\\u0000dbx:mongo-document-grid:string:literal\"",
+      "result": {
+        "$set": {
+          "value": "\u0000dbx:mongo-document-grid:string:literal"
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            0,
+            "NULL"
+          ]
+        ],
+        [
+          "value"
+        ],
+        {
+          "value": "before"
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "paste roundtrip \"NULL\"",
+      "result": {
+        "$set": {
+          "value": "NULL"
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            "bob"
+          ],
+          [
+            2,
+            "30"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {
+          "age": 5,
+          "name": "x"
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update set text and number",
+      "result": {
+        "$set": {
+          "age": 30,
+          "name": "bob"
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            null
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {
+          "name": "x"
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update unset on null",
+      "result": {
+        "$unset": {
+          "name": ""
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            0,
+            "x"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {
+          "_id": 1
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update _id is skipped",
+      "result": {}
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            "\u0000dbx:mongo-document-grid:null"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {
+          "name": "x"
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update explicit null cell",
+      "result": {
+        "$set": {
+          "name": null
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            "\u0000dbx:mongo-document-grid:string:lit"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {
+          "name": "x"
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update escaped string",
+      "result": {
+        "$set": {
+          "name": "lit"
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            2,
+            "1.10"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {
+          "age": 5
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update decimal over a number",
+      "result": {
+        "$set": {
+          "age": 1.1
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            2,
+            "1.10"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        null
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update decimal without original",
+      "result": {
+        "$set": {
+          "age": 1.1
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            2,
+            "9007199254740993"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {
+          "age": 5
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update big integer",
+      "result": {
+        "$set": {
+          "age": {
+            "$numberLong": "9007199254740993"
+          }
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            2,
+            "99999999999999999999"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {
+          "age": 5
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update integer beyond int64",
+      "result": {
+        "$set": {
+          "age": "99999999999999999999"
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            3,
+            "[1,2]"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {}
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update json array over a missing field",
+      "result": {
+        "$set": {
+          "tags": [
+            1,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            3,
+            "[1,2]"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {
+          "tags": "x"
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update json array over a string field",
+      "result": {
+        "$set": {
+          "tags": "[1,2]"
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            5
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {
+          "name": "x"
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update number input over a string field",
+      "result": {
+        "$set": {
+          "name": "5"
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            5
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {}
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update number input without original",
+      "result": {
+        "$set": {
+          "name": 5
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            true
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {
+          "name": "x"
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update bool input over a string field",
+      "result": {
+        "$set": {
+          "name": "true"
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            9,
+            "x"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {}
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update column out of range",
+      "result": {}
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            "NULL"
+          ],
+          [
+            2,
+            null
+          ],
+          [
+            4,
+            "n"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {
+          "age": 1,
+          "name": "a",
+          "note": "z"
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update mixed set and unset",
+      "result": {
+        "$set": {
+          "name": "NULL",
+          "note": "n"
+        },
+        "$unset": {
+          "age": ""
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            4,
+            "ISODate(\"2024-01-02T03:04:05Z\")"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {
+          "note": "x"
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update shell date over a string",
+      "result": {
+        "$set": {
+          "note": "ISODate(\"2024-01-02T03:04:05Z\")"
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            4,
+            "ISODate(\"2024-01-02T03:04:05Z\")"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {
+          "note": {
+            "$date": "2020"
+          }
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update shell date over a date",
+      "result": {
+        "$set": {
+          "note": {
+            "$date": "2024-01-02T03:04:05Z"
+          }
+        }
+      }
+    },
+    {
+      "args": [
+        [],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {
+          "name": "x"
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update no changes",
+      "result": {}
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            "5"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        [
+          1
+        ]
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update original is an array",
+      "result": {
+        "$set": {
+          "name": 5
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            "5"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        "x"
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update original is a string",
+      "result": {
+        "$set": {
+          "name": 5
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            "5"
+          ]
+        ],
+        [
+          "_id",
+          "",
+          "b"
+        ],
+        {}
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update empty column name",
+      "result": {}
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            "true"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {
+          "name": "x"
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update true text over a string",
+      "result": {
+        "$set": {
+          "name": "true"
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            "true"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {
+          "name": 1
+        }
+      ],
+      "fn": "buildMongoUpdateDocument",
+      "name": "update true text over a number",
+      "result": {
+        "$set": {
+          "name": true
+        }
+      }
+    },
+    {
+      "args": [
+        {
+          "_id": 1,
+          "age": 5,
+          "name": "x",
+          "note": "n"
+        },
+        [
+          [
+            1,
+            "bob"
+          ],
+          [
+            4,
+            null
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ]
+      ],
+      "fn": "applyMongoGridChangesToDocument",
+      "name": "apply set and delete",
+      "result": {
+        "_id": 1,
+        "age": 5,
+        "name": "bob"
+      }
+    },
+    {
+      "args": [
+        {
+          "_id": 1
+        },
+        [
+          [
+            0,
+            "9"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ]
+      ],
+      "fn": "applyMongoGridChangesToDocument",
+      "name": "apply _id skipped",
+      "result": {
+        "_id": 1
+      }
+    },
+    {
+      "args": [
+        {
+          "_id": 1,
+          "name": "x"
+        },
+        [
+          [
+            1,
+            "12"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ]
+      ],
+      "fn": "applyMongoGridChangesToDocument",
+      "name": "apply string field keeps the text",
+      "result": {
+        "_id": 1,
+        "name": "12"
+      }
+    },
+    {
+      "args": [
+        [
+          1
+        ],
+        [
+          [
+            1,
+            "x"
+          ]
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ]
+      ],
+      "fn": "applyMongoGridChangesToDocument",
+      "name": "apply not an object",
+      "result": [
+        1
+      ]
+    },
+    {
+      "args": [
+        [
+          "a",
+          "bob",
+          "30",
+          null,
+          "NULL"
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ]
+      ],
+      "fn": "buildMongoInsertDocument",
+      "name": "insert skips _id and null cells",
+      "result": {
+        "age": 30,
+        "name": "bob",
+        "note": null
+      }
+    },
+    {
+      "args": [
+        [
+          null,
+          "\u0000dbx:mongo-document-grid:null",
+          "\u0000dbx:mongo-document-grid:string:NULL",
+          "[1,2]",
+          "true"
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ]
+      ],
+      "fn": "buildMongoInsertDocument",
+      "name": "insert grid null and escaped string",
+      "result": {
+        "age": "NULL",
+        "name": null,
+        "note": true,
+        "tags": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "args": [
+        [
+          null,
+          null,
+          "9223372036854775807",
+          null,
+          null
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ]
+      ],
+      "fn": "buildMongoInsertDocument",
+      "name": "insert big integer",
+      "result": {
+        "age": {
+          "$numberLong": "9223372036854775807"
+        }
+      }
+    },
+    {
+      "args": [
+        [
+          null,
+          "x",
+          "y"
+        ],
+        [
+          "_id",
+          "",
+          "b"
+        ]
+      ],
+      "fn": "buildMongoInsertDocument",
+      "name": "insert empty column name",
+      "result": {
+        "b": "y"
+      }
+    },
+    {
+      "args": [
+        [
+          "507f1f77bcf86cd799439011",
+          "bob",
+          "30",
+          null,
+          null
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {}
+      ],
+      "fn": "buildMongoCopyInsertDocument",
+      "name": "copy insert keeps an object id text",
+      "result": {
+        "_id": {
+          "$oid": "507f1f77bcf86cd799439011"
+        },
+        "age": 30,
+        "name": "bob"
+      }
+    },
+    {
+      "args": [
+        [
+          "507f1f77bcf86cd799439011",
+          "bob",
+          "30",
+          null,
+          null
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {
+          "excludePrimaryKeys": true
+        }
+      ],
+      "fn": "buildMongoCopyInsertDocument",
+      "name": "copy insert excludes primary keys",
+      "result": {
+        "age": 30,
+        "name": "bob"
+      }
+    },
+    {
+      "args": [
+        [
+          "abc",
+          "bob",
+          null,
+          null,
+          null
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {}
+      ],
+      "fn": "buildMongoCopyInsertDocument",
+      "name": "copy insert non-oid id stays",
+      "result": {
+        "_id": "abc",
+        "name": "bob"
+      }
+    },
+    {
+      "args": [
+        [
+          null,
+          "\u0000dbx:mongo-document-grid:null",
+          "\u0000dbx:mongo-document-grid:string:x",
+          null,
+          null
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        {}
+      ],
+      "fn": "buildMongoCopyInsertDocument",
+      "name": "copy insert grid null",
+      "result": {
+        "age": "x",
+        "name": null
+      }
+    },
+    {
+      "args": [
+        {
+          "_id": {
+            "$oid": "507f1f77bcf86cd799439011"
+          },
+          "age": {
+            "$numberLong": "5"
+          },
+          "name": "x",
+          "tags": [
+            "a"
+          ]
+        },
+        [
+          "507f1f77bcf86cd799439011",
+          "x",
+          "NumberLong(\"5\")",
+          "[\"a\"]",
+          null
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        {}
+      ],
+      "fn": "buildMongoCopyDocumentFromOriginal",
+      "name": "copy from original keeps untouched fields",
+      "result": {
+        "_id": {
+          "$oid": "507f1f77bcf86cd799439011"
+        },
+        "age": {
+          "$numberLong": "5"
+        },
+        "name": "x",
+        "tags": [
+          "a"
+        ]
+      }
+    },
+    {
+      "args": [
+        {
+          "_id": {
+            "$oid": "507f1f77bcf86cd799439011"
+          },
+          "age": {
+            "$numberLong": "5"
+          },
+          "name": "x",
+          "tags": [
+            "a"
+          ]
+        },
+        [
+          "507f1f77bcf86cd799439011",
+          "bob",
+          "NumberLong(\"5\")",
+          "[\"a\"]",
+          null
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        [
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        {}
+      ],
+      "fn": "buildMongoCopyDocumentFromOriginal",
+      "name": "copy from original dirty cell replaces",
+      "result": {
+        "_id": {
+          "$oid": "507f1f77bcf86cd799439011"
+        },
+        "age": {
+          "$numberLong": "5"
+        },
+        "name": "bob",
+        "tags": [
+          "a"
+        ]
+      }
+    },
+    {
+      "args": [
+        {
+          "_id": {
+            "$oid": "507f1f77bcf86cd799439011"
+          },
+          "age": {
+            "$numberLong": "5"
+          },
+          "name": "x",
+          "tags": [
+            "a"
+          ]
+        },
+        [
+          "507f1f77bcf86cd799439011",
+          "x",
+          null,
+          null,
+          null
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        {
+          "excludePrimaryKeys": true
+        }
+      ],
+      "fn": "buildMongoCopyDocumentFromOriginal",
+      "name": "copy from original exclude primary keys",
+      "result": {
+        "age": {
+          "$numberLong": "5"
+        },
+        "name": "x",
+        "tags": [
+          "a"
+        ]
+      }
+    },
+    {
+      "args": [
+        {
+          "_id": {
+            "$oid": "507f1f77bcf86cd799439011"
+          },
+          "age": {
+            "$numberLong": "5"
+          },
+          "name": "x",
+          "tags": [
+            "a"
+          ]
+        },
+        [
+          "507f1f77bcf86cd799439011",
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        [
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        {}
+      ],
+      "fn": "buildMongoCopyDocumentFromOriginal",
+      "name": "copy from original dirty null cell is dropped",
+      "result": {
+        "_id": {
+          "$oid": "507f1f77bcf86cd799439011"
+        },
+        "age": {
+          "$numberLong": "5"
+        },
+        "tags": [
+          "a"
+        ]
+      }
+    },
+    {
+      "args": [
+        {
+          "_id": {
+            "$oid": "507f1f77bcf86cd799439011"
+          },
+          "age": {
+            "$numberLong": "5"
+          },
+          "name": "x",
+          "tags": [
+            "a"
+          ]
+        },
+        [
+          "507f1f77bcf86cd799439011",
+          "\u0000dbx:mongo-document-grid:null",
+          null,
+          null,
+          null
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        [
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        {}
+      ],
+      "fn": "buildMongoCopyDocumentFromOriginal",
+      "name": "copy from original dirty grid null",
+      "result": {
+        "_id": {
+          "$oid": "507f1f77bcf86cd799439011"
+        },
+        "age": {
+          "$numberLong": "5"
+        },
+        "name": null,
+        "tags": [
+          "a"
+        ]
+      }
+    },
+    {
+      "args": [
+        {
+          "_id": {
+            "$oid": "507f1f77bcf86cd799439011"
+          },
+          "age": {
+            "$numberLong": "5"
+          },
+          "name": "x",
+          "tags": [
+            "a"
+          ]
+        },
+        [
+          "507f1f77bcf86cd799439011",
+          "x",
+          "7",
+          null,
+          null
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        {}
+      ],
+      "fn": "buildMongoCopyDocumentFromOriginal",
+      "name": "copy from original dirty number text",
+      "result": {
+        "_id": {
+          "$oid": "507f1f77bcf86cd799439011"
+        },
+        "age": 7,
+        "name": "x",
+        "tags": [
+          "a"
+        ]
+      }
+    },
+    {
+      "args": [
+        [
+          1
+        ],
+        [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        {}
+      ],
+      "fn": "buildMongoCopyDocumentFromOriginal",
+      "name": "copy from original original is not an object",
+      "result": null
+    },
+    {
+      "args": [
+        null,
+        [
+          "a"
+        ],
+        [
+          "_id",
+          "name",
+          "age",
+          "tags",
+          "note"
+        ],
+        [
+          true
+        ],
+        {}
+      ],
+      "fn": "buildMongoCopyDocumentFromOriginal",
+      "name": "copy from original original is null",
+      "result": null
+    },
+    {
+      "args": [
+        null
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal null",
+      "result": "null"
+    },
+    {
+      "args": [
+        true
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal true",
+      "result": "true"
+    },
+    {
+      "args": [
+        false
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal false",
+      "result": "false"
+    },
+    {
+      "args": [
+        5
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal 5",
+      "result": "5"
+    },
+    {
+      "args": [
+        -2.5
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal -2.5",
+      "result": "-2.5"
+    },
+    {
+      "args": [
+        0
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal 0",
+      "result": "0"
+    },
+    {
+      "args": [
+        "s"
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal \"s\"",
+      "result": "\"s\""
+    },
+    {
+      "args": [
+        "q\"uote"
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal \"q\\\"uote\"",
+      "result": "\"q\\\"uote\""
+    },
+    {
+      "args": [
+        "名前\n"
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal \"名前\\n\"",
+      "result": "\"名前\\n\""
+    },
+    {
+      "args": [
+        []
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal []",
+      "result": "[]"
+    },
+    {
+      "args": [
+        [
+          1,
+          "a",
+          null
+        ]
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal [1,\"a\",null]",
+      "result": "[1,\"a\",null]"
+    },
+    {
+      "args": [
+        {}
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal {}",
+      "result": "{}"
+    },
+    {
+      "args": [
+        {
+          "a": 1,
+          "b": {
+            "c": []
+          }
+        }
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal {\"a\":1,\"b\":{\"c\":[]}}",
+      "result": "{\"a\":1,\"b\":{\"c\":[]}}"
+    },
+    {
+      "args": [
+        {
+          "a b": "c\"d"
+        }
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal {\"a b\":\"c\\\"d\"}",
+      "result": "{\"a b\":\"c\\\"d\"}"
+    },
+    {
+      "args": [
+        {
+          "$date": "2024-01-02T03:04:05Z"
+        }
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal {\"$date\":\"2024-01-02T03:04:05Z\"}",
+      "result": "ISODate(\"2024-01-02T03:04:05Z\")"
+    },
+    {
+      "args": [
+        {
+          "$date": 5
+        }
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal {\"$date\":5}",
+      "result": "EJSON.deserialize({\"$date\":5})"
+    },
+    {
+      "args": [
+        {
+          "$oid": "507f1f77bcf86cd799439011"
+        }
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal {\"$oid\":\"507f1f77bcf86cd799439011\"}",
+      "result": "ObjectId(\"507f1f77bcf86cd799439011\")"
+    },
+    {
+      "args": [
+        {
+          "$oid": "xyz"
+        }
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal {\"$oid\":\"xyz\"}",
+      "result": "EJSON.deserialize({\"$oid\":\"xyz\"})"
+    },
+    {
+      "args": [
+        {
+          "$numberLong": "9007199254740993"
+        }
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal {\"$numberLong\":\"9007199254740993\"}",
+      "result": "NumberLong(\"9007199254740993\")"
+    },
+    {
+      "args": [
+        {
+          "$numberInt": "5"
+        }
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal {\"$numberInt\":\"5\"}",
+      "result": "EJSON.deserialize({\"$numberInt\":\"5\"})"
+    },
+    {
+      "args": [
+        {
+          "$numberDecimal": "1.5"
+        }
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal {\"$numberDecimal\":\"1.5\"}",
+      "result": "EJSON.deserialize({\"$numberDecimal\":\"1.5\"})"
+    },
+    {
+      "args": [
+        {
+          "$code": "f()",
+          "$scope": {
+            "a": 1
+          }
+        }
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal {\"$code\":\"f()\",\"$scope\":{\"a\":1}}",
+      "result": "EJSON.deserialize({\"$code\":\"f()\",\"$scope\":{\"a\":1}})"
+    },
+    {
+      "args": [
+        {
+          "$binary": {
+            "base64": "AA==",
+            "subType": "00"
+          }
+        }
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal {\"$binary\":{\"base64\":\"AA==\",\"subType\":\"00\"}}",
+      "result": "EJSON.deserialize({\"$binary\":{\"base64\":\"AA==\",\"subType\":\"00\"}})"
+    },
+    {
+      "args": [
+        {
+          "$regularExpression": {
+            "options": "i",
+            "pattern": "a"
+          }
+        }
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal {\"$regularExpression\":{\"options\":\"i\",\"pattern\":\"a\"}}",
+      "result": "EJSON.deserialize({\"$regularExpression\":{\"options\":\"i\",\"pattern\":\"a\"}})"
+    },
+    {
+      "args": [
+        {
+          "x": {
+            "$date": "2024"
+          },
+          "y": [
+            {
+              "$oid": "507f1f77bcf86cd799439011"
+            }
+          ]
+        }
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal {\"x\":{\"$date\":\"2024\"},\"y\":[{\"$oid\":\"507f1f77bcf86cd799439011\"}]}",
+      "result": "{\"x\":ISODate(\"2024\"),\"y\":[ObjectId(\"507f1f77bcf86cd799439011\")]}"
+    },
+    {
+      "args": [
+        {
+          "$date": "2024",
+          "extra": 1
+        }
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal {\"$date\":\"2024\",\"extra\":1}",
+      "result": "{\"$date\":\"2024\",\"extra\":1}"
+    },
+    {
+      "args": [
+        {
+          "$undefined": true
+        }
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal {\"$undefined\":true}",
+      "result": "EJSON.deserialize({\"$undefined\":true})"
+    },
+    {
+      "args": [
+        {
+          "$minKey": 1
+        }
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal {\"$minKey\":1}",
+      "result": "EJSON.deserialize({\"$minKey\":1})"
+    },
+    {
+      "args": [
+        {
+          "$uuid": "123e4567-e89b-12d3-a456-426614174000"
+        }
+      ],
+      "fn": "formatMongoShellLiteral",
+      "name": "literal {\"$uuid\":\"123e4567-e89b-12d3-a456-426614174000\"}",
+      "result": "EJSON.deserialize({\"$uuid\":\"123e4567-e89b-12d3-a456-426614174000\"})"
+    },
+    {
+      "args": [
+        "abc"
+      ],
+      "fn": "serializeMongoDocumentId",
+      "name": "serialize id \"abc\"",
+      "result": "__dbx_mongo_string_id__\"abc\""
+    },
+    {
+      "args": [
+        "abc"
+      ],
+      "fn": "mongoDocumentIdForGrid",
+      "name": "id for grid \"abc\"",
+      "result": "abc"
+    },
+    {
+      "args": [
+        ""
+      ],
+      "fn": "serializeMongoDocumentId",
+      "name": "serialize id \"\"",
+      "result": "__dbx_mongo_string_id__\"\""
+    },
+    {
+      "args": [
+        ""
+      ],
+      "fn": "mongoDocumentIdForGrid",
+      "name": "id for grid \"\"",
+      "result": ""
+    },
+    {
+      "args": [
+        "507f1f77bcf86cd799439011"
+      ],
+      "fn": "serializeMongoDocumentId",
+      "name": "serialize id \"507f1f77bcf86cd799439011\"",
+      "result": "__dbx_mongo_string_id__\"507f1f77bcf86cd799439011\""
+    },
+    {
+      "args": [
+        "507f1f77bcf86cd799439011"
+      ],
+      "fn": "mongoDocumentIdForGrid",
+      "name": "id for grid \"507f1f77bcf86cd799439011\"",
+      "result": "507f1f77bcf86cd799439011"
+    },
+    {
+      "args": [
+        {
+          "$oid": "507f1f77bcf86cd799439011"
+        }
+      ],
+      "fn": "serializeMongoDocumentId",
+      "name": "serialize id {\"$oid\":\"507f1f77bcf86cd799439011\"}",
+      "result": "{\"$oid\":\"507f1f77bcf86cd799439011\"}"
+    },
+    {
+      "args": [
+        {
+          "$oid": "507f1f77bcf86cd799439011"
+        }
+      ],
+      "fn": "mongoDocumentIdForGrid",
+      "name": "id for grid {\"$oid\":\"507f1f77bcf86cd799439011\"}",
+      "result": "507f1f77bcf86cd799439011"
+    },
+    {
+      "args": [
+        {
+          "$numberLong": "5"
+        }
+      ],
+      "fn": "serializeMongoDocumentId",
+      "name": "serialize id {\"$numberLong\":\"5\"}",
+      "result": "{\"$numberLong\":\"5\"}"
+    },
+    {
+      "args": [
+        {
+          "$numberLong": "5"
+        }
+      ],
+      "fn": "mongoDocumentIdForGrid",
+      "name": "id for grid {\"$numberLong\":\"5\"}",
+      "result": "5"
+    },
+    {
+      "args": [
+        {
+          "$oid": 5
+        }
+      ],
+      "fn": "serializeMongoDocumentId",
+      "name": "serialize id {\"$oid\":5}",
+      "result": "[object Object]"
+    },
+    {
+      "args": [
+        {
+          "$oid": 5
+        }
+      ],
+      "fn": "mongoDocumentIdForGrid",
+      "name": "id for grid {\"$oid\":5}",
+      "result": "{\"$oid\":5}"
+    },
+    {
+      "args": [
+        {
+          "$numberLong": "5",
+          "x": 1
+        }
+      ],
+      "fn": "serializeMongoDocumentId",
+      "name": "serialize id {\"$numberLong\":\"5\",\"x\":1}",
+      "result": "[object Object]"
+    },
+    {
+      "args": [
+        {
+          "$numberLong": "5",
+          "x": 1
+        }
+      ],
+      "fn": "mongoDocumentIdForGrid",
+      "name": "id for grid {\"$numberLong\":\"5\",\"x\":1}",
+      "result": "{\"$numberLong\":\"5\",\"x\":1}"
+    },
+    {
+      "args": [
+        5
+      ],
+      "fn": "serializeMongoDocumentId",
+      "name": "serialize id 5",
+      "result": "5"
+    },
+    {
+      "args": [
+        5
+      ],
+      "fn": "mongoDocumentIdForGrid",
+      "name": "id for grid 5",
+      "result": 5
+    },
+    {
+      "args": [
+        -1.5
+      ],
+      "fn": "serializeMongoDocumentId",
+      "name": "serialize id -1.5",
+      "result": "-1.5"
+    },
+    {
+      "args": [
+        -1.5
+      ],
+      "fn": "mongoDocumentIdForGrid",
+      "name": "id for grid -1.5",
+      "result": -1.5
+    },
+    {
+      "args": [
+        true
+      ],
+      "fn": "serializeMongoDocumentId",
+      "name": "serialize id true",
+      "result": "true"
+    },
+    {
+      "args": [
+        true
+      ],
+      "fn": "mongoDocumentIdForGrid",
+      "name": "id for grid true",
+      "result": true
+    },
+    {
+      "args": [
+        null
+      ],
+      "fn": "serializeMongoDocumentId",
+      "name": "serialize id null",
+      "result": "null"
+    },
+    {
+      "args": [
+        null
+      ],
+      "fn": "mongoDocumentIdForGrid",
+      "name": "id for grid null",
+      "result": null
+    },
+    {
+      "args": [
+        [
+          1,
+          2
+        ]
+      ],
+      "fn": "serializeMongoDocumentId",
+      "name": "serialize id [1,2]",
+      "result": "1,2"
+    },
+    {
+      "args": [
+        [
+          1,
+          2
+        ]
+      ],
+      "fn": "mongoDocumentIdForGrid",
+      "name": "id for grid [1,2]",
+      "result": "[1,2]"
+    },
+    {
+      "args": [
+        {
+          "a": 1
+        }
+      ],
+      "fn": "serializeMongoDocumentId",
+      "name": "serialize id {\"a\":1}",
+      "result": "[object Object]"
+    },
+    {
+      "args": [
+        {
+          "a": 1
+        }
+      ],
+      "fn": "mongoDocumentIdForGrid",
+      "name": "id for grid {\"a\":1}",
+      "result": "{\"a\":1}"
+    },
+    {
+      "args": [
+        []
+      ],
+      "fn": "serializeMongoDocumentId",
+      "name": "serialize id []",
+      "result": ""
+    },
+    {
+      "args": [
+        []
+      ],
+      "fn": "mongoDocumentIdForGrid",
+      "name": "id for grid []",
+      "result": "[]"
+    },
+    {
+      "args": [
+        {}
+      ],
+      "fn": "serializeMongoDocumentId",
+      "name": "serialize id {}",
+      "result": "[object Object]"
+    },
+    {
+      "args": [
+        {}
+      ],
+      "fn": "mongoDocumentIdForGrid",
+      "name": "id for grid {}",
+      "result": "{}"
+    },
+    {
+      "args": [
+        "q\"x"
+      ],
+      "fn": "serializeMongoDocumentId",
+      "name": "serialize id \"q\\\"x\"",
+      "result": "__dbx_mongo_string_id__\"q\\\"x\""
+    },
+    {
+      "args": [
+        "q\"x"
+      ],
+      "fn": "mongoDocumentIdForGrid",
+      "name": "id for grid \"q\\\"x\"",
+      "result": "q\"x"
+    },
+    {
+      "args": [
+        [
+          {
+            "a": 1
+          },
+          {
+            "a": 2.5
+          }
+        ],
+        [
+          "a"
+        ]
+      ],
+      "fn": "mongoDocumentGridColumnTypes",
+      "name": "column types numbers",
+      "result": [
+        "number"
+      ]
+    },
+    {
+      "args": [
+        [
+          {
+            "a": {
+              "$numberInt": "1"
+            }
+          },
+          {
+            "a": {
+              "$numberLong": "2"
+            }
+          }
+        ],
+        [
+          "a"
+        ]
+      ],
+      "fn": "mongoDocumentGridColumnTypes",
+      "name": "column types int32 and int64 mix",
+      "result": [
+        "number"
+      ]
+    },
+    {
+      "args": [
+        [
+          {
+            "a": {
+              "$numberLong": "1"
+            }
+          },
+          {
+            "a": {
+              "$numberLong": "2"
+            }
+          }
+        ],
+        [
+          "a"
+        ]
+      ],
+      "fn": "mongoDocumentGridColumnTypes",
+      "name": "column types same wrapper",
+      "result": [
+        "int64"
+      ]
+    },
+    {
+      "args": [
+        [
+          {
+            "a": 1
+          },
+          {
+            "a": {
+              "$numberDouble": "2"
+            }
+          }
+        ],
+        [
+          "a"
+        ]
+      ],
+      "fn": "mongoDocumentGridColumnTypes",
+      "name": "column types number and wrapper",
+      "result": [
+        "number"
+      ]
+    },
+    {
+      "args": [
+        [
+          {
+            "a": {
+              "$numberDouble": "1"
+            }
+          },
+          {
+            "a": {
+              "$numberDecimal": "2"
+            }
+          }
+        ],
+        [
+          "a"
+        ]
+      ],
+      "fn": "mongoDocumentGridColumnTypes",
+      "name": "column types double and decimal",
+      "result": [
+        "number"
+      ]
+    },
+    {
+      "args": [
+        [
+          {
+            "a": 1
+          },
+          {
+            "a": "x"
+          }
+        ],
+        [
+          "a"
+        ]
+      ],
+      "fn": "mongoDocumentGridColumnTypes",
+      "name": "column types string breaks it",
+      "result": [
+        ""
+      ]
+    },
+    {
+      "args": [
+        [
+          {
+            "a": null
+          },
+          {},
+          {
+            "a": 3
+          }
+        ],
+        [
+          "a"
+        ]
+      ],
+      "fn": "mongoDocumentGridColumnTypes",
+      "name": "column types null and missing are skipped",
+      "result": [
+        "number"
+      ]
+    },
+    {
+      "args": [
+        [
+          {
+            "a": null
+          }
+        ],
+        [
+          "a"
+        ]
+      ],
+      "fn": "mongoDocumentGridColumnTypes",
+      "name": "column types only null",
+      "result": [
+        ""
+      ]
+    },
+    {
+      "args": [
+        [
+          {
+            "a": {
+              "$numberLong": 5
+            }
+          }
+        ],
+        [
+          "a"
+        ]
+      ],
+      "fn": "mongoDocumentGridColumnTypes",
+      "name": "column types wrapper with a non-string",
+      "result": [
+        ""
+      ]
+    },
+    {
+      "args": [
+        [
+          {
+            "a": {
+              "$numberLong": "5",
+              "b": 1
+            }
+          }
+        ],
+        [
+          "a"
+        ]
+      ],
+      "fn": "mongoDocumentGridColumnTypes",
+      "name": "column types wrapper with two keys",
+      "result": [
+        ""
+      ]
+    },
+    {
+      "args": [
+        [
+          {
+            "a": [
+              1
+            ]
+          }
+        ],
+        [
+          "a"
+        ]
+      ],
+      "fn": "mongoDocumentGridColumnTypes",
+      "name": "column types array",
+      "result": [
+        ""
+      ]
+    },
+    {
+      "args": [
+        [
+          {
+            "a": {
+              "b": 1
+            }
+          }
+        ],
+        [
+          "a"
+        ]
+      ],
+      "fn": "mongoDocumentGridColumnTypes",
+      "name": "column types object",
+      "result": [
+        ""
+      ]
+    },
+    {
+      "args": [
+        [
+          {
+            "a": true
+          }
+        ],
+        [
+          "a"
+        ]
+      ],
+      "fn": "mongoDocumentGridColumnTypes",
+      "name": "column types bool",
+      "result": [
+        ""
+      ]
+    },
+    {
+      "args": [
+        [
+          {
+            "a": 1,
+            "b": "x",
+            "c": {
+              "$numberInt": "1"
+            }
+          }
+        ],
+        [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      ],
+      "fn": "mongoDocumentGridColumnTypes",
+      "name": "column types several columns",
+      "result": [
+        "number",
+        "",
+        "int32",
+        ""
+      ]
+    },
+    {
+      "args": [
+        [],
+        [
+          "a"
+        ]
+      ],
+      "fn": "mongoDocumentGridColumnTypes",
+      "name": "column types no documents",
+      "result": [
+        ""
+      ]
+    },
+    {
+      "args": [
+        {
+          "$oid": "x"
+        }
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type {\"$oid\":\"x\"}",
+      "result": "objectId"
+    },
+    {
+      "args": [
+        {
+          "$date": "x"
+        }
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type {\"$date\":\"x\"}",
+      "result": "date"
+    },
+    {
+      "args": [
+        {
+          "$numberLong": "1"
+        }
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type {\"$numberLong\":\"1\"}",
+      "result": "int64"
+    },
+    {
+      "args": [
+        {
+          "$numberInt": "1"
+        }
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type {\"$numberInt\":\"1\"}",
+      "result": "int32"
+    },
+    {
+      "args": [
+        {
+          "$numberDouble": "1"
+        }
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type {\"$numberDouble\":\"1\"}",
+      "result": "double"
+    },
+    {
+      "args": [
+        {
+          "$numberDecimal": "1"
+        }
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type {\"$numberDecimal\":\"1\"}",
+      "result": "decimal128"
+    },
+    {
+      "args": [
+        {
+          "$binary": {}
+        }
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type {\"$binary\":{}}",
+      "result": "binary"
+    },
+    {
+      "args": [
+        {
+          "$code": "x"
+        }
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type {\"$code\":\"x\"}",
+      "result": "javascript"
+    },
+    {
+      "args": [
+        {
+          "$code": "x",
+          "$scope": {}
+        }
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type {\"$code\":\"x\",\"$scope\":{}}",
+      "result": "javascript"
+    },
+    {
+      "args": [
+        {
+          "$regularExpression": {}
+        }
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type {\"$regularExpression\":{}}",
+      "result": "regex"
+    },
+    {
+      "args": [
+        {
+          "$timestamp": {}
+        }
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type {\"$timestamp\":{}}",
+      "result": "timestamp"
+    },
+    {
+      "args": [
+        {
+          "$symbol": "x"
+        }
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type {\"$symbol\":\"x\"}",
+      "result": "symbol"
+    },
+    {
+      "args": [
+        {
+          "$uuid": "x"
+        }
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type {\"$uuid\":\"x\"}",
+      "result": "uuid"
+    },
+    {
+      "args": [
+        {
+          "$maxKey": 1
+        }
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type {\"$maxKey\":1}",
+      "result": "maxKey"
+    },
+    {
+      "args": [
+        {
+          "$minKey": 1
+        }
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type {\"$minKey\":1}",
+      "result": "minKey"
+    },
+    {
+      "args": [
+        {
+          "$undefined": true
+        }
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type {\"$undefined\":true}",
+      "result": "undefined"
+    },
+    {
+      "args": [
+        {
+          "$dbPointer": {}
+        }
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type {\"$dbPointer\":{}}",
+      "result": "dbPointer"
+    },
+    {
+      "args": [
+        {
+          "a": 1
+        }
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type {\"a\":1}",
+      "result": null
+    },
+    {
+      "args": [
+        {
+          "$oid": "x",
+          "b": 1
+        }
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type {\"$oid\":\"x\",\"b\":1}",
+      "result": null
+    },
+    {
+      "args": [
+        {}
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type {}",
+      "result": null
+    },
+    {
+      "args": [
+        []
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type []",
+      "result": null
+    },
+    {
+      "args": [
+        null
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type null",
+      "result": null
+    },
+    {
+      "args": [
+        "s"
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type \"s\"",
+      "result": null
+    },
+    {
+      "args": [
+        5
+      ],
+      "fn": "mongoExtendedJsonValueType",
+      "name": "extended type 5",
+      "result": null
+    }
+  ]
+}

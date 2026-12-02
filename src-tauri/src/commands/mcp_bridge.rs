@@ -423,9 +423,9 @@ mod tests {
         bridge_request_is_local_client, effective_database_execution_policy, ensure_connection_in_mcp_scope,
         ensure_mcp_connection_sql_write_allowed, ensure_mcp_execute_and_show_supported,
         ensure_mcp_mongo_pipeline_target_allowed_by_id, ensure_mcp_sql_database_switch_allowed,
-        mongo_filter_is_effectively_unbounded, mongo_pipeline_has_write_stage,
-        parse_content_length, read_bridge_request,
-        resolve_connection, resolve_mongo_database, resolve_mongo_target_values, write_port_file, AppState,
+        mongo_filter_is_effectively_unbounded, mongo_pipeline_has_write_stage, parse_content_length,
+        read_bridge_request, resolve_connection, resolve_mongo_database, resolve_mongo_target_values, write_port_file,
+        AppState,
     };
     use dbx_core::models::connection::{ConnectionConfig, DatabaseType};
     use dbx_core::storage::{McpConnectionPolicy, McpDatabasePolicy, McpDatabaseScope, McpGlobalPolicy, Storage};

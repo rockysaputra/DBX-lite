@@ -1,0 +1,4272 @@
+{
+  "generatedBy": "scripts/gpui/table-import-parity.mjs",
+  "importDataTypeForDatabase": [
+    {
+      "db": "mysql",
+      "result": "TINYINT(1)",
+      "type": "boolean"
+    },
+    {
+      "db": "postgres",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "sqlite",
+      "result": "INTEGER",
+      "type": "boolean"
+    },
+    {
+      "db": "rqlite",
+      "result": "INTEGER",
+      "type": "boolean"
+    },
+    {
+      "db": "turso",
+      "result": "INTEGER",
+      "type": "boolean"
+    },
+    {
+      "db": "cloudflare-d1",
+      "result": "INTEGER",
+      "type": "boolean"
+    },
+    {
+      "db": "redis",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "duckdb",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "clickhouse",
+      "result": "UInt8",
+      "type": "boolean"
+    },
+    {
+      "db": "sqlserver",
+      "result": "BIT",
+      "type": "boolean"
+    },
+    {
+      "db": "mongodb",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "dynamodb",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "oracle",
+      "result": "NUMBER(1)",
+      "type": "boolean"
+    },
+    {
+      "db": "elasticsearch",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "easysearch",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "meilisearch",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "hbase",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "qdrant",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "chromadb",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "milvus",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "weaviate",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "doris",
+      "result": "TINYINT(1)",
+      "type": "boolean"
+    },
+    {
+      "db": "starrocks",
+      "result": "TINYINT(1)",
+      "type": "boolean"
+    },
+    {
+      "db": "manticoresearch",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "redshift",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "dameng",
+      "result": "NUMBER(1)",
+      "type": "boolean"
+    },
+    {
+      "db": "kingbase",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "highgo",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "uxdb",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "vastbase",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "goldendb",
+      "result": "TINYINT(1)",
+      "type": "boolean"
+    },
+    {
+      "db": "databend",
+      "result": "TINYINT(1)",
+      "type": "boolean"
+    },
+    {
+      "db": "gaussdb",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "kwdb",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "yashandb",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "databricks",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "saphana",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "teradata",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "vertica",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "firebird",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "exasol",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "opengauss",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "questdb",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "oceanbase-oracle",
+      "result": "NUMBER(1)",
+      "type": "boolean"
+    },
+    {
+      "db": "gbase",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "access",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "h2",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "snowflake",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "trino",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "prestosql",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "hive",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "argo",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "kyuubi",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "impala",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "db2",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "informix",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "neo4j",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "cassandra",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "bigquery",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "spanner",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "kylin",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "ignite",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "ignite3",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "sundb",
+      "result": "TINYINT(1)",
+      "type": "boolean"
+    },
+    {
+      "db": "oscar",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "tdengine",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "xugu",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "etcd",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "zookeeper",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "nacos",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "consul",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "mq",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "mqtt",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "iotdb",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "iris",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "influxdb",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "influxdb3",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "victoriametrics",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "jdbc",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "spark",
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "result": "BOOLEAN",
+      "type": "boolean"
+    },
+    {
+      "db": "mysql",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "postgres",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "sqlite",
+      "result": "INTEGER",
+      "type": "integer"
+    },
+    {
+      "db": "rqlite",
+      "result": "INTEGER",
+      "type": "integer"
+    },
+    {
+      "db": "turso",
+      "result": "INTEGER",
+      "type": "integer"
+    },
+    {
+      "db": "cloudflare-d1",
+      "result": "INTEGER",
+      "type": "integer"
+    },
+    {
+      "db": "redis",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "duckdb",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "clickhouse",
+      "result": "Int64",
+      "type": "integer"
+    },
+    {
+      "db": "sqlserver",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "mongodb",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "dynamodb",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "oracle",
+      "result": "NUMBER(19)",
+      "type": "integer"
+    },
+    {
+      "db": "elasticsearch",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "easysearch",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "meilisearch",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "hbase",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "qdrant",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "chromadb",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "milvus",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "weaviate",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "doris",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "starrocks",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "manticoresearch",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "redshift",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "dameng",
+      "result": "NUMBER(19)",
+      "type": "integer"
+    },
+    {
+      "db": "kingbase",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "highgo",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "uxdb",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "vastbase",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "goldendb",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "databend",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "gaussdb",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "kwdb",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "yashandb",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "databricks",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "saphana",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "teradata",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "vertica",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "firebird",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "exasol",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "opengauss",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "questdb",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "oceanbase-oracle",
+      "result": "NUMBER(19)",
+      "type": "integer"
+    },
+    {
+      "db": "gbase",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "access",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "h2",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "snowflake",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "trino",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "prestosql",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "hive",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "argo",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "kyuubi",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "impala",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "db2",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "informix",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "neo4j",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "cassandra",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "bigquery",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "spanner",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "kylin",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "ignite",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "ignite3",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "sundb",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "oscar",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "tdengine",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "xugu",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "etcd",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "zookeeper",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "nacos",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "consul",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "mq",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "mqtt",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "iotdb",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "iris",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "influxdb",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "influxdb3",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "victoriametrics",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "jdbc",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "spark",
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "result": "BIGINT",
+      "type": "integer"
+    },
+    {
+      "db": "mysql",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "postgres",
+      "result": "DOUBLE PRECISION",
+      "type": "decimal"
+    },
+    {
+      "db": "sqlite",
+      "result": "REAL",
+      "type": "decimal"
+    },
+    {
+      "db": "rqlite",
+      "result": "REAL",
+      "type": "decimal"
+    },
+    {
+      "db": "turso",
+      "result": "REAL",
+      "type": "decimal"
+    },
+    {
+      "db": "cloudflare-d1",
+      "result": "REAL",
+      "type": "decimal"
+    },
+    {
+      "db": "redis",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "duckdb",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "clickhouse",
+      "result": "Float64",
+      "type": "decimal"
+    },
+    {
+      "db": "sqlserver",
+      "result": "FLOAT",
+      "type": "decimal"
+    },
+    {
+      "db": "mongodb",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "dynamodb",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "oracle",
+      "result": "BINARY_DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "elasticsearch",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "easysearch",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "meilisearch",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "hbase",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "qdrant",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "chromadb",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "milvus",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "weaviate",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "doris",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "starrocks",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "manticoresearch",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "redshift",
+      "result": "DOUBLE PRECISION",
+      "type": "decimal"
+    },
+    {
+      "db": "dameng",
+      "result": "BINARY_DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "kingbase",
+      "result": "DOUBLE PRECISION",
+      "type": "decimal"
+    },
+    {
+      "db": "highgo",
+      "result": "DOUBLE PRECISION",
+      "type": "decimal"
+    },
+    {
+      "db": "uxdb",
+      "result": "DOUBLE PRECISION",
+      "type": "decimal"
+    },
+    {
+      "db": "vastbase",
+      "result": "DOUBLE PRECISION",
+      "type": "decimal"
+    },
+    {
+      "db": "goldendb",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "databend",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "gaussdb",
+      "result": "DOUBLE PRECISION",
+      "type": "decimal"
+    },
+    {
+      "db": "kwdb",
+      "result": "DOUBLE PRECISION",
+      "type": "decimal"
+    },
+    {
+      "db": "yashandb",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "databricks",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "saphana",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "teradata",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "vertica",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "firebird",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "exasol",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "opengauss",
+      "result": "DOUBLE PRECISION",
+      "type": "decimal"
+    },
+    {
+      "db": "questdb",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "oceanbase-oracle",
+      "result": "BINARY_DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "gbase",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "access",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "h2",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "snowflake",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "trino",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "prestosql",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "hive",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "argo",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "kyuubi",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "impala",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "db2",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "informix",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "neo4j",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "cassandra",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "bigquery",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "spanner",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "kylin",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "ignite",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "ignite3",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "sundb",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "oscar",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "tdengine",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "xugu",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "etcd",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "zookeeper",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "nacos",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "consul",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "mq",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "mqtt",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "iotdb",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "iris",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "influxdb",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "influxdb3",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "victoriametrics",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "jdbc",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "spark",
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "result": "DOUBLE",
+      "type": "decimal"
+    },
+    {
+      "db": "mysql",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "postgres",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "sqlite",
+      "result": "TEXT",
+      "type": "date"
+    },
+    {
+      "db": "rqlite",
+      "result": "TEXT",
+      "type": "date"
+    },
+    {
+      "db": "turso",
+      "result": "TEXT",
+      "type": "date"
+    },
+    {
+      "db": "cloudflare-d1",
+      "result": "TEXT",
+      "type": "date"
+    },
+    {
+      "db": "redis",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "duckdb",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "clickhouse",
+      "result": "Date",
+      "type": "date"
+    },
+    {
+      "db": "sqlserver",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "mongodb",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "dynamodb",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "oracle",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "elasticsearch",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "easysearch",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "meilisearch",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "hbase",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "qdrant",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "chromadb",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "milvus",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "weaviate",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "doris",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "starrocks",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "manticoresearch",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "redshift",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "dameng",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "kingbase",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "highgo",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "uxdb",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "vastbase",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "goldendb",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "databend",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "gaussdb",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "kwdb",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "yashandb",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "databricks",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "saphana",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "teradata",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "vertica",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "firebird",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "exasol",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "opengauss",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "questdb",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "oceanbase-oracle",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "gbase",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "access",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "h2",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "snowflake",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "trino",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "prestosql",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "hive",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "argo",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "kyuubi",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "impala",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "db2",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "informix",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "neo4j",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "cassandra",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "bigquery",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "spanner",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "kylin",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "ignite",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "ignite3",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "sundb",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "oscar",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "tdengine",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "xugu",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "etcd",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "zookeeper",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "nacos",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "consul",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "mq",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "mqtt",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "iotdb",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "iris",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "influxdb",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "influxdb3",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "victoriametrics",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "jdbc",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "spark",
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "result": "DATE",
+      "type": "date"
+    },
+    {
+      "db": "mysql",
+      "result": "DATETIME",
+      "type": "timestamp"
+    },
+    {
+      "db": "postgres",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "sqlite",
+      "result": "TEXT",
+      "type": "timestamp"
+    },
+    {
+      "db": "rqlite",
+      "result": "TEXT",
+      "type": "timestamp"
+    },
+    {
+      "db": "turso",
+      "result": "TEXT",
+      "type": "timestamp"
+    },
+    {
+      "db": "cloudflare-d1",
+      "result": "TEXT",
+      "type": "timestamp"
+    },
+    {
+      "db": "redis",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "duckdb",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "clickhouse",
+      "result": "DateTime64",
+      "type": "timestamp"
+    },
+    {
+      "db": "sqlserver",
+      "result": "DATETIME2",
+      "type": "timestamp"
+    },
+    {
+      "db": "mongodb",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "dynamodb",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "oracle",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "elasticsearch",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "easysearch",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "meilisearch",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "hbase",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "qdrant",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "chromadb",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "milvus",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "weaviate",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "doris",
+      "result": "DATETIME",
+      "type": "timestamp"
+    },
+    {
+      "db": "starrocks",
+      "result": "DATETIME",
+      "type": "timestamp"
+    },
+    {
+      "db": "manticoresearch",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "redshift",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "dameng",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "kingbase",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "highgo",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "uxdb",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "vastbase",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "goldendb",
+      "result": "DATETIME",
+      "type": "timestamp"
+    },
+    {
+      "db": "databend",
+      "result": "DATETIME",
+      "type": "timestamp"
+    },
+    {
+      "db": "gaussdb",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "kwdb",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "yashandb",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "databricks",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "saphana",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "teradata",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "vertica",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "firebird",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "exasol",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "opengauss",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "questdb",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "oceanbase-oracle",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "gbase",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "access",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "h2",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "snowflake",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "trino",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "prestosql",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "hive",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "argo",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "kyuubi",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "impala",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "db2",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "informix",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "neo4j",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "cassandra",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "bigquery",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "spanner",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "kylin",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "ignite",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "ignite3",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "sundb",
+      "result": "DATETIME",
+      "type": "timestamp"
+    },
+    {
+      "db": "oscar",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "tdengine",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "xugu",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "etcd",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "zookeeper",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "nacos",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "consul",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "mq",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "mqtt",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "iotdb",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "iris",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "influxdb",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "influxdb3",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "victoriametrics",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "jdbc",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "spark",
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "result": "TIMESTAMP",
+      "type": "timestamp"
+    },
+    {
+      "db": "mysql",
+      "result": "JSON",
+      "type": "json"
+    },
+    {
+      "db": "postgres",
+      "result": "JSONB",
+      "type": "json"
+    },
+    {
+      "db": "sqlite",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "rqlite",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "turso",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "cloudflare-d1",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "redis",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "duckdb",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "clickhouse",
+      "result": "String",
+      "type": "json"
+    },
+    {
+      "db": "sqlserver",
+      "result": "NVARCHAR(MAX)",
+      "type": "json"
+    },
+    {
+      "db": "mongodb",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "dynamodb",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "oracle",
+      "result": "CLOB",
+      "type": "json"
+    },
+    {
+      "db": "elasticsearch",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "easysearch",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "meilisearch",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "hbase",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "qdrant",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "chromadb",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "milvus",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "weaviate",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "doris",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "starrocks",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "manticoresearch",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "redshift",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "dameng",
+      "result": "CLOB",
+      "type": "json"
+    },
+    {
+      "db": "kingbase",
+      "result": "JSONB",
+      "type": "json"
+    },
+    {
+      "db": "highgo",
+      "result": "JSONB",
+      "type": "json"
+    },
+    {
+      "db": "uxdb",
+      "result": "JSONB",
+      "type": "json"
+    },
+    {
+      "db": "vastbase",
+      "result": "JSONB",
+      "type": "json"
+    },
+    {
+      "db": "goldendb",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "databend",
+      "result": "JSON",
+      "type": "json"
+    },
+    {
+      "db": "gaussdb",
+      "result": "JSONB",
+      "type": "json"
+    },
+    {
+      "db": "kwdb",
+      "result": "JSONB",
+      "type": "json"
+    },
+    {
+      "db": "yashandb",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "databricks",
+      "result": "STRING",
+      "type": "json"
+    },
+    {
+      "db": "saphana",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "teradata",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "vertica",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "firebird",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "exasol",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "opengauss",
+      "result": "JSONB",
+      "type": "json"
+    },
+    {
+      "db": "questdb",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "oceanbase-oracle",
+      "result": "CLOB",
+      "type": "json"
+    },
+    {
+      "db": "gbase",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "access",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "h2",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "snowflake",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "trino",
+      "result": "STRING",
+      "type": "json"
+    },
+    {
+      "db": "prestosql",
+      "result": "STRING",
+      "type": "json"
+    },
+    {
+      "db": "hive",
+      "result": "STRING",
+      "type": "json"
+    },
+    {
+      "db": "argo",
+      "result": "STRING",
+      "type": "json"
+    },
+    {
+      "db": "kyuubi",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "impala",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "db2",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "informix",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "neo4j",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "cassandra",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "bigquery",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "spanner",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "kylin",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "ignite",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "ignite3",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "sundb",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "oscar",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "tdengine",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "xugu",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "etcd",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "zookeeper",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "nacos",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "consul",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "mq",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "mqtt",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "iotdb",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "iris",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "influxdb",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "influxdb3",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "victoriametrics",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "jdbc",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "spark",
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "result": "TEXT",
+      "type": "json"
+    },
+    {
+      "db": "mysql",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "postgres",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "sqlite",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "rqlite",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "turso",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "cloudflare-d1",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "redis",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "duckdb",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "clickhouse",
+      "result": "String",
+      "type": "text"
+    },
+    {
+      "db": "sqlserver",
+      "result": "NVARCHAR(MAX)",
+      "type": "text"
+    },
+    {
+      "db": "mongodb",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "dynamodb",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "oracle",
+      "result": "CLOB",
+      "type": "text"
+    },
+    {
+      "db": "elasticsearch",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "easysearch",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "meilisearch",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "hbase",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "qdrant",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "chromadb",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "milvus",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "weaviate",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "doris",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "starrocks",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "manticoresearch",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "redshift",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "dameng",
+      "result": "CLOB",
+      "type": "text"
+    },
+    {
+      "db": "kingbase",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "highgo",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "uxdb",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "vastbase",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "goldendb",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "databend",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "gaussdb",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "kwdb",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "yashandb",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "databricks",
+      "result": "STRING",
+      "type": "text"
+    },
+    {
+      "db": "saphana",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "teradata",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "vertica",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "firebird",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "exasol",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "opengauss",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "questdb",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "oceanbase-oracle",
+      "result": "CLOB",
+      "type": "text"
+    },
+    {
+      "db": "gbase",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "access",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "h2",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "snowflake",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "trino",
+      "result": "STRING",
+      "type": "text"
+    },
+    {
+      "db": "prestosql",
+      "result": "STRING",
+      "type": "text"
+    },
+    {
+      "db": "hive",
+      "result": "STRING",
+      "type": "text"
+    },
+    {
+      "db": "argo",
+      "result": "STRING",
+      "type": "text"
+    },
+    {
+      "db": "kyuubi",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "impala",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "db2",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "informix",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "neo4j",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "cassandra",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "bigquery",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "spanner",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "kylin",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "ignite",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "ignite3",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "sundb",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "oscar",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "tdengine",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "xugu",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "etcd",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "zookeeper",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "nacos",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "consul",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "mq",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "mqtt",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "iotdb",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "iris",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "influxdb",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "influxdb3",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "victoriametrics",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "jdbc",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "db": "spark",
+      "result": "TEXT",
+      "type": "text"
+    },
+    {
+      "result": "TEXT",
+      "type": "text"
+    }
+  ],
+  "sourceHashes": {
+    "lib/table/tableImport.ts": "9c63af94b83c22edfeb36fb30afbf17df9e5e179a2023e5fdfc33e7fd848cdd8"
+  },
+  "suggestImportTargetDataTypes": [
+    {
+      "columns": [
+        "id",
+        "code",
+        "amount",
+        "created_at"
+      ],
+      "db": "mysql",
+      "name": "spec: leading zeros, decimals, timestamps",
+      "result": {
+        "amount": "DOUBLE",
+        "code": "TEXT",
+        "created_at": "DATETIME",
+        "id": "BIGINT"
+      },
+      "rows": [
+        [
+          "1001",
+          "00123",
+          "12.5",
+          "2026-07-07 08:15:00"
+        ],
+        [
+          "1002",
+          "00456",
+          "13.75",
+          "2026-07-07 09:15:00"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "id",
+        "code",
+        "amount",
+        "created_at"
+      ],
+      "db": "postgres",
+      "name": "spec: leading zeros, decimals, timestamps",
+      "result": {
+        "amount": "DOUBLE PRECISION",
+        "code": "TEXT",
+        "created_at": "TIMESTAMP",
+        "id": "BIGINT"
+      },
+      "rows": [
+        [
+          "1001",
+          "00123",
+          "12.5",
+          "2026-07-07 08:15:00"
+        ],
+        [
+          "1002",
+          "00456",
+          "13.75",
+          "2026-07-07 09:15:00"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "id",
+        "code",
+        "amount",
+        "created_at"
+      ],
+      "db": "sqlite",
+      "name": "spec: leading zeros, decimals, timestamps",
+      "result": {
+        "amount": "REAL",
+        "code": "TEXT",
+        "created_at": "TEXT",
+        "id": "INTEGER"
+      },
+      "rows": [
+        [
+          "1001",
+          "00123",
+          "12.5",
+          "2026-07-07 08:15:00"
+        ],
+        [
+          "1002",
+          "00456",
+          "13.75",
+          "2026-07-07 09:15:00"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "id",
+        "code",
+        "amount",
+        "created_at"
+      ],
+      "db": "sqlserver",
+      "name": "spec: leading zeros, decimals, timestamps",
+      "result": {
+        "amount": "FLOAT",
+        "code": "NVARCHAR(MAX)",
+        "created_at": "DATETIME2",
+        "id": "BIGINT"
+      },
+      "rows": [
+        [
+          "1001",
+          "00123",
+          "12.5",
+          "2026-07-07 08:15:00"
+        ],
+        [
+          "1002",
+          "00456",
+          "13.75",
+          "2026-07-07 09:15:00"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "id",
+        "code",
+        "amount",
+        "created_at"
+      ],
+      "db": "clickhouse",
+      "name": "spec: leading zeros, decimals, timestamps",
+      "result": {
+        "amount": "Float64",
+        "code": "String",
+        "created_at": "DateTime64",
+        "id": "Int64"
+      },
+      "rows": [
+        [
+          "1001",
+          "00123",
+          "12.5",
+          "2026-07-07 08:15:00"
+        ],
+        [
+          "1002",
+          "00456",
+          "13.75",
+          "2026-07-07 09:15:00"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "id",
+        "active",
+        "amount",
+        "created_at",
+        "notes"
+      ],
+      "db": "mysql",
+      "name": "spec: native JSON values",
+      "result": {
+        "active": "TINYINT(1)",
+        "amount": "DOUBLE",
+        "created_at": "DATETIME",
+        "id": "BIGINT",
+        "notes": "TEXT"
+      },
+      "rows": [
+        [
+          1001,
+          true,
+          "12.5",
+          "2026-07-07 08:15:00",
+          "invoice"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "id",
+        "active",
+        "amount",
+        "created_at",
+        "notes"
+      ],
+      "db": "postgres",
+      "name": "spec: native JSON values",
+      "result": {
+        "active": "BOOLEAN",
+        "amount": "DOUBLE PRECISION",
+        "created_at": "TIMESTAMP",
+        "id": "BIGINT",
+        "notes": "TEXT"
+      },
+      "rows": [
+        [
+          1001,
+          true,
+          "12.5",
+          "2026-07-07 08:15:00",
+          "invoice"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "id",
+        "active",
+        "amount",
+        "created_at",
+        "notes"
+      ],
+      "db": "sqlite",
+      "name": "spec: native JSON values",
+      "result": {
+        "active": "INTEGER",
+        "amount": "REAL",
+        "created_at": "TEXT",
+        "id": "INTEGER",
+        "notes": "TEXT"
+      },
+      "rows": [
+        [
+          1001,
+          true,
+          "12.5",
+          "2026-07-07 08:15:00",
+          "invoice"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "id",
+        "active",
+        "amount",
+        "created_at",
+        "notes"
+      ],
+      "db": "sqlserver",
+      "name": "spec: native JSON values",
+      "result": {
+        "active": "BIT",
+        "amount": "FLOAT",
+        "created_at": "DATETIME2",
+        "id": "BIGINT",
+        "notes": "NVARCHAR(MAX)"
+      },
+      "rows": [
+        [
+          1001,
+          true,
+          "12.5",
+          "2026-07-07 08:15:00",
+          "invoice"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "id",
+        "active",
+        "amount",
+        "created_at",
+        "notes"
+      ],
+      "db": "clickhouse",
+      "name": "spec: native JSON values",
+      "result": {
+        "active": "UInt8",
+        "amount": "Float64",
+        "created_at": "DateTime64",
+        "id": "Int64",
+        "notes": "String"
+      },
+      "rows": [
+        [
+          1001,
+          true,
+          "12.5",
+          "2026-07-07 08:15:00",
+          "invoice"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "db": "mysql",
+      "name": "mixed numbers widen to decimal, whole floats are integers",
+      "result": {
+        "a": "DOUBLE",
+        "b": "DOUBLE",
+        "c": "BIGINT",
+        "d": "DOUBLE"
+      },
+      "rows": [
+        [
+          1,
+          2.5,
+          3,
+          "7"
+        ],
+        [
+          2.25,
+          3,
+          4,
+          "8.5"
+        ],
+        [
+          null,
+          null,
+          5,
+          "1e3"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "db": "postgres",
+      "name": "mixed numbers widen to decimal, whole floats are integers",
+      "result": {
+        "a": "DOUBLE PRECISION",
+        "b": "DOUBLE PRECISION",
+        "c": "BIGINT",
+        "d": "DOUBLE PRECISION"
+      },
+      "rows": [
+        [
+          1,
+          2.5,
+          3,
+          "7"
+        ],
+        [
+          2.25,
+          3,
+          4,
+          "8.5"
+        ],
+        [
+          null,
+          null,
+          5,
+          "1e3"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "db": "sqlite",
+      "name": "mixed numbers widen to decimal, whole floats are integers",
+      "result": {
+        "a": "REAL",
+        "b": "REAL",
+        "c": "INTEGER",
+        "d": "REAL"
+      },
+      "rows": [
+        [
+          1,
+          2.5,
+          3,
+          "7"
+        ],
+        [
+          2.25,
+          3,
+          4,
+          "8.5"
+        ],
+        [
+          null,
+          null,
+          5,
+          "1e3"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "db": "sqlserver",
+      "name": "mixed numbers widen to decimal, whole floats are integers",
+      "result": {
+        "a": "FLOAT",
+        "b": "FLOAT",
+        "c": "BIGINT",
+        "d": "FLOAT"
+      },
+      "rows": [
+        [
+          1,
+          2.5,
+          3,
+          "7"
+        ],
+        [
+          2.25,
+          3,
+          4,
+          "8.5"
+        ],
+        [
+          null,
+          null,
+          5,
+          "1e3"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "db": "clickhouse",
+      "name": "mixed numbers widen to decimal, whole floats are integers",
+      "result": {
+        "a": "Float64",
+        "b": "Float64",
+        "c": "Int64",
+        "d": "Float64"
+      },
+      "rows": [
+        [
+          1,
+          2.5,
+          3,
+          "7"
+        ],
+        [
+          2.25,
+          3,
+          4,
+          "8.5"
+        ],
+        [
+          null,
+          null,
+          5,
+          "1e3"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "d",
+        "ts",
+        "iso",
+        "mix",
+        "slash"
+      ],
+      "db": "mysql",
+      "name": "dates, timestamps, ISO zones and merges",
+      "result": {
+        "d": "DATE",
+        "iso": "DATETIME",
+        "mix": "DATETIME",
+        "slash": "DATE",
+        "ts": "DATETIME"
+      },
+      "rows": [
+        [
+          "2026-01-02",
+          "2026-01-02 03:04:05.123",
+          "2026-01-02T03:04:05Z",
+          "2026-01-02",
+          "2026/01/02"
+        ],
+        [
+          "2026-01-03",
+          "2026-01-03T03:04:05",
+          "2026-01-02T03:04:05+08:00",
+          "2026-01-02 10:00:00",
+          "2026/01/03"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "d",
+        "ts",
+        "iso",
+        "mix",
+        "slash"
+      ],
+      "db": "postgres",
+      "name": "dates, timestamps, ISO zones and merges",
+      "result": {
+        "d": "DATE",
+        "iso": "TIMESTAMP",
+        "mix": "TIMESTAMP",
+        "slash": "DATE",
+        "ts": "TIMESTAMP"
+      },
+      "rows": [
+        [
+          "2026-01-02",
+          "2026-01-02 03:04:05.123",
+          "2026-01-02T03:04:05Z",
+          "2026-01-02",
+          "2026/01/02"
+        ],
+        [
+          "2026-01-03",
+          "2026-01-03T03:04:05",
+          "2026-01-02T03:04:05+08:00",
+          "2026-01-02 10:00:00",
+          "2026/01/03"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "d",
+        "ts",
+        "iso",
+        "mix",
+        "slash"
+      ],
+      "db": "sqlite",
+      "name": "dates, timestamps, ISO zones and merges",
+      "result": {
+        "d": "TEXT",
+        "iso": "TEXT",
+        "mix": "TEXT",
+        "slash": "TEXT",
+        "ts": "TEXT"
+      },
+      "rows": [
+        [
+          "2026-01-02",
+          "2026-01-02 03:04:05.123",
+          "2026-01-02T03:04:05Z",
+          "2026-01-02",
+          "2026/01/02"
+        ],
+        [
+          "2026-01-03",
+          "2026-01-03T03:04:05",
+          "2026-01-02T03:04:05+08:00",
+          "2026-01-02 10:00:00",
+          "2026/01/03"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "d",
+        "ts",
+        "iso",
+        "mix",
+        "slash"
+      ],
+      "db": "sqlserver",
+      "name": "dates, timestamps, ISO zones and merges",
+      "result": {
+        "d": "DATE",
+        "iso": "DATETIME2",
+        "mix": "DATETIME2",
+        "slash": "DATE",
+        "ts": "DATETIME2"
+      },
+      "rows": [
+        [
+          "2026-01-02",
+          "2026-01-02 03:04:05.123",
+          "2026-01-02T03:04:05Z",
+          "2026-01-02",
+          "2026/01/02"
+        ],
+        [
+          "2026-01-03",
+          "2026-01-03T03:04:05",
+          "2026-01-02T03:04:05+08:00",
+          "2026-01-02 10:00:00",
+          "2026/01/03"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "d",
+        "ts",
+        "iso",
+        "mix",
+        "slash"
+      ],
+      "db": "clickhouse",
+      "name": "dates, timestamps, ISO zones and merges",
+      "result": {
+        "d": "Date",
+        "iso": "DateTime64",
+        "mix": "DateTime64",
+        "slash": "Date",
+        "ts": "DateTime64"
+      },
+      "rows": [
+        [
+          "2026-01-02",
+          "2026-01-02 03:04:05.123",
+          "2026-01-02T03:04:05Z",
+          "2026-01-02",
+          "2026/01/02"
+        ],
+        [
+          "2026-01-03",
+          "2026-01-03T03:04:05",
+          "2026-01-02T03:04:05+08:00",
+          "2026-01-02 10:00:00",
+          "2026/01/03"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "obj",
+        "arr",
+        "empty",
+        "text",
+        "huge",
+        "signed",
+        "dot",
+        "exp"
+      ],
+      "db": "mysql",
+      "name": "json values, nulls, text and non-finite numbers",
+      "result": {
+        "arr": "JSON",
+        "dot": "DOUBLE",
+        "empty": "TEXT",
+        "exp": "DOUBLE",
+        "huge": "TEXT",
+        "obj": "JSON",
+        "signed": "BIGINT",
+        "text": "TEXT"
+      },
+      "rows": [
+        [
+          {
+            "a": 1
+          },
+          [
+            1,
+            2
+          ],
+          "",
+          "hello",
+          "1e999",
+          "+12",
+          ".5",
+          "5e3"
+        ],
+        [
+          {
+            "b": 2
+          },
+          [],
+          null,
+          "world",
+          "1",
+          "-7",
+          "1.",
+          "2E-2"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "obj",
+        "arr",
+        "empty",
+        "text",
+        "huge",
+        "signed",
+        "dot",
+        "exp"
+      ],
+      "db": "postgres",
+      "name": "json values, nulls, text and non-finite numbers",
+      "result": {
+        "arr": "JSONB",
+        "dot": "DOUBLE PRECISION",
+        "empty": "TEXT",
+        "exp": "DOUBLE PRECISION",
+        "huge": "TEXT",
+        "obj": "JSONB",
+        "signed": "BIGINT",
+        "text": "TEXT"
+      },
+      "rows": [
+        [
+          {
+            "a": 1
+          },
+          [
+            1,
+            2
+          ],
+          "",
+          "hello",
+          "1e999",
+          "+12",
+          ".5",
+          "5e3"
+        ],
+        [
+          {
+            "b": 2
+          },
+          [],
+          null,
+          "world",
+          "1",
+          "-7",
+          "1.",
+          "2E-2"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "obj",
+        "arr",
+        "empty",
+        "text",
+        "huge",
+        "signed",
+        "dot",
+        "exp"
+      ],
+      "db": "sqlite",
+      "name": "json values, nulls, text and non-finite numbers",
+      "result": {
+        "arr": "TEXT",
+        "dot": "REAL",
+        "empty": "TEXT",
+        "exp": "REAL",
+        "huge": "TEXT",
+        "obj": "TEXT",
+        "signed": "INTEGER",
+        "text": "TEXT"
+      },
+      "rows": [
+        [
+          {
+            "a": 1
+          },
+          [
+            1,
+            2
+          ],
+          "",
+          "hello",
+          "1e999",
+          "+12",
+          ".5",
+          "5e3"
+        ],
+        [
+          {
+            "b": 2
+          },
+          [],
+          null,
+          "world",
+          "1",
+          "-7",
+          "1.",
+          "2E-2"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "obj",
+        "arr",
+        "empty",
+        "text",
+        "huge",
+        "signed",
+        "dot",
+        "exp"
+      ],
+      "db": "sqlserver",
+      "name": "json values, nulls, text and non-finite numbers",
+      "result": {
+        "arr": "NVARCHAR(MAX)",
+        "dot": "FLOAT",
+        "empty": "NVARCHAR(MAX)",
+        "exp": "FLOAT",
+        "huge": "NVARCHAR(MAX)",
+        "obj": "NVARCHAR(MAX)",
+        "signed": "BIGINT",
+        "text": "NVARCHAR(MAX)"
+      },
+      "rows": [
+        [
+          {
+            "a": 1
+          },
+          [
+            1,
+            2
+          ],
+          "",
+          "hello",
+          "1e999",
+          "+12",
+          ".5",
+          "5e3"
+        ],
+        [
+          {
+            "b": 2
+          },
+          [],
+          null,
+          "world",
+          "1",
+          "-7",
+          "1.",
+          "2E-2"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "obj",
+        "arr",
+        "empty",
+        "text",
+        "huge",
+        "signed",
+        "dot",
+        "exp"
+      ],
+      "db": "clickhouse",
+      "name": "json values, nulls, text and non-finite numbers",
+      "result": {
+        "arr": "String",
+        "dot": "Float64",
+        "empty": "String",
+        "exp": "Float64",
+        "huge": "String",
+        "obj": "String",
+        "signed": "Int64",
+        "text": "String"
+      },
+      "rows": [
+        [
+          {
+            "a": 1
+          },
+          [
+            1,
+            2
+          ],
+          "",
+          "hello",
+          "1e999",
+          "+12",
+          ".5",
+          "5e3"
+        ],
+        [
+          {
+            "b": 2
+          },
+          [],
+          null,
+          "world",
+          "1",
+          "-7",
+          "1.",
+          "2E-2"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "x",
+        "y"
+      ],
+      "db": "mysql",
+      "name": "no rows and missing cells",
+      "result": {
+        "x": "BIGINT",
+        "y": "TEXT"
+      },
+      "rows": [
+        [
+          "1"
+        ],
+        []
+      ]
+    },
+    {
+      "columns": [
+        "x",
+        "y"
+      ],
+      "db": "postgres",
+      "name": "no rows and missing cells",
+      "result": {
+        "x": "BIGINT",
+        "y": "TEXT"
+      },
+      "rows": [
+        [
+          "1"
+        ],
+        []
+      ]
+    },
+    {
+      "columns": [
+        "x",
+        "y"
+      ],
+      "db": "sqlite",
+      "name": "no rows and missing cells",
+      "result": {
+        "x": "INTEGER",
+        "y": "TEXT"
+      },
+      "rows": [
+        [
+          "1"
+        ],
+        []
+      ]
+    },
+    {
+      "columns": [
+        "x",
+        "y"
+      ],
+      "db": "sqlserver",
+      "name": "no rows and missing cells",
+      "result": {
+        "x": "BIGINT",
+        "y": "NVARCHAR(MAX)"
+      },
+      "rows": [
+        [
+          "1"
+        ],
+        []
+      ]
+    },
+    {
+      "columns": [
+        "x",
+        "y"
+      ],
+      "db": "clickhouse",
+      "name": "no rows and missing cells",
+      "result": {
+        "x": "Int64",
+        "y": "String"
+      },
+      "rows": [
+        [
+          "1"
+        ],
+        []
+      ]
+    }
+  ],
+  "tableImportProgressPercent": [
+    {
+      "percent": 50,
+      "progress": {
+        "bytesRead": 50,
+        "rowsImported": 500,
+        "status": "running",
+        "totalBytes": 100,
+        "totalRows": 1000,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 50,
+      "progress": {
+        "bytesRead": 50,
+        "rowsImported": 500,
+        "status": "running",
+        "totalBytes": 100,
+        "totalRows": 0,
+        "totalRowsExact": false
+      }
+    },
+    {
+      "percent": 0,
+      "progress": {
+        "bytesRead": 0,
+        "rowsImported": 0,
+        "status": "running",
+        "totalBytes": 0,
+        "totalRows": 0,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 33,
+      "progress": {
+        "bytesRead": 7,
+        "rowsImported": 1,
+        "status": "running",
+        "totalBytes": 9,
+        "totalRows": 3
+      }
+    },
+    {
+      "percent": 50,
+      "progress": {
+        "bytesRead": 50,
+        "phase": "preparing",
+        "rowsImported": 500,
+        "status": "running",
+        "totalBytes": 100,
+        "totalRows": 1000,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 50,
+      "progress": {
+        "bytesRead": 50,
+        "phase": "preparing",
+        "rowsImported": 500,
+        "status": "running",
+        "totalBytes": 100,
+        "totalRows": 0,
+        "totalRowsExact": false
+      }
+    },
+    {
+      "percent": 0,
+      "progress": {
+        "bytesRead": 0,
+        "phase": "preparing",
+        "rowsImported": 0,
+        "status": "running",
+        "totalBytes": 0,
+        "totalRows": 0,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 33,
+      "progress": {
+        "bytesRead": 7,
+        "phase": "preparing",
+        "rowsImported": 1,
+        "status": "running",
+        "totalBytes": 9,
+        "totalRows": 3
+      }
+    },
+    {
+      "percent": 5,
+      "progress": {
+        "bytesRead": 50,
+        "phase": "detectingEncoding",
+        "rowsImported": 500,
+        "status": "running",
+        "totalBytes": 100,
+        "totalRows": 1000,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 5,
+      "progress": {
+        "bytesRead": 50,
+        "phase": "detectingEncoding",
+        "rowsImported": 500,
+        "status": "running",
+        "totalBytes": 100,
+        "totalRows": 0,
+        "totalRowsExact": false
+      }
+    },
+    {
+      "percent": 0,
+      "progress": {
+        "bytesRead": 0,
+        "phase": "detectingEncoding",
+        "rowsImported": 0,
+        "status": "running",
+        "totalBytes": 0,
+        "totalRows": 0,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 8,
+      "progress": {
+        "bytesRead": 7,
+        "phase": "detectingEncoding",
+        "rowsImported": 1,
+        "status": "running",
+        "totalBytes": 9,
+        "totalRows": 3
+      }
+    },
+    {
+      "percent": 50,
+      "progress": {
+        "bytesRead": 50,
+        "phase": "reading",
+        "rowsImported": 500,
+        "status": "running",
+        "totalBytes": 100,
+        "totalRows": 1000,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 50,
+      "progress": {
+        "bytesRead": 50,
+        "phase": "reading",
+        "rowsImported": 500,
+        "status": "running",
+        "totalBytes": 100,
+        "totalRows": 0,
+        "totalRowsExact": false
+      }
+    },
+    {
+      "percent": 0,
+      "progress": {
+        "bytesRead": 0,
+        "phase": "reading",
+        "rowsImported": 0,
+        "status": "running",
+        "totalBytes": 0,
+        "totalRows": 0,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 33,
+      "progress": {
+        "bytesRead": 7,
+        "phase": "reading",
+        "rowsImported": 1,
+        "status": "running",
+        "totalBytes": 9,
+        "totalRows": 3
+      }
+    },
+    {
+      "percent": 55,
+      "progress": {
+        "bytesRead": 50,
+        "phase": "writing",
+        "rowsImported": 500,
+        "status": "running",
+        "totalBytes": 100,
+        "totalRows": 1000,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 55,
+      "progress": {
+        "bytesRead": 50,
+        "phase": "writing",
+        "rowsImported": 500,
+        "status": "running",
+        "totalBytes": 100,
+        "totalRows": 0,
+        "totalRowsExact": false
+      }
+    },
+    {
+      "percent": 0,
+      "progress": {
+        "bytesRead": 0,
+        "phase": "writing",
+        "rowsImported": 0,
+        "status": "running",
+        "totalBytes": 0,
+        "totalRows": 0,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 40,
+      "progress": {
+        "bytesRead": 7,
+        "phase": "writing",
+        "rowsImported": 1,
+        "status": "running",
+        "totalBytes": 9,
+        "totalRows": 3
+      }
+    },
+    {
+      "percent": 55,
+      "progress": {
+        "bytesRead": 50,
+        "phase": "finalizing",
+        "rowsImported": 500,
+        "status": "running",
+        "totalBytes": 100,
+        "totalRows": 1000,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 55,
+      "progress": {
+        "bytesRead": 50,
+        "phase": "finalizing",
+        "rowsImported": 500,
+        "status": "running",
+        "totalBytes": 100,
+        "totalRows": 0,
+        "totalRowsExact": false
+      }
+    },
+    {
+      "percent": 0,
+      "progress": {
+        "bytesRead": 0,
+        "phase": "finalizing",
+        "rowsImported": 0,
+        "status": "running",
+        "totalBytes": 0,
+        "totalRows": 0,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 40,
+      "progress": {
+        "bytesRead": 7,
+        "phase": "finalizing",
+        "rowsImported": 1,
+        "status": "running",
+        "totalBytes": 9,
+        "totalRows": 3
+      }
+    },
+    {
+      "percent": 50,
+      "progress": {
+        "bytesRead": 50,
+        "phase": "done",
+        "rowsImported": 500,
+        "status": "running",
+        "totalBytes": 100,
+        "totalRows": 1000,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 50,
+      "progress": {
+        "bytesRead": 50,
+        "phase": "done",
+        "rowsImported": 500,
+        "status": "running",
+        "totalBytes": 100,
+        "totalRows": 0,
+        "totalRowsExact": false
+      }
+    },
+    {
+      "percent": 0,
+      "progress": {
+        "bytesRead": 0,
+        "phase": "done",
+        "rowsImported": 0,
+        "status": "running",
+        "totalBytes": 0,
+        "totalRows": 0,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 33,
+      "progress": {
+        "bytesRead": 7,
+        "phase": "done",
+        "rowsImported": 1,
+        "status": "running",
+        "totalBytes": 9,
+        "totalRows": 3
+      }
+    },
+    {
+      "percent": 100,
+      "progress": {
+        "rowsImported": 1000,
+        "status": "done",
+        "totalRows": 1000,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 100,
+      "progress": {
+        "phase": "writing",
+        "rowsImported": 10,
+        "status": "done",
+        "totalRows": 100,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 99,
+      "progress": {
+        "rowsImported": 1000,
+        "status": "error",
+        "totalRows": 1000,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 19,
+      "progress": {
+        "phase": "writing",
+        "rowsImported": 10,
+        "status": "error",
+        "totalRows": 100,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 99,
+      "progress": {
+        "rowsImported": 1000,
+        "status": "cancelled",
+        "totalRows": 1000,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 19,
+      "progress": {
+        "phase": "writing",
+        "rowsImported": 10,
+        "status": "cancelled",
+        "totalRows": 100,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 40,
+      "progress": {
+        "phase": "writing",
+        "rowsImported": 1,
+        "status": "running",
+        "totalRows": 3,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 99,
+      "progress": {
+        "phase": "writing",
+        "rowsImported": 2000,
+        "status": "running",
+        "totalRows": 1000,
+        "totalRowsExact": true
+      }
+    },
+    {
+      "percent": 0,
+      "progress": {
+        "phase": "detectingEncoding",
+        "rowsImported": 0,
+        "status": "running",
+        "totalRows": 0
+      }
+    },
+    {
+      "percent": 10,
+      "progress": {
+        "phase": "writing",
+        "rowsImported": 5,
+        "status": "running",
+        "totalBytes": 100,
+        "totalRows": 0,
+        "totalRowsExact": false
+      }
+    },
+    {
+      "percent": 99,
+      "progress": {
+        "bytesRead": 100,
+        "phase": "finalizing",
+        "rowsImported": 5,
+        "status": "running",
+        "totalBytes": 100,
+        "totalRows": 0,
+        "totalRowsExact": false
+      }
+    },
+    {
+      "percent": 0,
+      "progress": {
+        "rowsImported": 0,
+        "status": "running",
+        "totalRows": 0
+      }
+    }
+  ]
+}

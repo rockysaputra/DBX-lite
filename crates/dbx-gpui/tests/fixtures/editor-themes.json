@@ -1,0 +1,6756 @@
+{
+  "generatedBy": "scripts/gpui/editor-themes.mjs",
+  "editorThemes": [
+    {
+      "value": "app",
+      "label": "Follow app theme",
+      "dark": false
+    },
+    {
+      "value": "one-dark",
+      "label": "One Dark",
+      "dark": true
+    },
+    {
+      "value": "vscode-dark",
+      "label": "VS Dark+",
+      "dark": true
+    },
+    {
+      "value": "vscode-light",
+      "label": "VS Light+",
+      "dark": false
+    },
+    {
+      "value": "nord",
+      "label": "Nord",
+      "dark": true
+    },
+    {
+      "value": "okaidia",
+      "label": "Okaidia",
+      "dark": true
+    },
+    {
+      "value": "material",
+      "label": "Material",
+      "dark": true
+    },
+    {
+      "value": "duotone-light",
+      "label": "Duotone Light",
+      "dark": false
+    },
+    {
+      "value": "duotone-dark",
+      "label": "Duotone Dark",
+      "dark": true
+    },
+    {
+      "value": "xcode",
+      "label": "Xcode",
+      "dark": false
+    },
+    {
+      "value": "xcode-dark",
+      "label": "Xcode Dark",
+      "dark": true
+    },
+    {
+      "value": "idea-light",
+      "label": "IDEA Light",
+      "dark": false
+    },
+    {
+      "value": "idea-dark",
+      "label": "IDEA Darcula",
+      "dark": true
+    },
+    {
+      "value": "jetbrains-light",
+      "label": "JetBrains Light",
+      "dark": false
+    },
+    {
+      "value": "jetbrains-dark",
+      "label": "JetBrains Dark",
+      "dark": true
+    },
+    {
+      "value": "cursor-light",
+      "label": "Cursor Light",
+      "dark": false
+    },
+    {
+      "value": "cursor-dark",
+      "label": "Cursor Dark",
+      "dark": true
+    },
+    {
+      "value": "claude-light",
+      "label": "Claude Code Light",
+      "dark": false
+    },
+    {
+      "value": "claude-dark",
+      "label": "Claude Code Dark",
+      "dark": true
+    },
+    {
+      "value": "custom",
+      "label": "Custom",
+      "dark": true
+    }
+  ],
+  "defaultCustomThemeColors": {
+    "keyword": "#cba6f7",
+    "field": "#f9e2af",
+    "function": "#89dceb",
+    "string": "#a6e3a1",
+    "number": "#fab387",
+    "comment": "#6c7086",
+    "table": "#a6e3a1",
+    "operator": "#89b4fa",
+    "type": "#89b4fa",
+    "builtin": "#f38ba8"
+  },
+  "defaultCustomThemeDdlColors": {
+    "addedRowBg": "#22c55e",
+    "addedRowBgAlpha": 10,
+    "removedRowBg": "#ef4444",
+    "removedRowBgAlpha": 10,
+    "modifiedRowBg": "#eab308",
+    "modifiedRowBgAlpha": 10,
+    "modifiedCharBg": "#f59e0b",
+    "modifiedCharBgAlpha": 50
+  },
+  "sqlVariableSyntaxDatabaseTypes": [
+    "mysql",
+    "postgres",
+    "sqlite",
+    "rqlite",
+    "turso",
+    "cloudflare-d1",
+    "redis",
+    "duckdb",
+    "clickhouse",
+    "sqlserver",
+    "mongodb",
+    "dynamodb",
+    "oracle",
+    "elasticsearch",
+    "easysearch",
+    "meilisearch",
+    "hbase",
+    "qdrant",
+    "chromadb",
+    "milvus",
+    "weaviate",
+    "doris",
+    "starrocks",
+    "manticoresearch",
+    "redshift",
+    "dameng",
+    "kingbase",
+    "highgo",
+    "uxdb",
+    "vastbase",
+    "goldendb",
+    "databend",
+    "gaussdb",
+    "kwdb",
+    "yashandb",
+    "databricks",
+    "saphana",
+    "teradata",
+    "vertica",
+    "firebird",
+    "exasol",
+    "opengauss",
+    "questdb",
+    "oceanbase-oracle",
+    "gbase",
+    "access",
+    "h2",
+    "snowflake",
+    "trino",
+    "prestosql",
+    "hive",
+    "argo",
+    "kyuubi",
+    "impala",
+    "db2",
+    "informix",
+    "neo4j",
+    "cassandra",
+    "bigquery",
+    "spanner",
+    "kylin",
+    "ignite",
+    "ignite3",
+    "sundb",
+    "oscar",
+    "tdengine",
+    "xugu",
+    "etcd",
+    "zookeeper",
+    "nacos",
+    "consul",
+    "mq",
+    "mqtt",
+    "iotdb",
+    "iris",
+    "influxdb",
+    "influxdb3",
+    "victoriametrics",
+    "jdbc",
+    "spark"
+  ],
+  "sqlVariableSyntaxKeys": [
+    "positional",
+    "named",
+    "shell",
+    "mybatis",
+    "sqlserver",
+    "atSet"
+  ],
+  "sqlVariableSyntaxTokens": {
+    "positional": "?",
+    "named": ":name",
+    "shell": "${name}",
+    "mybatis": "#{name}",
+    "sqlserver": "@name",
+    "atSet": "@set …;"
+  },
+  "diagnosticColors": {
+    "light": {
+      "error": "#dc2626",
+      "warning": "#b45309"
+    },
+    "dark": {
+      "error": "#f87171",
+      "warning": "#fbbf24"
+    }
+  },
+  "tags": [
+    "keyword",
+    "string",
+    "number",
+    "comment",
+    "operator",
+    "typeName",
+    "function",
+    "name",
+    "propertyName",
+    "punctuation",
+    "bool",
+    "null",
+    "builtin",
+    "specialName",
+    "quotedIdentifier"
+  ],
+  "themes": {
+    "one-dark": {
+      "dark": true,
+      "chrome": {
+        "background": "#282c34",
+        "foreground": "#abb2bf",
+        "caret": "#528bff",
+        "selection": "rgb(148 163 184 / 38%)",
+        "activeLine": "#6699ff0b",
+        "gutterBackground": "#282c34",
+        "gutterForeground": "#7d8799",
+        "gutterActiveForeground": null,
+        "selectionMatch": "#aafe661a",
+        "searchMatch": "#72a1ff59",
+        "table": null
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#c678dd",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#98c379",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#e5c07b",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#7d8799",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#56b6c2",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#e5c07b",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#61afef",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#e06c75",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#e06c75",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": null,
+        "bool": {
+          "color": "#d19a66",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "null": {
+          "color": "#c678dd",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": {
+          "color": "#d19a66",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#e06c75",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#56b6c2",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    "vscode-dark": {
+      "dark": true,
+      "chrome": {
+        "background": "#1e1e1e",
+        "foreground": "#9cdcfe",
+        "caret": "#c6c6c6",
+        "selection": "rgb(148 163 184 / 38%)",
+        "activeLine": "#ffffff0f",
+        "gutterBackground": "#1e1e1e",
+        "gutterForeground": "#838383",
+        "gutterActiveForeground": "#fff",
+        "selectionMatch": "#72a1ff59",
+        "searchMatch": null,
+        "table": null
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#569cd6",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#ce9178",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#b5cea8",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#6a9955",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#d4d4d4",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#4ec9b0",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#dcdcaa",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#9cdcfe",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#9cdcfe",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": {
+          "color": "#d4d4d4",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "bool": {
+          "color": "#569cd6",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "null": {
+          "color": "#569cd6",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": {
+          "color": "#569cd6",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#9cdcfe",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#ce9178",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    "vscode-light": {
+      "dark": false,
+      "chrome": {
+        "background": "#ffffff",
+        "foreground": "#383a42",
+        "caret": "#000",
+        "selection": "rgb(148 163 184 / 38%)",
+        "activeLine": "#99999926",
+        "gutterBackground": "#fff",
+        "gutterForeground": "#237893",
+        "gutterActiveForeground": "#0b216f",
+        "selectionMatch": "#a8ac94",
+        "searchMatch": null,
+        "table": null
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#0000ff",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#a31515",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#098658",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#008000",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#383a42",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#267f99",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#795e26",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#0070c1",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#0070c1",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": {
+          "color": "#383a42",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "bool": {
+          "color": "#0000ff",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "null": {
+          "color": "#0000ff",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": {
+          "color": "#0000ff",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#0070c1",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#a31515",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    "nord": {
+      "dark": true,
+      "chrome": {
+        "background": "#2e3440",
+        "foreground": "#FFFFFF",
+        "caret": "#FFFFFF",
+        "selection": "rgb(148 163 184 / 38%)",
+        "activeLine": "#4c566a29",
+        "gutterBackground": "#2e3440",
+        "gutterForeground": "#4c566a",
+        "gutterActiveForeground": "#d8dee9",
+        "selectionMatch": "#00000073",
+        "searchMatch": null,
+        "table": null
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#5e81ac",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#a3be8c",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#b48ead",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#4c566a",
+          "fontStyle": "italic",
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#a3be8c",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#ebcb8b",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#8fbcbb",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#88c0d0",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#88c0d0",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": null,
+        "bool": {
+          "color": "#d08770",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "null": {
+          "color": "#5e81ac",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": {
+          "color": "#5e81ac",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#88c0d0",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#8fbcbb",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    "okaidia": {
+      "dark": true,
+      "chrome": {
+        "background": "#272822",
+        "foreground": "#FFFFFF",
+        "caret": "#FFFFFF",
+        "selection": "rgb(148 163 184 / 38%)",
+        "activeLine": "#0000003b",
+        "gutterBackground": "#272822",
+        "gutterForeground": "#FFFFFF70",
+        "gutterActiveForeground": null,
+        "selectionMatch": "#49483E",
+        "searchMatch": null,
+        "table": null
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#f92672",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#e6db74",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#ae81ff",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#8292a2",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "operator": null,
+        "typeName": {
+          "color": "#66d9ef",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#fd971f",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#e6db74",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#a6e22e",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": null,
+        "bool": {
+          "color": "#ae81ff",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "null": {
+          "color": "#ae81ff",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": {
+          "color": "#e6db74",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#e6db74",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#e6db74",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    "material": {
+      "dark": true,
+      "chrome": {
+        "background": "#2e3235",
+        "foreground": "#bdbdbd",
+        "caret": "#a0a4ae",
+        "selection": "rgb(148 163 184 / 38%)",
+        "activeLine": "#545b6130",
+        "gutterBackground": "#2e3235",
+        "gutterForeground": "#999",
+        "gutterActiveForeground": "#4f5b66",
+        "selectionMatch": "#d7d4f063",
+        "searchMatch": null,
+        "table": null
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#cf6edf",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#99d066",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#ffad42",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#707d8b",
+          "fontStyle": "italic",
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#7186f0",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#ffad42",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#56c8d8",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#56c8d8",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#facf4e",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": null,
+        "bool": {
+          "color": "#56c8d8",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "null": {
+          "color": "#cf6edf",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": {
+          "color": "#facf4e",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#56c8d8",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#facf4e",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    "duotone-light": {
+      "dark": false,
+      "chrome": {
+        "background": "#faf8f5",
+        "foreground": "#b29762",
+        "caret": "#93abdc",
+        "selection": "rgb(148 163 184 / 38%)",
+        "activeLine": "#ddceb154",
+        "gutterBackground": "#faf8f5",
+        "gutterForeground": "#cdc4b1",
+        "gutterActiveForeground": null,
+        "selectionMatch": "#e3dcce",
+        "searchMatch": null,
+        "table": null
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#063289",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#1659df",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#063289",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#b6ad9a",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#1659df",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#896724",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#2d2006",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": null,
+        "propertyName": {
+          "color": "#b29762",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": {
+          "color": "#063289",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "bool": null,
+        "null": {
+          "color": "#063289",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": null,
+        "specialName": null,
+        "quotedIdentifier": {
+          "color": "#1659df",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    "duotone-dark": {
+      "dark": true,
+      "chrome": {
+        "background": "#2a2734",
+        "foreground": "#6c6783",
+        "caret": "#ffad5c",
+        "selection": "rgb(148 163 184 / 38%)",
+        "activeLine": "#36334280",
+        "gutterBackground": "#2a2734",
+        "gutterForeground": "#545167",
+        "gutterActiveForeground": null,
+        "selectionMatch": "#91ff6c26",
+        "searchMatch": null,
+        "table": null
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#ffcc99",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#ffb870",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#ffcc99",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#6c6783",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#ffad5c",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#7a63ee",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#eeebff",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": null,
+        "propertyName": {
+          "color": "#9a86fd",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": {
+          "color": "#e09142",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "bool": null,
+        "null": {
+          "color": "#ffcc99",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": null,
+        "specialName": null,
+        "quotedIdentifier": {
+          "color": "#ffb870",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    "xcode": {
+      "dark": false,
+      "chrome": {
+        "background": "#fff",
+        "foreground": "#3D3D3D",
+        "caret": null,
+        "selection": "rgb(148 163 184 / 38%)",
+        "activeLine": "#d5e6ff69",
+        "gutterBackground": "#fff",
+        "gutterForeground": "#AFAFAF",
+        "gutterActiveForeground": null,
+        "selectionMatch": "#BBDFFF",
+        "searchMatch": null,
+        "table": null
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#aa0d91",
+          "fontStyle": null,
+          "fontWeight": "bold"
+        },
+        "string": {
+          "color": "#D23423",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": null,
+        "comment": {
+          "color": "#707F8D",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "operator": null,
+        "typeName": {
+          "color": "#522BB2",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#23575C",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#032f62",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#032f62",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": null,
+        "bool": null,
+        "null": {
+          "color": "#aa0d91",
+          "fontStyle": null,
+          "fontWeight": "bold"
+        },
+        "builtin": {
+          "color": "#032f62",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#032f62",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#D23423",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    "xcode-dark": {
+      "dark": true,
+      "chrome": {
+        "background": "#292A30",
+        "foreground": "#CECFD0",
+        "caret": "#fff",
+        "selection": "rgb(148 163 184 / 38%)",
+        "activeLine": "#ffffff0f",
+        "gutterBackground": null,
+        "gutterForeground": null,
+        "gutterActiveForeground": null,
+        "selectionMatch": "#727377",
+        "searchMatch": null,
+        "table": null
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#FF7AB2",
+          "fontStyle": null,
+          "fontWeight": "bold"
+        },
+        "string": {
+          "color": "#FF8170",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": null,
+        "comment": {
+          "color": "#7F8C98",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "operator": null,
+        "typeName": {
+          "color": "#DABAFF",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#ACF2E4",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#6BAA9F",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#6BAA9F",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": null,
+        "bool": null,
+        "null": {
+          "color": "#FF7AB2",
+          "fontStyle": null,
+          "fontWeight": "bold"
+        },
+        "builtin": {
+          "color": "#6BAA9F",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#6BAA9F",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#FF8170",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    "idea-light": {
+      "dark": false,
+      "chrome": {
+        "background": "#ffffff",
+        "foreground": "#080808",
+        "caret": "#000000",
+        "selection": "#a6d2ff",
+        "activeLine": "#fcfaed",
+        "gutterBackground": "#f2f2f2",
+        "gutterForeground": "#adadad",
+        "gutterActiveForeground": "#767a8a",
+        "selectionMatch": "#93d9d9",
+        "searchMatch": null,
+        "table": "#871094"
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#0033b3",
+          "fontStyle": null,
+          "fontWeight": "bold"
+        },
+        "string": {
+          "color": "#067d17",
+          "fontStyle": null,
+          "fontWeight": "bold"
+        },
+        "number": {
+          "color": "#1750eb",
+          "fontStyle": null,
+          "fontWeight": "bold"
+        },
+        "comment": {
+          "color": "#8c8c8c",
+          "fontStyle": "italic",
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#080808",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#0033b3",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#00627a",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#174ad4",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#871094",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": {
+          "color": "#080808",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "bool": {
+          "color": "#0033b3",
+          "fontStyle": null,
+          "fontWeight": "bold"
+        },
+        "null": {
+          "color": "#0033b3",
+          "fontStyle": null,
+          "fontWeight": "bold"
+        },
+        "builtin": {
+          "color": "#0033b3",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#0033b3",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#067d17",
+          "fontStyle": null,
+          "fontWeight": "bold"
+        }
+      }
+    },
+    "idea-dark": {
+      "dark": true,
+      "chrome": {
+        "background": "#2b2b2b",
+        "foreground": "#a9b7c6",
+        "caret": "#bbbbbb",
+        "selection": "#214283",
+        "activeLine": "#323232",
+        "gutterBackground": "#313335",
+        "gutterForeground": "#606366",
+        "gutterActiveForeground": "#a4a3a3",
+        "selectionMatch": "#3b514d",
+        "searchMatch": null,
+        "table": "#9876aa"
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#cc7832",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#6a8759",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#6897bb",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#808080",
+          "fontStyle": "italic",
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#cc7832",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#a9b7c6",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#ffc66d",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#a9b7c6",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#9876aa",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": {
+          "color": "#a9b7c6",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "bool": {
+          "color": "#cc7832",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "null": {
+          "color": "#cc7832",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": {
+          "color": "#cc7832",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#cc7832",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#6a8759",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    "jetbrains-light": {
+      "dark": false,
+      "chrome": {
+        "background": "#ffffff",
+        "foreground": "#080808",
+        "caret": "#000000",
+        "selection": "#a6d2ff",
+        "activeLine": "#f5f8fe",
+        "gutterBackground": "#ffffff",
+        "gutterForeground": "#aeb3c2",
+        "gutterActiveForeground": "#767a8a",
+        "selectionMatch": "#c9ecec",
+        "searchMatch": null,
+        "table": "#871094"
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#0033b3",
+          "fontStyle": null,
+          "fontWeight": "bold"
+        },
+        "string": {
+          "color": "#067d17",
+          "fontStyle": null,
+          "fontWeight": "bold"
+        },
+        "number": {
+          "color": "#1750eb",
+          "fontStyle": null,
+          "fontWeight": "bold"
+        },
+        "comment": {
+          "color": "#8c8c8c",
+          "fontStyle": "italic",
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#080808",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#0033b3",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#00627a",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#174ad4",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#871094",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": {
+          "color": "#080808",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "bool": {
+          "color": "#0033b3",
+          "fontStyle": null,
+          "fontWeight": "bold"
+        },
+        "null": {
+          "color": "#0033b3",
+          "fontStyle": null,
+          "fontWeight": "bold"
+        },
+        "builtin": {
+          "color": "#0033b3",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#0033b3",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#067d17",
+          "fontStyle": null,
+          "fontWeight": "bold"
+        }
+      }
+    },
+    "jetbrains-dark": {
+      "dark": true,
+      "chrome": {
+        "background": "#1e1f22",
+        "foreground": "#bcbec4",
+        "caret": "#ced0d6",
+        "selection": "#2e436e",
+        "activeLine": "#26282e",
+        "gutterBackground": "#1e1f22",
+        "gutterForeground": "#4b5059",
+        "gutterActiveForeground": "#a1a3ab",
+        "selectionMatch": "#114957",
+        "searchMatch": null,
+        "table": "#c77dbb"
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#cf8e6d",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#6aab73",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#2aacb8",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#7a7e85",
+          "fontStyle": "italic",
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#bcbec4",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#cf8e6d",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#56a8f5",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#bcbec4",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#c77dbb",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": {
+          "color": "#bcbec4",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "bool": {
+          "color": "#cf8e6d",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "null": {
+          "color": "#cf8e6d",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": {
+          "color": "#cf8e6d",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#cf8e6d",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#6aab73",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    "cursor-light": {
+      "dark": false,
+      "chrome": {
+        "background": "#fcfcfc",
+        "foreground": "#141414eb",
+        "caret": "#141414eb",
+        "selection": "#1414141e",
+        "activeLine": "#ededed",
+        "gutterBackground": "#fcfcfc",
+        "gutterForeground": "#1414147a",
+        "gutterActiveForeground": "#141414ad",
+        "selectionMatch": "#14141411",
+        "searchMatch": null,
+        "table": "#1f8a65"
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#b3003f",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#9e94d5",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#b8448b",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#141414ad",
+          "fontStyle": "italic",
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#b3003f",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#206595",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#db704b",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#206595",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#1f8a65",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": {
+          "color": "#141414eb",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "bool": {
+          "color": "#b3003f",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "null": {
+          "color": "#b3003f",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": {
+          "color": "#206595",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#206595",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#9e94d5",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    "cursor-dark": {
+      "dark": true,
+      "chrome": {
+        "background": "#181818",
+        "foreground": "#e4e4e4eb",
+        "caret": "#e4e4e4eb",
+        "selection": "#40404099",
+        "activeLine": "#262626",
+        "gutterBackground": "#181818",
+        "gutterForeground": "#e4e4e442",
+        "gutterActiveForeground": "#e4e4e4eb",
+        "selectionMatch": "#404040cc",
+        "searchMatch": null,
+        "table": "#aaa0fa"
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#82d2ce",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#e394dc",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#ebc88d",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#e4e4e45e",
+          "fontStyle": "italic",
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#d6d6dd",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#efb080",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#efb080",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#87c3ff",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#82d2ce",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": {
+          "color": "#d6d6dd",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "bool": {
+          "color": "#82d2ce",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "null": {
+          "color": "#82d2ce",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": {
+          "color": "#a8cc7c",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#a8cc7c",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#e394dc",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    "claude-light": {
+      "dark": false,
+      "chrome": {
+        "background": "#fffdf8",
+        "foreground": "#302820",
+        "caret": "#b86b3c",
+        "selection": "#ead8c6",
+        "activeLine": "#f4e9de",
+        "gutterBackground": "#f8f1e9",
+        "gutterForeground": "#9a7f66",
+        "gutterActiveForeground": "#5f4b3a",
+        "selectionMatch": "#e7d8c8",
+        "searchMatch": null,
+        "table": "#7a5aa8"
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#9a4f2e",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#4f7d5d",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#2d6f91",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#8c745f",
+          "fontStyle": "italic",
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#6b5544",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#7a5aa8",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#b86b3c",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#3e5f75",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#9a4f2e",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": {
+          "color": "#6b5544",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "bool": {
+          "color": "#9a4f2e",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "null": {
+          "color": "#9a4f2e",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": {
+          "color": "#4f7d5d",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#4f7d5d",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#4f7d5d",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    "claude-dark": {
+      "dark": true,
+      "chrome": {
+        "background": "#211f1c",
+        "foreground": "#d8d0c4",
+        "caret": "#d28a5f",
+        "selection": "#44382f",
+        "activeLine": "#2a2723",
+        "gutterBackground": "#1b1917",
+        "gutterForeground": "#8f7f70",
+        "gutterActiveForeground": "#d8d0c4",
+        "selectionMatch": "#564539",
+        "searchMatch": null,
+        "table": "#a08fcd"
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#d28a5f",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#74b195",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#65a1c6",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#a39686",
+          "fontStyle": "italic",
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#e0d0c0",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#a08fcd",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#d69a6b",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#d8d0c4",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#d28a5f",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": {
+          "color": "#c9b9a7",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "bool": {
+          "color": "#d28a5f",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "null": {
+          "color": "#d28a5f",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": {
+          "color": "#74b195",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#74b195",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#74b195",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    }
+  },
+  "custom": [
+    {
+      "name": "no colours (dark)",
+      "colors": null,
+      "appearance": "dark",
+      "chrome": {
+        "background": "#1e1e2e",
+        "foreground": "#cdd6f4",
+        "caret": "#f5e0dc",
+        "selection": "#313244",
+        "activeLine": "#313244",
+        "gutterBackground": "#181825",
+        "gutterForeground": "#6c7086",
+        "gutterActiveForeground": "#cdd6f4",
+        "selectionMatch": null,
+        "searchMatch": null,
+        "table": "#f9e2af"
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#cba6f7",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#a6e3a1",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#fab387",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#6c7086",
+          "fontStyle": "italic",
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#89b4fa",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#89b4fa",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#89dceb",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#f38ba8",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#f9e2af",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": {
+          "color": "#9399b2",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "bool": {
+          "color": "#cba6f7",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "null": {
+          "color": "#cba6f7",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": {
+          "color": "#89dceb",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#89dceb",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#a6e3a1",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    {
+      "name": "no colours (light)",
+      "colors": null,
+      "appearance": "light",
+      "chrome": {
+        "background": "#fafafa",
+        "foreground": "#242424",
+        "caret": "#f5e0dc",
+        "selection": "#313244",
+        "activeLine": "#313244",
+        "gutterBackground": "#181825",
+        "gutterForeground": "#6c7086",
+        "gutterActiveForeground": "#cdd6f4",
+        "selectionMatch": null,
+        "searchMatch": null,
+        "table": "#f9e2af"
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#cba6f7",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#a6e3a1",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#fab387",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#6c7086",
+          "fontStyle": "italic",
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#89b4fa",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#89b4fa",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#89dceb",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#f38ba8",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#f9e2af",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": {
+          "color": "#9399b2",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "bool": {
+          "color": "#cba6f7",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "null": {
+          "color": "#cba6f7",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": {
+          "color": "#89dceb",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#89dceb",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#a6e3a1",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    {
+      "name": "defaults (dark)",
+      "colors": {
+        "keyword": "#cba6f7",
+        "field": "#f9e2af",
+        "function": "#89dceb",
+        "string": "#a6e3a1",
+        "number": "#fab387",
+        "comment": "#6c7086",
+        "table": "#a6e3a1",
+        "operator": "#89b4fa",
+        "type": "#89b4fa",
+        "builtin": "#f38ba8"
+      },
+      "appearance": "dark",
+      "chrome": {
+        "background": "#1e1e2e",
+        "foreground": "#cdd6f4",
+        "caret": "#f5e0dc",
+        "selection": "#313244",
+        "activeLine": "#313244",
+        "gutterBackground": "#181825",
+        "gutterForeground": "#6c7086",
+        "gutterActiveForeground": "#cdd6f4",
+        "selectionMatch": null,
+        "searchMatch": null,
+        "table": "#a6e3a1"
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#cba6f7",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#a6e3a1",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#fab387",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#6c7086",
+          "fontStyle": "italic",
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#89b4fa",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#89b4fa",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#89dceb",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#f9e2af",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#f9e2af",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": {
+          "color": "#9399b2",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "bool": {
+          "color": "#cba6f7",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "null": {
+          "color": "#cba6f7",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": {
+          "color": "#f38ba8",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#f38ba8",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#a6e3a1",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    {
+      "name": "defaults (light)",
+      "colors": {
+        "keyword": "#cba6f7",
+        "field": "#f9e2af",
+        "function": "#89dceb",
+        "string": "#a6e3a1",
+        "number": "#fab387",
+        "comment": "#6c7086",
+        "table": "#a6e3a1",
+        "operator": "#89b4fa",
+        "type": "#89b4fa",
+        "builtin": "#f38ba8"
+      },
+      "appearance": "light",
+      "chrome": {
+        "background": "#fafafa",
+        "foreground": "#242424",
+        "caret": "#f5e0dc",
+        "selection": "#313244",
+        "activeLine": "#313244",
+        "gutterBackground": "#181825",
+        "gutterForeground": "#6c7086",
+        "gutterActiveForeground": "#cdd6f4",
+        "selectionMatch": null,
+        "searchMatch": null,
+        "table": "#a6e3a1"
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#cba6f7",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#a6e3a1",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#fab387",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#6c7086",
+          "fontStyle": "italic",
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#89b4fa",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#89b4fa",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#89dceb",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#f9e2af",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#f9e2af",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": {
+          "color": "#9399b2",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "bool": {
+          "color": "#cba6f7",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "null": {
+          "color": "#cba6f7",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": {
+          "color": "#f38ba8",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#f38ba8",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#a6e3a1",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    {
+      "name": "every key",
+      "colors": {
+        "keyword": "#111111",
+        "field": "#222222",
+        "function": "#333333",
+        "string": "#444444",
+        "number": "#555555",
+        "comment": "#666666",
+        "table": "#777777",
+        "operator": "#888888",
+        "type": "#999999",
+        "builtin": "#aaaaaa",
+        "background": "#0b0b0b",
+        "foreground": "#fefefe"
+      },
+      "appearance": "dark",
+      "chrome": {
+        "background": "#0b0b0b",
+        "foreground": "#fefefe",
+        "caret": "#f5e0dc",
+        "selection": "#313244",
+        "activeLine": "#313244",
+        "gutterBackground": "#0b0b0b",
+        "gutterForeground": "#6c7086",
+        "gutterActiveForeground": "#cdd6f4",
+        "selectionMatch": null,
+        "searchMatch": null,
+        "table": "#777777"
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#111111",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#444444",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#555555",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#666666",
+          "fontStyle": "italic",
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#888888",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#999999",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#333333",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#222222",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#222222",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": {
+          "color": "#9399b2",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "bool": {
+          "color": "#111111",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "null": {
+          "color": "#111111",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": {
+          "color": "#aaaaaa",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#aaaaaa",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#444444",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    {
+      "name": "field without table",
+      "colors": {
+        "keyword": "#c678dd",
+        "field": "#e06c75",
+        "table": ""
+      },
+      "appearance": "light",
+      "chrome": {
+        "background": "#fafafa",
+        "foreground": "#242424",
+        "caret": "#f5e0dc",
+        "selection": "#313244",
+        "activeLine": "#313244",
+        "gutterBackground": "#181825",
+        "gutterForeground": "#6c7086",
+        "gutterActiveForeground": "#cdd6f4",
+        "selectionMatch": null,
+        "searchMatch": null,
+        "table": "#e06c75"
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#c678dd",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#a6e3a1",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#fab387",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#6c7086",
+          "fontStyle": "italic",
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#89b4fa",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#89b4fa",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#89dceb",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#e06c75",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#e06c75",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": {
+          "color": "#9399b2",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "bool": {
+          "color": "#c678dd",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "null": {
+          "color": "#c678dd",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": {
+          "color": "#89dceb",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#89dceb",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#a6e3a1",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    },
+    {
+      "name": "background only",
+      "colors": {
+        "background": "#ffffff"
+      },
+      "appearance": "light",
+      "chrome": {
+        "background": "#ffffff",
+        "foreground": "#242424",
+        "caret": "#f5e0dc",
+        "selection": "#313244",
+        "activeLine": "#313244",
+        "gutterBackground": "#ffffff",
+        "gutterForeground": "#6c7086",
+        "gutterActiveForeground": "#cdd6f4",
+        "selectionMatch": null,
+        "searchMatch": null,
+        "table": "#f9e2af"
+      },
+      "tokens": {
+        "keyword": {
+          "color": "#cba6f7",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "string": {
+          "color": "#a6e3a1",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "number": {
+          "color": "#fab387",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "comment": {
+          "color": "#6c7086",
+          "fontStyle": "italic",
+          "fontWeight": null
+        },
+        "operator": {
+          "color": "#89b4fa",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "typeName": {
+          "color": "#89b4fa",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "function": {
+          "color": "#89dceb",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "name": {
+          "color": "#f38ba8",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "propertyName": {
+          "color": "#f9e2af",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "punctuation": {
+          "color": "#9399b2",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "bool": {
+          "color": "#cba6f7",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "null": {
+          "color": "#cba6f7",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "builtin": {
+          "color": "#89dceb",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "specialName": {
+          "color": "#89dceb",
+          "fontStyle": null,
+          "fontWeight": null
+        },
+        "quotedIdentifier": {
+          "color": "#a6e3a1",
+          "fontStyle": null,
+          "fontWeight": null
+        }
+      }
+    }
+  ],
+  "resolve": [
+    {
+      "theme": "app",
+      "palette": "pearl",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "app",
+      "palette": "pearl",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "app",
+      "palette": "mist",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "app",
+      "palette": "mist",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "app",
+      "palette": "graphite",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "app",
+      "palette": "graphite",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "app",
+      "palette": "cobalt",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "app",
+      "palette": "cobalt",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "app",
+      "palette": "sage",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "app",
+      "palette": "sage",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "app",
+      "palette": "amber",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "app",
+      "palette": "amber",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "app",
+      "palette": "blush",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "app",
+      "palette": "blush",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "app",
+      "palette": "vscode",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "app",
+      "palette": "vscode",
+      "appearance": "dark",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "app",
+      "palette": "idea",
+      "appearance": "light",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "app",
+      "palette": "idea",
+      "appearance": "dark",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "app",
+      "palette": "xcode",
+      "appearance": "light",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "app",
+      "palette": "xcode",
+      "appearance": "dark",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "app",
+      "palette": "jetbrains",
+      "appearance": "light",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "app",
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "app",
+      "palette": "cursor",
+      "appearance": "light",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "app",
+      "palette": "cursor",
+      "appearance": "dark",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "app",
+      "palette": "claude",
+      "appearance": "light",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "app",
+      "palette": "claude",
+      "appearance": "dark",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "app",
+      "palette": "custom",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "app",
+      "palette": "custom",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "pearl",
+      "appearance": "light",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "pearl",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "mist",
+      "appearance": "light",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "mist",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "graphite",
+      "appearance": "light",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "graphite",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "cobalt",
+      "appearance": "light",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "cobalt",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "sage",
+      "appearance": "light",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "sage",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "amber",
+      "appearance": "light",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "amber",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "blush",
+      "appearance": "light",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "blush",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "vscode",
+      "appearance": "light",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "vscode",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "idea",
+      "appearance": "light",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "idea",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "xcode",
+      "appearance": "light",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "xcode",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "jetbrains",
+      "appearance": "light",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "cursor",
+      "appearance": "light",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "cursor",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "claude",
+      "appearance": "light",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "claude",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "custom",
+      "appearance": "light",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "one-dark",
+      "palette": "custom",
+      "appearance": "dark",
+      "resolved": "one-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "pearl",
+      "appearance": "light",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "pearl",
+      "appearance": "dark",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "mist",
+      "appearance": "light",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "mist",
+      "appearance": "dark",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "graphite",
+      "appearance": "light",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "graphite",
+      "appearance": "dark",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "cobalt",
+      "appearance": "light",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "cobalt",
+      "appearance": "dark",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "sage",
+      "appearance": "light",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "sage",
+      "appearance": "dark",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "amber",
+      "appearance": "light",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "amber",
+      "appearance": "dark",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "blush",
+      "appearance": "light",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "blush",
+      "appearance": "dark",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "vscode",
+      "appearance": "light",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "vscode",
+      "appearance": "dark",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "idea",
+      "appearance": "light",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "idea",
+      "appearance": "dark",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "xcode",
+      "appearance": "light",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "xcode",
+      "appearance": "dark",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "jetbrains",
+      "appearance": "light",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "cursor",
+      "appearance": "light",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "cursor",
+      "appearance": "dark",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "claude",
+      "appearance": "light",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "claude",
+      "appearance": "dark",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "custom",
+      "appearance": "light",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-dark",
+      "palette": "custom",
+      "appearance": "dark",
+      "resolved": "vscode-dark"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "pearl",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "pearl",
+      "appearance": "dark",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "mist",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "mist",
+      "appearance": "dark",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "graphite",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "graphite",
+      "appearance": "dark",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "cobalt",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "cobalt",
+      "appearance": "dark",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "sage",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "sage",
+      "appearance": "dark",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "amber",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "amber",
+      "appearance": "dark",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "blush",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "blush",
+      "appearance": "dark",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "vscode",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "vscode",
+      "appearance": "dark",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "idea",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "idea",
+      "appearance": "dark",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "xcode",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "xcode",
+      "appearance": "dark",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "jetbrains",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "cursor",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "cursor",
+      "appearance": "dark",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "claude",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "claude",
+      "appearance": "dark",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "custom",
+      "appearance": "light",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "vscode-light",
+      "palette": "custom",
+      "appearance": "dark",
+      "resolved": "vscode-light"
+    },
+    {
+      "theme": "nord",
+      "palette": "pearl",
+      "appearance": "light",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "pearl",
+      "appearance": "dark",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "mist",
+      "appearance": "light",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "mist",
+      "appearance": "dark",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "graphite",
+      "appearance": "light",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "graphite",
+      "appearance": "dark",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "cobalt",
+      "appearance": "light",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "cobalt",
+      "appearance": "dark",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "sage",
+      "appearance": "light",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "sage",
+      "appearance": "dark",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "amber",
+      "appearance": "light",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "amber",
+      "appearance": "dark",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "blush",
+      "appearance": "light",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "blush",
+      "appearance": "dark",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "vscode",
+      "appearance": "light",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "vscode",
+      "appearance": "dark",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "idea",
+      "appearance": "light",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "idea",
+      "appearance": "dark",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "xcode",
+      "appearance": "light",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "xcode",
+      "appearance": "dark",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "jetbrains",
+      "appearance": "light",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "cursor",
+      "appearance": "light",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "cursor",
+      "appearance": "dark",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "claude",
+      "appearance": "light",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "claude",
+      "appearance": "dark",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "custom",
+      "appearance": "light",
+      "resolved": "nord"
+    },
+    {
+      "theme": "nord",
+      "palette": "custom",
+      "appearance": "dark",
+      "resolved": "nord"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "pearl",
+      "appearance": "light",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "pearl",
+      "appearance": "dark",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "mist",
+      "appearance": "light",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "mist",
+      "appearance": "dark",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "graphite",
+      "appearance": "light",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "graphite",
+      "appearance": "dark",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "cobalt",
+      "appearance": "light",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "cobalt",
+      "appearance": "dark",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "sage",
+      "appearance": "light",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "sage",
+      "appearance": "dark",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "amber",
+      "appearance": "light",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "amber",
+      "appearance": "dark",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "blush",
+      "appearance": "light",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "blush",
+      "appearance": "dark",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "vscode",
+      "appearance": "light",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "vscode",
+      "appearance": "dark",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "idea",
+      "appearance": "light",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "idea",
+      "appearance": "dark",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "xcode",
+      "appearance": "light",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "xcode",
+      "appearance": "dark",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "jetbrains",
+      "appearance": "light",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "cursor",
+      "appearance": "light",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "cursor",
+      "appearance": "dark",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "claude",
+      "appearance": "light",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "claude",
+      "appearance": "dark",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "custom",
+      "appearance": "light",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "okaidia",
+      "palette": "custom",
+      "appearance": "dark",
+      "resolved": "okaidia"
+    },
+    {
+      "theme": "material",
+      "palette": "pearl",
+      "appearance": "light",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "pearl",
+      "appearance": "dark",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "mist",
+      "appearance": "light",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "mist",
+      "appearance": "dark",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "graphite",
+      "appearance": "light",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "graphite",
+      "appearance": "dark",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "cobalt",
+      "appearance": "light",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "cobalt",
+      "appearance": "dark",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "sage",
+      "appearance": "light",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "sage",
+      "appearance": "dark",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "amber",
+      "appearance": "light",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "amber",
+      "appearance": "dark",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "blush",
+      "appearance": "light",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "blush",
+      "appearance": "dark",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "vscode",
+      "appearance": "light",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "vscode",
+      "appearance": "dark",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "idea",
+      "appearance": "light",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "idea",
+      "appearance": "dark",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "xcode",
+      "appearance": "light",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "xcode",
+      "appearance": "dark",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "jetbrains",
+      "appearance": "light",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "cursor",
+      "appearance": "light",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "cursor",
+      "appearance": "dark",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "claude",
+      "appearance": "light",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "claude",
+      "appearance": "dark",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "custom",
+      "appearance": "light",
+      "resolved": "material"
+    },
+    {
+      "theme": "material",
+      "palette": "custom",
+      "appearance": "dark",
+      "resolved": "material"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "pearl",
+      "appearance": "light",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "pearl",
+      "appearance": "dark",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "mist",
+      "appearance": "light",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "mist",
+      "appearance": "dark",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "graphite",
+      "appearance": "light",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "graphite",
+      "appearance": "dark",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "cobalt",
+      "appearance": "light",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "cobalt",
+      "appearance": "dark",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "sage",
+      "appearance": "light",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "sage",
+      "appearance": "dark",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "amber",
+      "appearance": "light",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "amber",
+      "appearance": "dark",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "blush",
+      "appearance": "light",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "blush",
+      "appearance": "dark",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "vscode",
+      "appearance": "light",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "vscode",
+      "appearance": "dark",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "idea",
+      "appearance": "light",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "idea",
+      "appearance": "dark",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "xcode",
+      "appearance": "light",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "xcode",
+      "appearance": "dark",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "jetbrains",
+      "appearance": "light",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "cursor",
+      "appearance": "light",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "cursor",
+      "appearance": "dark",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "claude",
+      "appearance": "light",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "claude",
+      "appearance": "dark",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "custom",
+      "appearance": "light",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-light",
+      "palette": "custom",
+      "appearance": "dark",
+      "resolved": "duotone-light"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "pearl",
+      "appearance": "light",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "pearl",
+      "appearance": "dark",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "mist",
+      "appearance": "light",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "mist",
+      "appearance": "dark",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "graphite",
+      "appearance": "light",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "graphite",
+      "appearance": "dark",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "cobalt",
+      "appearance": "light",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "cobalt",
+      "appearance": "dark",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "sage",
+      "appearance": "light",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "sage",
+      "appearance": "dark",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "amber",
+      "appearance": "light",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "amber",
+      "appearance": "dark",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "blush",
+      "appearance": "light",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "blush",
+      "appearance": "dark",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "vscode",
+      "appearance": "light",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "vscode",
+      "appearance": "dark",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "idea",
+      "appearance": "light",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "idea",
+      "appearance": "dark",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "xcode",
+      "appearance": "light",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "xcode",
+      "appearance": "dark",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "jetbrains",
+      "appearance": "light",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "cursor",
+      "appearance": "light",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "cursor",
+      "appearance": "dark",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "claude",
+      "appearance": "light",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "claude",
+      "appearance": "dark",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "custom",
+      "appearance": "light",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "duotone-dark",
+      "palette": "custom",
+      "appearance": "dark",
+      "resolved": "duotone-dark"
+    },
+    {
+      "theme": "xcode",
+      "palette": "pearl",
+      "appearance": "light",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "pearl",
+      "appearance": "dark",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "mist",
+      "appearance": "light",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "mist",
+      "appearance": "dark",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "graphite",
+      "appearance": "light",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "graphite",
+      "appearance": "dark",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "cobalt",
+      "appearance": "light",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "cobalt",
+      "appearance": "dark",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "sage",
+      "appearance": "light",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "sage",
+      "appearance": "dark",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "amber",
+      "appearance": "light",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "amber",
+      "appearance": "dark",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "blush",
+      "appearance": "light",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "blush",
+      "appearance": "dark",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "vscode",
+      "appearance": "light",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "vscode",
+      "appearance": "dark",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "idea",
+      "appearance": "light",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "idea",
+      "appearance": "dark",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "xcode",
+      "appearance": "light",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "xcode",
+      "appearance": "dark",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "jetbrains",
+      "appearance": "light",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "cursor",
+      "appearance": "light",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "cursor",
+      "appearance": "dark",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "claude",
+      "appearance": "light",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "claude",
+      "appearance": "dark",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "custom",
+      "appearance": "light",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode",
+      "palette": "custom",
+      "appearance": "dark",
+      "resolved": "xcode"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "pearl",
+      "appearance": "light",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "pearl",
+      "appearance": "dark",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "mist",
+      "appearance": "light",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "mist",
+      "appearance": "dark",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "graphite",
+      "appearance": "light",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "graphite",
+      "appearance": "dark",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "cobalt",
+      "appearance": "light",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "cobalt",
+      "appearance": "dark",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "sage",
+      "appearance": "light",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "sage",
+      "appearance": "dark",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "amber",
+      "appearance": "light",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "amber",
+      "appearance": "dark",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "blush",
+      "appearance": "light",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "blush",
+      "appearance": "dark",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "vscode",
+      "appearance": "light",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "vscode",
+      "appearance": "dark",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "idea",
+      "appearance": "light",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "idea",
+      "appearance": "dark",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "xcode",
+      "appearance": "light",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "xcode",
+      "appearance": "dark",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "jetbrains",
+      "appearance": "light",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "cursor",
+      "appearance": "light",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "cursor",
+      "appearance": "dark",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "claude",
+      "appearance": "light",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "claude",
+      "appearance": "dark",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "custom",
+      "appearance": "light",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "xcode-dark",
+      "palette": "custom",
+      "appearance": "dark",
+      "resolved": "xcode-dark"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "pearl",
+      "appearance": "light",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "pearl",
+      "appearance": "dark",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "mist",
+      "appearance": "light",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "mist",
+      "appearance": "dark",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "graphite",
+      "appearance": "light",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "graphite",
+      "appearance": "dark",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "cobalt",
+      "appearance": "light",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "cobalt",
+      "appearance": "dark",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "sage",
+      "appearance": "light",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "sage",
+      "appearance": "dark",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "amber",
+      "appearance": "light",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "amber",
+      "appearance": "dark",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "blush",
+      "appearance": "light",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "blush",
+      "appearance": "dark",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "vscode",
+      "appearance": "light",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "vscode",
+      "appearance": "dark",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "idea",
+      "appearance": "light",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "idea",
+      "appearance": "dark",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "xcode",
+      "appearance": "light",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "xcode",
+      "appearance": "dark",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "jetbrains",
+      "appearance": "light",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "cursor",
+      "appearance": "light",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "cursor",
+      "appearance": "dark",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "claude",
+      "appearance": "light",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "claude",
+      "appearance": "dark",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "custom",
+      "appearance": "light",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-light",
+      "palette": "custom",
+      "appearance": "dark",
+      "resolved": "idea-light"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "pearl",
+      "appearance": "light",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "pearl",
+      "appearance": "dark",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "mist",
+      "appearance": "light",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "mist",
+      "appearance": "dark",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "graphite",
+      "appearance": "light",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "graphite",
+      "appearance": "dark",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "cobalt",
+      "appearance": "light",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "cobalt",
+      "appearance": "dark",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "sage",
+      "appearance": "light",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "sage",
+      "appearance": "dark",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "amber",
+      "appearance": "light",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "amber",
+      "appearance": "dark",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "blush",
+      "appearance": "light",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "blush",
+      "appearance": "dark",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "vscode",
+      "appearance": "light",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "vscode",
+      "appearance": "dark",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "idea",
+      "appearance": "light",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "idea",
+      "appearance": "dark",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "xcode",
+      "appearance": "light",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "xcode",
+      "appearance": "dark",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "jetbrains",
+      "appearance": "light",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "cursor",
+      "appearance": "light",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "cursor",
+      "appearance": "dark",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "claude",
+      "appearance": "light",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "claude",
+      "appearance": "dark",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "custom",
+      "appearance": "light",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "idea-dark",
+      "palette": "custom",
+      "appearance": "dark",
+      "resolved": "idea-dark"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "pearl",
+      "appearance": "light",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "pearl",
+      "appearance": "dark",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "mist",
+      "appearance": "light",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "mist",
+      "appearance": "dark",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "graphite",
+      "appearance": "light",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "graphite",
+      "appearance": "dark",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "cobalt",
+      "appearance": "light",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "cobalt",
+      "appearance": "dark",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "sage",
+      "appearance": "light",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "sage",
+      "appearance": "dark",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "amber",
+      "appearance": "light",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "amber",
+      "appearance": "dark",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "blush",
+      "appearance": "light",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "blush",
+      "appearance": "dark",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "vscode",
+      "appearance": "light",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "vscode",
+      "appearance": "dark",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "idea",
+      "appearance": "light",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "idea",
+      "appearance": "dark",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "xcode",
+      "appearance": "light",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "xcode",
+      "appearance": "dark",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "jetbrains",
+      "appearance": "light",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "cursor",
+      "appearance": "light",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "cursor",
+      "appearance": "dark",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "claude",
+      "appearance": "light",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "claude",
+      "appearance": "dark",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "custom",
+      "appearance": "light",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-light",
+      "palette": "custom",
+      "appearance": "dark",
+      "resolved": "jetbrains-light"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "pearl",
+      "appearance": "light",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "pearl",
+      "appearance": "dark",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "mist",
+      "appearance": "light",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "mist",
+      "appearance": "dark",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "graphite",
+      "appearance": "light",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "graphite",
+      "appearance": "dark",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "cobalt",
+      "appearance": "light",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "cobalt",
+      "appearance": "dark",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "sage",
+      "appearance": "light",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "sage",
+      "appearance": "dark",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "amber",
+      "appearance": "light",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "amber",
+      "appearance": "dark",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "blush",
+      "appearance": "light",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "blush",
+      "appearance": "dark",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "vscode",
+      "appearance": "light",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "vscode",
+      "appearance": "dark",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "idea",
+      "appearance": "light",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "idea",
+      "appearance": "dark",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "xcode",
+      "appearance": "light",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "xcode",
+      "appearance": "dark",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "jetbrains",
+      "appearance": "light",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "cursor",
+      "appearance": "light",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "cursor",
+      "appearance": "dark",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "claude",
+      "appearance": "light",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "claude",
+      "appearance": "dark",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "custom",
+      "appearance": "light",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "jetbrains-dark",
+      "palette": "custom",
+      "appearance": "dark",
+      "resolved": "jetbrains-dark"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "pearl",
+      "appearance": "light",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "pearl",
+      "appearance": "dark",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "mist",
+      "appearance": "light",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "mist",
+      "appearance": "dark",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "graphite",
+      "appearance": "light",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "graphite",
+      "appearance": "dark",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "cobalt",
+      "appearance": "light",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "cobalt",
+      "appearance": "dark",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "sage",
+      "appearance": "light",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "sage",
+      "appearance": "dark",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "amber",
+      "appearance": "light",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "amber",
+      "appearance": "dark",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "blush",
+      "appearance": "light",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "blush",
+      "appearance": "dark",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "vscode",
+      "appearance": "light",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "vscode",
+      "appearance": "dark",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "idea",
+      "appearance": "light",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "idea",
+      "appearance": "dark",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "xcode",
+      "appearance": "light",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "xcode",
+      "appearance": "dark",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "jetbrains",
+      "appearance": "light",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "cursor",
+      "appearance": "light",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "cursor",
+      "appearance": "dark",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "claude",
+      "appearance": "light",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "claude",
+      "appearance": "dark",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "custom",
+      "appearance": "light",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-light",
+      "palette": "custom",
+      "appearance": "dark",
+      "resolved": "cursor-light"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "pearl",
+      "appearance": "light",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "pearl",
+      "appearance": "dark",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "mist",
+      "appearance": "light",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "mist",
+      "appearance": "dark",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "graphite",
+      "appearance": "light",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "graphite",
+      "appearance": "dark",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "cobalt",
+      "appearance": "light",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "cobalt",
+      "appearance": "dark",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "sage",
+      "appearance": "light",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "sage",
+      "appearance": "dark",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "amber",
+      "appearance": "light",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "amber",
+      "appearance": "dark",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "blush",
+      "appearance": "light",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "blush",
+      "appearance": "dark",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "vscode",
+      "appearance": "light",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "vscode",
+      "appearance": "dark",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "idea",
+      "appearance": "light",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "idea",
+      "appearance": "dark",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "xcode",
+      "appearance": "light",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "xcode",
+      "appearance": "dark",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "jetbrains",
+      "appearance": "light",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "cursor",
+      "appearance": "light",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "cursor",
+      "appearance": "dark",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "claude",
+      "appearance": "light",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "claude",
+      "appearance": "dark",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "custom",
+      "appearance": "light",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "cursor-dark",
+      "palette": "custom",
+      "appearance": "dark",
+      "resolved": "cursor-dark"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "pearl",
+      "appearance": "light",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "pearl",
+      "appearance": "dark",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "mist",
+      "appearance": "light",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "mist",
+      "appearance": "dark",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "graphite",
+      "appearance": "light",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "graphite",
+      "appearance": "dark",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "cobalt",
+      "appearance": "light",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "cobalt",
+      "appearance": "dark",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "sage",
+      "appearance": "light",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "sage",
+      "appearance": "dark",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "amber",
+      "appearance": "light",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "amber",
+      "appearance": "dark",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "blush",
+      "appearance": "light",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "blush",
+      "appearance": "dark",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "vscode",
+      "appearance": "light",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "vscode",
+      "appearance": "dark",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "idea",
+      "appearance": "light",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "idea",
+      "appearance": "dark",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "xcode",
+      "appearance": "light",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "xcode",
+      "appearance": "dark",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "jetbrains",
+      "appearance": "light",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "cursor",
+      "appearance": "light",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "cursor",
+      "appearance": "dark",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "claude",
+      "appearance": "light",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "claude",
+      "appearance": "dark",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "custom",
+      "appearance": "light",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-light",
+      "palette": "custom",
+      "appearance": "dark",
+      "resolved": "claude-light"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "pearl",
+      "appearance": "light",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "pearl",
+      "appearance": "dark",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "mist",
+      "appearance": "light",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "mist",
+      "appearance": "dark",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "graphite",
+      "appearance": "light",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "graphite",
+      "appearance": "dark",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "cobalt",
+      "appearance": "light",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "cobalt",
+      "appearance": "dark",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "sage",
+      "appearance": "light",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "sage",
+      "appearance": "dark",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "amber",
+      "appearance": "light",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "amber",
+      "appearance": "dark",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "blush",
+      "appearance": "light",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "blush",
+      "appearance": "dark",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "vscode",
+      "appearance": "light",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "vscode",
+      "appearance": "dark",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "idea",
+      "appearance": "light",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "idea",
+      "appearance": "dark",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "xcode",
+      "appearance": "light",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "xcode",
+      "appearance": "dark",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "jetbrains",
+      "appearance": "light",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "cursor",
+      "appearance": "light",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "cursor",
+      "appearance": "dark",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "claude",
+      "appearance": "light",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "claude",
+      "appearance": "dark",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "custom",
+      "appearance": "light",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "claude-dark",
+      "palette": "custom",
+      "appearance": "dark",
+      "resolved": "claude-dark"
+    },
+    {
+      "theme": "custom",
+      "palette": "pearl",
+      "appearance": "light",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "pearl",
+      "appearance": "dark",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "mist",
+      "appearance": "light",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "mist",
+      "appearance": "dark",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "graphite",
+      "appearance": "light",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "graphite",
+      "appearance": "dark",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "cobalt",
+      "appearance": "light",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "cobalt",
+      "appearance": "dark",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "sage",
+      "appearance": "light",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "sage",
+      "appearance": "dark",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "amber",
+      "appearance": "light",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "amber",
+      "appearance": "dark",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "blush",
+      "appearance": "light",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "blush",
+      "appearance": "dark",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "vscode",
+      "appearance": "light",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "vscode",
+      "appearance": "dark",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "idea",
+      "appearance": "light",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "idea",
+      "appearance": "dark",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "xcode",
+      "appearance": "light",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "xcode",
+      "appearance": "dark",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "jetbrains",
+      "appearance": "light",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "cursor",
+      "appearance": "light",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "cursor",
+      "appearance": "dark",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "claude",
+      "appearance": "light",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "claude",
+      "appearance": "dark",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "custom",
+      "appearance": "light",
+      "resolved": "custom"
+    },
+    {
+      "theme": "custom",
+      "palette": "custom",
+      "appearance": "dark",
+      "resolved": "custom"
+    }
+  ],
+  "appearanceFor": [
+    {
+      "palette": "pearl",
+      "appearance": "light",
+      "background": null,
+      "result": "light"
+    },
+    {
+      "palette": "pearl",
+      "appearance": "light",
+      "background": "#000000",
+      "result": "light"
+    },
+    {
+      "palette": "pearl",
+      "appearance": "light",
+      "background": "#ffffff",
+      "result": "light"
+    },
+    {
+      "palette": "pearl",
+      "appearance": "light",
+      "background": "#333333",
+      "result": "light"
+    },
+    {
+      "palette": "pearl",
+      "appearance": "light",
+      "background": "#7a7a7a",
+      "result": "light"
+    },
+    {
+      "palette": "pearl",
+      "appearance": "dark",
+      "background": null,
+      "result": "dark"
+    },
+    {
+      "palette": "pearl",
+      "appearance": "dark",
+      "background": "#000000",
+      "result": "dark"
+    },
+    {
+      "palette": "pearl",
+      "appearance": "dark",
+      "background": "#ffffff",
+      "result": "dark"
+    },
+    {
+      "palette": "pearl",
+      "appearance": "dark",
+      "background": "#333333",
+      "result": "dark"
+    },
+    {
+      "palette": "pearl",
+      "appearance": "dark",
+      "background": "#7a7a7a",
+      "result": "dark"
+    },
+    {
+      "palette": "mist",
+      "appearance": "light",
+      "background": null,
+      "result": "light"
+    },
+    {
+      "palette": "mist",
+      "appearance": "light",
+      "background": "#000000",
+      "result": "light"
+    },
+    {
+      "palette": "mist",
+      "appearance": "light",
+      "background": "#ffffff",
+      "result": "light"
+    },
+    {
+      "palette": "mist",
+      "appearance": "light",
+      "background": "#333333",
+      "result": "light"
+    },
+    {
+      "palette": "mist",
+      "appearance": "light",
+      "background": "#7a7a7a",
+      "result": "light"
+    },
+    {
+      "palette": "mist",
+      "appearance": "dark",
+      "background": null,
+      "result": "dark"
+    },
+    {
+      "palette": "mist",
+      "appearance": "dark",
+      "background": "#000000",
+      "result": "dark"
+    },
+    {
+      "palette": "mist",
+      "appearance": "dark",
+      "background": "#ffffff",
+      "result": "dark"
+    },
+    {
+      "palette": "mist",
+      "appearance": "dark",
+      "background": "#333333",
+      "result": "dark"
+    },
+    {
+      "palette": "mist",
+      "appearance": "dark",
+      "background": "#7a7a7a",
+      "result": "dark"
+    },
+    {
+      "palette": "graphite",
+      "appearance": "light",
+      "background": null,
+      "result": "light"
+    },
+    {
+      "palette": "graphite",
+      "appearance": "light",
+      "background": "#000000",
+      "result": "light"
+    },
+    {
+      "palette": "graphite",
+      "appearance": "light",
+      "background": "#ffffff",
+      "result": "light"
+    },
+    {
+      "palette": "graphite",
+      "appearance": "light",
+      "background": "#333333",
+      "result": "light"
+    },
+    {
+      "palette": "graphite",
+      "appearance": "light",
+      "background": "#7a7a7a",
+      "result": "light"
+    },
+    {
+      "palette": "graphite",
+      "appearance": "dark",
+      "background": null,
+      "result": "dark"
+    },
+    {
+      "palette": "graphite",
+      "appearance": "dark",
+      "background": "#000000",
+      "result": "dark"
+    },
+    {
+      "palette": "graphite",
+      "appearance": "dark",
+      "background": "#ffffff",
+      "result": "dark"
+    },
+    {
+      "palette": "graphite",
+      "appearance": "dark",
+      "background": "#333333",
+      "result": "dark"
+    },
+    {
+      "palette": "graphite",
+      "appearance": "dark",
+      "background": "#7a7a7a",
+      "result": "dark"
+    },
+    {
+      "palette": "cobalt",
+      "appearance": "light",
+      "background": null,
+      "result": "light"
+    },
+    {
+      "palette": "cobalt",
+      "appearance": "light",
+      "background": "#000000",
+      "result": "light"
+    },
+    {
+      "palette": "cobalt",
+      "appearance": "light",
+      "background": "#ffffff",
+      "result": "light"
+    },
+    {
+      "palette": "cobalt",
+      "appearance": "light",
+      "background": "#333333",
+      "result": "light"
+    },
+    {
+      "palette": "cobalt",
+      "appearance": "light",
+      "background": "#7a7a7a",
+      "result": "light"
+    },
+    {
+      "palette": "cobalt",
+      "appearance": "dark",
+      "background": null,
+      "result": "dark"
+    },
+    {
+      "palette": "cobalt",
+      "appearance": "dark",
+      "background": "#000000",
+      "result": "dark"
+    },
+    {
+      "palette": "cobalt",
+      "appearance": "dark",
+      "background": "#ffffff",
+      "result": "dark"
+    },
+    {
+      "palette": "cobalt",
+      "appearance": "dark",
+      "background": "#333333",
+      "result": "dark"
+    },
+    {
+      "palette": "cobalt",
+      "appearance": "dark",
+      "background": "#7a7a7a",
+      "result": "dark"
+    },
+    {
+      "palette": "sage",
+      "appearance": "light",
+      "background": null,
+      "result": "light"
+    },
+    {
+      "palette": "sage",
+      "appearance": "light",
+      "background": "#000000",
+      "result": "light"
+    },
+    {
+      "palette": "sage",
+      "appearance": "light",
+      "background": "#ffffff",
+      "result": "light"
+    },
+    {
+      "palette": "sage",
+      "appearance": "light",
+      "background": "#333333",
+      "result": "light"
+    },
+    {
+      "palette": "sage",
+      "appearance": "light",
+      "background": "#7a7a7a",
+      "result": "light"
+    },
+    {
+      "palette": "sage",
+      "appearance": "dark",
+      "background": null,
+      "result": "dark"
+    },
+    {
+      "palette": "sage",
+      "appearance": "dark",
+      "background": "#000000",
+      "result": "dark"
+    },
+    {
+      "palette": "sage",
+      "appearance": "dark",
+      "background": "#ffffff",
+      "result": "dark"
+    },
+    {
+      "palette": "sage",
+      "appearance": "dark",
+      "background": "#333333",
+      "result": "dark"
+    },
+    {
+      "palette": "sage",
+      "appearance": "dark",
+      "background": "#7a7a7a",
+      "result": "dark"
+    },
+    {
+      "palette": "amber",
+      "appearance": "light",
+      "background": null,
+      "result": "light"
+    },
+    {
+      "palette": "amber",
+      "appearance": "light",
+      "background": "#000000",
+      "result": "light"
+    },
+    {
+      "palette": "amber",
+      "appearance": "light",
+      "background": "#ffffff",
+      "result": "light"
+    },
+    {
+      "palette": "amber",
+      "appearance": "light",
+      "background": "#333333",
+      "result": "light"
+    },
+    {
+      "palette": "amber",
+      "appearance": "light",
+      "background": "#7a7a7a",
+      "result": "light"
+    },
+    {
+      "palette": "amber",
+      "appearance": "dark",
+      "background": null,
+      "result": "dark"
+    },
+    {
+      "palette": "amber",
+      "appearance": "dark",
+      "background": "#000000",
+      "result": "dark"
+    },
+    {
+      "palette": "amber",
+      "appearance": "dark",
+      "background": "#ffffff",
+      "result": "dark"
+    },
+    {
+      "palette": "amber",
+      "appearance": "dark",
+      "background": "#333333",
+      "result": "dark"
+    },
+    {
+      "palette": "amber",
+      "appearance": "dark",
+      "background": "#7a7a7a",
+      "result": "dark"
+    },
+    {
+      "palette": "blush",
+      "appearance": "light",
+      "background": null,
+      "result": "light"
+    },
+    {
+      "palette": "blush",
+      "appearance": "light",
+      "background": "#000000",
+      "result": "light"
+    },
+    {
+      "palette": "blush",
+      "appearance": "light",
+      "background": "#ffffff",
+      "result": "light"
+    },
+    {
+      "palette": "blush",
+      "appearance": "light",
+      "background": "#333333",
+      "result": "light"
+    },
+    {
+      "palette": "blush",
+      "appearance": "light",
+      "background": "#7a7a7a",
+      "result": "light"
+    },
+    {
+      "palette": "blush",
+      "appearance": "dark",
+      "background": null,
+      "result": "dark"
+    },
+    {
+      "palette": "blush",
+      "appearance": "dark",
+      "background": "#000000",
+      "result": "dark"
+    },
+    {
+      "palette": "blush",
+      "appearance": "dark",
+      "background": "#ffffff",
+      "result": "dark"
+    },
+    {
+      "palette": "blush",
+      "appearance": "dark",
+      "background": "#333333",
+      "result": "dark"
+    },
+    {
+      "palette": "blush",
+      "appearance": "dark",
+      "background": "#7a7a7a",
+      "result": "dark"
+    },
+    {
+      "palette": "vscode",
+      "appearance": "light",
+      "background": null,
+      "result": "light"
+    },
+    {
+      "palette": "vscode",
+      "appearance": "light",
+      "background": "#000000",
+      "result": "light"
+    },
+    {
+      "palette": "vscode",
+      "appearance": "light",
+      "background": "#ffffff",
+      "result": "light"
+    },
+    {
+      "palette": "vscode",
+      "appearance": "light",
+      "background": "#333333",
+      "result": "light"
+    },
+    {
+      "palette": "vscode",
+      "appearance": "light",
+      "background": "#7a7a7a",
+      "result": "light"
+    },
+    {
+      "palette": "vscode",
+      "appearance": "dark",
+      "background": null,
+      "result": "dark"
+    },
+    {
+      "palette": "vscode",
+      "appearance": "dark",
+      "background": "#000000",
+      "result": "dark"
+    },
+    {
+      "palette": "vscode",
+      "appearance": "dark",
+      "background": "#ffffff",
+      "result": "dark"
+    },
+    {
+      "palette": "vscode",
+      "appearance": "dark",
+      "background": "#333333",
+      "result": "dark"
+    },
+    {
+      "palette": "vscode",
+      "appearance": "dark",
+      "background": "#7a7a7a",
+      "result": "dark"
+    },
+    {
+      "palette": "idea",
+      "appearance": "light",
+      "background": null,
+      "result": "light"
+    },
+    {
+      "palette": "idea",
+      "appearance": "light",
+      "background": "#000000",
+      "result": "light"
+    },
+    {
+      "palette": "idea",
+      "appearance": "light",
+      "background": "#ffffff",
+      "result": "light"
+    },
+    {
+      "palette": "idea",
+      "appearance": "light",
+      "background": "#333333",
+      "result": "light"
+    },
+    {
+      "palette": "idea",
+      "appearance": "light",
+      "background": "#7a7a7a",
+      "result": "light"
+    },
+    {
+      "palette": "idea",
+      "appearance": "dark",
+      "background": null,
+      "result": "dark"
+    },
+    {
+      "palette": "idea",
+      "appearance": "dark",
+      "background": "#000000",
+      "result": "dark"
+    },
+    {
+      "palette": "idea",
+      "appearance": "dark",
+      "background": "#ffffff",
+      "result": "dark"
+    },
+    {
+      "palette": "idea",
+      "appearance": "dark",
+      "background": "#333333",
+      "result": "dark"
+    },
+    {
+      "palette": "idea",
+      "appearance": "dark",
+      "background": "#7a7a7a",
+      "result": "dark"
+    },
+    {
+      "palette": "xcode",
+      "appearance": "light",
+      "background": null,
+      "result": "light"
+    },
+    {
+      "palette": "xcode",
+      "appearance": "light",
+      "background": "#000000",
+      "result": "light"
+    },
+    {
+      "palette": "xcode",
+      "appearance": "light",
+      "background": "#ffffff",
+      "result": "light"
+    },
+    {
+      "palette": "xcode",
+      "appearance": "light",
+      "background": "#333333",
+      "result": "light"
+    },
+    {
+      "palette": "xcode",
+      "appearance": "light",
+      "background": "#7a7a7a",
+      "result": "light"
+    },
+    {
+      "palette": "xcode",
+      "appearance": "dark",
+      "background": null,
+      "result": "dark"
+    },
+    {
+      "palette": "xcode",
+      "appearance": "dark",
+      "background": "#000000",
+      "result": "dark"
+    },
+    {
+      "palette": "xcode",
+      "appearance": "dark",
+      "background": "#ffffff",
+      "result": "dark"
+    },
+    {
+      "palette": "xcode",
+      "appearance": "dark",
+      "background": "#333333",
+      "result": "dark"
+    },
+    {
+      "palette": "xcode",
+      "appearance": "dark",
+      "background": "#7a7a7a",
+      "result": "dark"
+    },
+    {
+      "palette": "jetbrains",
+      "appearance": "light",
+      "background": null,
+      "result": "light"
+    },
+    {
+      "palette": "jetbrains",
+      "appearance": "light",
+      "background": "#000000",
+      "result": "light"
+    },
+    {
+      "palette": "jetbrains",
+      "appearance": "light",
+      "background": "#ffffff",
+      "result": "light"
+    },
+    {
+      "palette": "jetbrains",
+      "appearance": "light",
+      "background": "#333333",
+      "result": "light"
+    },
+    {
+      "palette": "jetbrains",
+      "appearance": "light",
+      "background": "#7a7a7a",
+      "result": "light"
+    },
+    {
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "background": null,
+      "result": "dark"
+    },
+    {
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "background": "#000000",
+      "result": "dark"
+    },
+    {
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "background": "#ffffff",
+      "result": "dark"
+    },
+    {
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "background": "#333333",
+      "result": "dark"
+    },
+    {
+      "palette": "jetbrains",
+      "appearance": "dark",
+      "background": "#7a7a7a",
+      "result": "dark"
+    },
+    {
+      "palette": "cursor",
+      "appearance": "light",
+      "background": null,
+      "result": "light"
+    },
+    {
+      "palette": "cursor",
+      "appearance": "light",
+      "background": "#000000",
+      "result": "light"
+    },
+    {
+      "palette": "cursor",
+      "appearance": "light",
+      "background": "#ffffff",
+      "result": "light"
+    },
+    {
+      "palette": "cursor",
+      "appearance": "light",
+      "background": "#333333",
+      "result": "light"
+    },
+    {
+      "palette": "cursor",
+      "appearance": "light",
+      "background": "#7a7a7a",
+      "result": "light"
+    },
+    {
+      "palette": "cursor",
+      "appearance": "dark",
+      "background": null,
+      "result": "dark"
+    },
+    {
+      "palette": "cursor",
+      "appearance": "dark",
+      "background": "#000000",
+      "result": "dark"
+    },
+    {
+      "palette": "cursor",
+      "appearance": "dark",
+      "background": "#ffffff",
+      "result": "dark"
+    },
+    {
+      "palette": "cursor",
+      "appearance": "dark",
+      "background": "#333333",
+      "result": "dark"
+    },
+    {
+      "palette": "cursor",
+      "appearance": "dark",
+      "background": "#7a7a7a",
+      "result": "dark"
+    },
+    {
+      "palette": "claude",
+      "appearance": "light",
+      "background": null,
+      "result": "light"
+    },
+    {
+      "palette": "claude",
+      "appearance": "light",
+      "background": "#000000",
+      "result": "light"
+    },
+    {
+      "palette": "claude",
+      "appearance": "light",
+      "background": "#ffffff",
+      "result": "light"
+    },
+    {
+      "palette": "claude",
+      "appearance": "light",
+      "background": "#333333",
+      "result": "light"
+    },
+    {
+      "palette": "claude",
+      "appearance": "light",
+      "background": "#7a7a7a",
+      "result": "light"
+    },
+    {
+      "palette": "claude",
+      "appearance": "dark",
+      "background": null,
+      "result": "dark"
+    },
+    {
+      "palette": "claude",
+      "appearance": "dark",
+      "background": "#000000",
+      "result": "dark"
+    },
+    {
+      "palette": "claude",
+      "appearance": "dark",
+      "background": "#ffffff",
+      "result": "dark"
+    },
+    {
+      "palette": "claude",
+      "appearance": "dark",
+      "background": "#333333",
+      "result": "dark"
+    },
+    {
+      "palette": "claude",
+      "appearance": "dark",
+      "background": "#7a7a7a",
+      "result": "dark"
+    },
+    {
+      "palette": "custom",
+      "appearance": "light",
+      "background": null,
+      "result": "light"
+    },
+    {
+      "palette": "custom",
+      "appearance": "light",
+      "background": "#000000",
+      "result": "dark"
+    },
+    {
+      "palette": "custom",
+      "appearance": "light",
+      "background": "#ffffff",
+      "result": "light"
+    },
+    {
+      "palette": "custom",
+      "appearance": "light",
+      "background": "#333333",
+      "result": "dark"
+    },
+    {
+      "palette": "custom",
+      "appearance": "light",
+      "background": "#7a7a7a",
+      "result": "dark"
+    },
+    {
+      "palette": "custom",
+      "appearance": "dark",
+      "background": null,
+      "result": "dark"
+    },
+    {
+      "palette": "custom",
+      "appearance": "dark",
+      "background": "#000000",
+      "result": "dark"
+    },
+    {
+      "palette": "custom",
+      "appearance": "dark",
+      "background": "#ffffff",
+      "result": "light"
+    },
+    {
+      "palette": "custom",
+      "appearance": "dark",
+      "background": "#333333",
+      "result": "dark"
+    },
+    {
+      "palette": "custom",
+      "appearance": "dark",
+      "background": "#7a7a7a",
+      "result": "dark"
+    }
+  ]
+}

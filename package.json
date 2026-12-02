@@ -11,6 +11,7 @@
     "lite:start": "node scripts/lite/run.mjs start",
     "lite:start:debug": "node scripts/lite/run.mjs start --debug",
     "lite:benchmark": "TSX_TSCONFIG_PATH=apps/desktop/tsconfig.json node --expose-gc --import tsx scripts/lite/benchmark-result-cache.ts",
+    "gpui:check": "node scripts/gpui/check-all.mjs",
     "dev": "vite --config apps/desktop/vite.config.ts",
     "dev:tauri": "tauri dev",
     "dev:web": "vite --config apps/desktop/vite.config.ts --port 5173 --mode web",

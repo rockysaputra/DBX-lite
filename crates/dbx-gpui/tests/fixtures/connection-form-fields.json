@@ -1,0 +1,2524 @@
+{
+  "generatedBy": "scripts/gpui/connection-form-fields.mjs",
+  "capabilitySets": {
+    "schemaAware": [
+      "postgres",
+      "duckdb",
+      "sqlserver",
+      "oracle",
+      "redshift",
+      "dameng",
+      "kingbase",
+      "highgo",
+      "uxdb",
+      "vastbase",
+      "databend",
+      "gaussdb",
+      "kwdb",
+      "yashandb",
+      "databricks",
+      "saphana",
+      "teradata",
+      "vertica",
+      "exasol",
+      "opengauss",
+      "oceanbase-oracle",
+      "gbase",
+      "h2",
+      "snowflake",
+      "trino",
+      "prestosql",
+      "hive",
+      "argo",
+      "kyuubi",
+      "impala",
+      "db2",
+      "informix",
+      "spanner",
+      "ignite",
+      "ignite3",
+      "oscar",
+      "xugu",
+      "iotdb",
+      "iris",
+      "jdbc",
+      "spark"
+    ],
+    "driverManagement": [
+      "duckdb",
+      "oracle",
+      "dameng",
+      "kingbase",
+      "highgo",
+      "uxdb",
+      "vastbase",
+      "goldendb",
+      "databend",
+      "yashandb",
+      "databricks",
+      "saphana",
+      "teradata",
+      "vertica",
+      "firebird",
+      "exasol",
+      "oceanbase-oracle",
+      "gbase",
+      "access",
+      "h2",
+      "snowflake",
+      "trino",
+      "hive",
+      "argo",
+      "kyuubi",
+      "impala",
+      "db2",
+      "informix",
+      "neo4j",
+      "cassandra",
+      "bigquery",
+      "spanner",
+      "kylin",
+      "ignite",
+      "ignite3",
+      "sundb",
+      "oscar",
+      "tdengine",
+      "xugu",
+      "etcd",
+      "zookeeper",
+      "mq",
+      "iotdb",
+      "iris",
+      "spark"
+    ]
+  },
+  "variants": {
+    "mysql": {
+      "setup": {
+        "picker": "mysql",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "connection.mysqlCleartextPasswordAuth",
+        "connection.mysqlTlsMode",
+        "connection.caCertPath",
+        "connection.mysqlClientCert"
+      ],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "mariadb": {
+      "setup": {
+        "picker": "mariadb",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "connection.mysqlCleartextPasswordAuth",
+        "connection.mysqlTlsMode",
+        "connection.caCertPath",
+        "connection.mysqlClientCert"
+      ],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "custom_mysql": {
+      "setup": {
+        "picker": "custom_mysql",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.driverName",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "connection.mysqlCleartextPasswordAuth",
+        "connection.mysqlTlsMode",
+        "connection.caCertPath",
+        "connection.mysqlClientCert"
+      ],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "dolt": {
+      "setup": {
+        "picker": "dolt",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "connection.mysqlCleartextPasswordAuth",
+        "connection.mysqlTlsMode",
+        "connection.caCertPath",
+        "connection.mysqlClientCert"
+      ],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.doltShowSystemTables",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "postgres": {
+      "setup": {
+        "picker": "postgres",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "connection.postgresSslMode",
+        "connection.postgresLegacyTls",
+        "connection.postgresServerCert",
+        "connection.postgresClientCert"
+      ],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "connection.showSystemSchemas",
+        "connection.docsNotesPath",
+        "text:PROD"
+      ]
+    },
+    "custom_postgres": {
+      "setup": {
+        "picker": "custom_postgres",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.driverName",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "connection.postgresSslMode",
+        "connection.postgresLegacyTls",
+        "connection.postgresServerCert",
+        "connection.postgresClientCert"
+      ],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "connection.showSystemSchemas",
+        "connection.docsNotesPath",
+        "text:PROD"
+      ]
+    },
+    "cockroachdb": {
+      "setup": {
+        "picker": "cockroachdb",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "connection.postgresSslMode",
+        "connection.postgresLegacyTls",
+        "connection.postgresServerCert",
+        "connection.postgresClientCert"
+      ],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "connection.showSystemSchemas",
+        "connection.docsNotesPath",
+        "text:PROD"
+      ]
+    },
+    "sqlserver": {
+      "setup": {
+        "picker": "sqlserver",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.driverMode",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "connection.showSystemSchemas",
+        "connection.docsNotesPath",
+        "text:PROD"
+      ]
+    },
+    "oracle@service_name": {
+      "setup": {
+        "picker": "oracle",
+        "mode": "service_name",
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.mode",
+        "hint:connection.driverInstallHintPrefix",
+        "text:SYSDBA",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "connection.showSystemSchemas",
+        "connection.docsNotesPath",
+        "text:PROD"
+      ]
+    },
+    "oracle@sid": {
+      "setup": {
+        "picker": "oracle",
+        "mode": "sid",
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.mode",
+        "hint:connection.driverInstallHintPrefix",
+        "text:SYSDBA",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "connection.showSystemSchemas",
+        "connection.docsNotesPath",
+        "text:PROD"
+      ]
+    },
+    "oracle@tns": {
+      "setup": {
+        "picker": "oracle",
+        "mode": "tns",
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "text:TNS_ADMIN",
+        "hint:connection.oracleTnsPathHint",
+        "connection.mode",
+        "hint:connection.driverInstallHintPrefix",
+        "text:SYSDBA",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "connection.showSystemSchemas",
+        "connection.docsNotesPath",
+        "text:PROD"
+      ]
+    },
+    "firebird": {
+      "setup": {
+        "picker": "firebird",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "hint:connection.driverInstallHintPrefix",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "db2": {
+      "setup": {
+        "picker": "db2",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "hint:connection.driverInstallHintPrefix",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "connection.showSystemSchemas",
+        "connection.docsNotesPath",
+        "text:PROD"
+      ]
+    },
+    "informix": {
+      "setup": {
+        "picker": "informix",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.informixServer",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "hint:connection.driverInstallHintPrefix",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "connection.showSystemSchemas",
+        "connection.docsNotesPath",
+        "text:PROD"
+      ]
+    },
+    "iris": {
+      "setup": {
+        "picker": "iris",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "hint:connection.driverInstallHintPrefix",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "connection.showSystemSchemas",
+        "connection.docsNotesPath",
+        "text:PROD"
+      ]
+    },
+    "cache": {
+      "setup": {
+        "picker": "cache",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "hint:connection.driverInstallHintPrefix",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "connection.showSystemSchemas",
+        "connection.docsNotesPath",
+        "text:PROD"
+      ]
+    },
+    "jdbc": {
+      "setup": {
+        "picker": "jdbc",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.jdbcUrl",
+        "connection.user",
+        "connection.password",
+        "hint:connection.savePassword",
+        "connection.jdbcDriverPaths",
+        "connection.jdbcDriverClass",
+        "hint:connection.jdbcPluginHint",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "connection.showSystemSchemas",
+        "connection.docsNotesPath",
+        "text:PROD"
+      ]
+    },
+    "jdbcx": {
+      "setup": {
+        "picker": "jdbcx",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.jdbcUrl",
+        "connection.jdbcxExtensions",
+        "connection.user",
+        "connection.password",
+        "hint:connection.savePassword",
+        "connection.jdbcDriverPaths",
+        "connection.jdbcDriverClass",
+        "hint:connection.jdbcPluginHint",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "connection.showSystemSchemas",
+        "connection.docsNotesPath",
+        "text:PROD"
+      ]
+    },
+    "spanner@structured": {
+      "setup": {
+        "picker": "spanner",
+        "mode": "structured",
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "hint:connection.spannerHostHint",
+        "connection.mode",
+        "connection.spannerProject",
+        "connection.spannerInstance",
+        "connection.spannerDatabase",
+        "hint:connection.spannerCredentialsHint",
+        "hint:connection.driverInstallHintPrefix",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "connection.showSystemSchemas",
+        "connection.docsNotesPath",
+        "text:PROD"
+      ]
+    },
+    "spanner@path": {
+      "setup": {
+        "picker": "spanner",
+        "mode": "path",
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "hint:connection.spannerHostHint",
+        "connection.mode",
+        "connection.spannerResourcePathMode",
+        "hint:connection.spannerCredentialsHint",
+        "hint:connection.driverInstallHintPrefix",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "connection.showSystemSchemas",
+        "connection.docsNotesPath",
+        "text:PROD"
+      ]
+    },
+    "clickhouse": {
+      "setup": {
+        "picker": "clickhouse",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "text:SSL/TLS",
+        "connection.caCertPath"
+      ],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "snowflake": {
+      "setup": {
+        "picker": "snowflake",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "hint:connection.driverInstallHintPrefix",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "connection.showSystemSchemas",
+        "connection.docsNotesPath",
+        "text:PROD"
+      ]
+    },
+    "databricks": {
+      "setup": {
+        "picker": "databricks",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "hint:connection.driverInstallHintPrefix",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "connection.showSystemSchemas",
+        "connection.docsNotesPath",
+        "text:PROD"
+      ]
+    },
+    "sqlite@local": {
+      "setup": {
+        "picker": "sqlite",
+        "mode": "local",
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.filePath",
+        "connection.sqliteCipherKey",
+        "connection.sqliteExtensions",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "sqlite@ssh": {
+      "setup": {
+        "picker": "sqlite",
+        "mode": "ssh",
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": "ssh_password"
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.filePath",
+        "connection.sqliteWorkerPlacement",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops",
+        "connection.sshHopName",
+        "connection.sshHost",
+        "connection.sshUser",
+        "connection.sshAuthMethod",
+        "connection.sshPassword",
+        "hint:connection.sshExposeLan",
+        "hint:connection.sshAllowExecChannelProxy",
+        "connection.sshConnectTimeout",
+        "hint:connection.sshTunnelTesting"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "redis@standalone": {
+      "setup": {
+        "picker": "redis",
+        "mode": "standalone",
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.mode",
+        "expr:form.redis_connection_mode === \"sentinel\" ? t(\"connection.redisFirstSentinel\") : form.redis_connection_mode === \"cluster\" ? t(\"connection.redisFirstClusterNode\") : t(\"connection.host\")",
+        "connection.user",
+        "connection.password",
+        "connection.redisKeySeparator",
+        "connection.redisKeyTemplates",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "text:SSL/TLS",
+        "connection.redisTlsInsecure"
+      ],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD",
+        "settings.redisScanPageSize"
+      ]
+    },
+    "redis@sentinel": {
+      "setup": {
+        "picker": "redis",
+        "mode": "sentinel",
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.mode",
+        "expr:form.redis_connection_mode === \"sentinel\" ? t(\"connection.redisFirstSentinel\") : form.redis_connection_mode === \"cluster\" ? t(\"connection.redisFirstClusterNode\") : t(\"connection.host\")",
+        "connection.redisSentinelNodes",
+        "connection.redisSentinelMaster",
+        "connection.redisSentinelUser",
+        "connection.redisSentinelPassword",
+        "connection.redisSentinelTls",
+        "connection.user",
+        "connection.password",
+        "connection.redisKeySeparator",
+        "connection.redisKeyTemplates",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "text:SSL/TLS",
+        "connection.redisTlsInsecure"
+      ],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD",
+        "settings.redisScanPageSize"
+      ]
+    },
+    "redis@cluster": {
+      "setup": {
+        "picker": "redis",
+        "mode": "cluster",
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.mode",
+        "expr:form.redis_connection_mode === \"sentinel\" ? t(\"connection.redisFirstSentinel\") : form.redis_connection_mode === \"cluster\" ? t(\"connection.redisFirstClusterNode\") : t(\"connection.host\")",
+        "connection.redisClusterNodes",
+        "connection.user",
+        "connection.password",
+        "connection.redisKeySeparator",
+        "connection.redisKeyTemplates",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "text:SSL/TLS",
+        "connection.redisTlsInsecure"
+      ],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD",
+        "settings.redisScanPageSize"
+      ]
+    },
+    "mongodb@form": {
+      "setup": {
+        "picker": "mongodb",
+        "mode": "form",
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.driverMode",
+        "connection.mode",
+        "connection.host",
+        "hint:connection.sslEnable",
+        "connection.user",
+        "connection.password",
+        "connection.defaultDatabase",
+        "connection.authDatabase",
+        "connection.authMechanism",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.idleTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "mongodb@url": {
+      "setup": {
+        "picker": "mongodb",
+        "mode": "url",
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.driverMode",
+        "connection.mode",
+        "text:URL",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.idleTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "dynamodb": {
+      "setup": {
+        "picker": "dynamodb",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.dynamodbEndpoint",
+        "hint:connection.sslEnable",
+        "connection.dynamodbRegion",
+        "connection.dynamodbAccessKeyId",
+        "connection.dynamodbSecretAccessKey",
+        "connection.dynamodbSessionToken",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "elasticsearch@direct": {
+      "setup": {
+        "picker": "elasticsearch",
+        "mode": "direct",
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.mode",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.elasticsearchConnectivityCheckPath",
+        "connection.elasticsearchIndexGroupingPattern",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "text:SSL/TLS"
+      ],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.elasticsearchConnectivityCheckDisabled",
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "elasticsearch@kibana": {
+      "setup": {
+        "picker": "elasticsearch",
+        "mode": "kibana",
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.mode",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.elasticsearchKibanaBasePath",
+        "connection.elasticsearchConnectivityCheckPath",
+        "connection.elasticsearchIndexGroupingPattern",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "text:SSL/TLS"
+      ],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.elasticsearchConnectivityCheckDisabled",
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "cassandra": {
+      "setup": {
+        "picker": "cassandra",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "hint:connection.driverInstallHintPrefix",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "text:SSL/TLS",
+        "connection.cassandraTruststore",
+        "connection.cassandraKeystore"
+      ],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "victoriametrics": {
+      "setup": {
+        "picker": "victoriametrics",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.host",
+        "hint:connection.sslEnable",
+        "connection.user",
+        "connection.password",
+        "connection.victoriametricsApiPath",
+        "connection.victoriametricsLookback",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "text:SSL/TLS",
+        "connection.caCertPath"
+      ],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "mysql+edit+info": {
+      "setup": {
+        "picker": "mysql",
+        "mode": null,
+        "editing": true,
+        "groups": false,
+        "databaseInfo": true,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "connection.mysqlCleartextPasswordAuth",
+        "connection.mysqlTlsMode",
+        "connection.caCertPath",
+        "connection.mysqlClientCert"
+      ],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "mysql+new+groups": {
+      "setup": {
+        "picker": "mysql",
+        "mode": null,
+        "editing": false,
+        "groups": true,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "connection.mysqlCleartextPasswordAuth",
+        "connection.mysqlTlsMode",
+        "connection.caCertPath",
+        "connection.mysqlClientCert"
+      ],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "mysql+hop:ssh_password": {
+      "setup": {
+        "picker": "mysql",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": "ssh_password"
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "connection.mysqlCleartextPasswordAuth",
+        "connection.mysqlTlsMode",
+        "connection.caCertPath",
+        "connection.mysqlClientCert"
+      ],
+      "transport": [
+        "connection.sshHops",
+        "connection.sshHopName",
+        "text:Type",
+        "connection.sshHost",
+        "connection.sshUser",
+        "connection.sshAuthMethod",
+        "connection.sshPassword",
+        "hint:connection.sshExposeLan",
+        "hint:connection.sshAllowExecChannelProxy",
+        "connection.sshConnectTimeout",
+        "hint:connection.sshTunnelTesting"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "mysql+hop:ssh_key": {
+      "setup": {
+        "picker": "mysql",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": "ssh_key"
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "connection.mysqlCleartextPasswordAuth",
+        "connection.mysqlTlsMode",
+        "connection.caCertPath",
+        "connection.mysqlClientCert"
+      ],
+      "transport": [
+        "connection.sshHops",
+        "connection.sshHopName",
+        "text:Type",
+        "connection.sshHost",
+        "connection.sshUser",
+        "connection.sshAuthMethod",
+        "connection.sshKeyPath",
+        "connection.sshKeyPassphrase",
+        "hint:connection.sshExposeLan",
+        "hint:connection.sshAllowExecChannelProxy",
+        "connection.sshConnectTimeout",
+        "hint:connection.sshTunnelTesting"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "mysql+hop:ssh_key_password": {
+      "setup": {
+        "picker": "mysql",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": "ssh_key_password"
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "connection.mysqlCleartextPasswordAuth",
+        "connection.mysqlTlsMode",
+        "connection.caCertPath",
+        "connection.mysqlClientCert"
+      ],
+      "transport": [
+        "connection.sshHops",
+        "connection.sshHopName",
+        "text:Type",
+        "connection.sshHost",
+        "connection.sshUser",
+        "connection.sshAuthMethod",
+        "connection.sshKeyPath",
+        "connection.sshKeyPassphrase",
+        "connection.sshPassword",
+        "hint:connection.sshExposeLan",
+        "hint:connection.sshAllowExecChannelProxy",
+        "connection.sshConnectTimeout",
+        "hint:connection.sshTunnelTesting"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "mysql+hop:ssh_agent": {
+      "setup": {
+        "picker": "mysql",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": "ssh_agent"
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "connection.mysqlCleartextPasswordAuth",
+        "connection.mysqlTlsMode",
+        "connection.caCertPath",
+        "connection.mysqlClientCert"
+      ],
+      "transport": [
+        "connection.sshHops",
+        "connection.sshHopName",
+        "text:Type",
+        "connection.sshHost",
+        "connection.sshUser",
+        "connection.sshAuthMethod",
+        "connection.sshAgentSockPath",
+        "hint:connection.sshExposeLan",
+        "hint:connection.sshAllowExecChannelProxy",
+        "connection.sshConnectTimeout",
+        "hint:connection.sshTunnelTesting"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "mysql+hop:ssh_none": {
+      "setup": {
+        "picker": "mysql",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": "ssh_none"
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "connection.mysqlCleartextPasswordAuth",
+        "connection.mysqlTlsMode",
+        "connection.caCertPath",
+        "connection.mysqlClientCert"
+      ],
+      "transport": [
+        "connection.sshHops",
+        "connection.sshHopName",
+        "text:Type",
+        "connection.sshHost",
+        "connection.sshUser",
+        "connection.sshAuthMethod",
+        "hint:connection.sshAuthMethodNoneHint",
+        "hint:connection.sshExposeLan",
+        "hint:connection.sshAllowExecChannelProxy",
+        "connection.sshConnectTimeout",
+        "hint:connection.sshTunnelTesting"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "mysql+hop:proxy": {
+      "setup": {
+        "picker": "mysql",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": "proxy"
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "connection.mysqlCleartextPasswordAuth",
+        "connection.mysqlTlsMode",
+        "connection.caCertPath",
+        "connection.mysqlClientCert"
+      ],
+      "transport": [
+        "connection.sshHops",
+        "connection.sshHopName",
+        "text:Type",
+        "connection.proxyType",
+        "connection.proxyHost",
+        "connection.proxyUsername",
+        "connection.proxyPassword"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "mysql+hop:http_tunnel": {
+      "setup": {
+        "picker": "mysql",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": "http_tunnel"
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "connection.mysqlCleartextPasswordAuth",
+        "connection.mysqlTlsMode",
+        "connection.caCertPath",
+        "connection.mysqlClientCert"
+      ],
+      "transport": [
+        "connection.sshHops",
+        "connection.sshHopName",
+        "text:Type",
+        "connection.httpTunnelUrl",
+        "connection.httpTunnelToken",
+        "connection.httpTunnelConnectTimeout"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "mysql+hop:none": {
+      "setup": {
+        "picker": "mysql",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "tls",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "expr:form.db_type === \"elasticsearch\" && elasticsearchConnectionMode === \"kibana\" ? t(\"connection.elasticsearchKibanaHost\") : t(\"connection.host\")",
+        "connection.user",
+        "expr:form.db_type === \"meilisearch\" ? t(\"connection.mqAuthApiKey\") : t(\"connection.password\")",
+        "hint:connection.savePassword",
+        "expr:databaseLabel",
+        "connection.urlParams",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [
+        "connection.mysqlCleartextPasswordAuth",
+        "connection.mysqlTlsMode",
+        "connection.caCertPath",
+        "connection.mysqlClientCert"
+      ],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "sqlite+hop:ssh_password": {
+      "setup": {
+        "picker": "sqlite",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": "ssh_password"
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.filePath",
+        "connection.sqliteWorkerPlacement",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops",
+        "connection.sshHopName",
+        "connection.sshHost",
+        "connection.sshUser",
+        "connection.sshAuthMethod",
+        "connection.sshPassword",
+        "hint:connection.sshExposeLan",
+        "hint:connection.sshAllowExecChannelProxy",
+        "connection.sshConnectTimeout",
+        "hint:connection.sshTunnelTesting"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "sqlite+hop:ssh_key": {
+      "setup": {
+        "picker": "sqlite",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": "ssh_key"
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.filePath",
+        "connection.sqliteWorkerPlacement",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops",
+        "connection.sshHopName",
+        "connection.sshHost",
+        "connection.sshUser",
+        "connection.sshAuthMethod",
+        "connection.sshKeyPath",
+        "connection.sshKeyPassphrase",
+        "hint:connection.sshExposeLan",
+        "hint:connection.sshAllowExecChannelProxy",
+        "connection.sshConnectTimeout",
+        "hint:connection.sshTunnelTesting"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "sqlite+hop:ssh_key_password": {
+      "setup": {
+        "picker": "sqlite",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": "ssh_key_password"
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.filePath",
+        "connection.sqliteWorkerPlacement",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops",
+        "connection.sshHopName",
+        "connection.sshHost",
+        "connection.sshUser",
+        "connection.sshAuthMethod",
+        "connection.sshKeyPath",
+        "connection.sshKeyPassphrase",
+        "connection.sshPassword",
+        "hint:connection.sshExposeLan",
+        "hint:connection.sshAllowExecChannelProxy",
+        "connection.sshConnectTimeout",
+        "hint:connection.sshTunnelTesting"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "sqlite+hop:ssh_agent": {
+      "setup": {
+        "picker": "sqlite",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": "ssh_agent"
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.filePath",
+        "connection.sqliteWorkerPlacement",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops",
+        "connection.sshHopName",
+        "connection.sshHost",
+        "connection.sshUser",
+        "connection.sshAuthMethod",
+        "connection.sshAgentSockPath",
+        "hint:connection.sshExposeLan",
+        "hint:connection.sshAllowExecChannelProxy",
+        "connection.sshConnectTimeout",
+        "hint:connection.sshTunnelTesting"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "sqlite+hop:ssh_none": {
+      "setup": {
+        "picker": "sqlite",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": "ssh_none"
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.filePath",
+        "connection.sqliteWorkerPlacement",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops",
+        "connection.sshHopName",
+        "connection.sshHost",
+        "connection.sshUser",
+        "connection.sshAuthMethod",
+        "hint:connection.sshAuthMethodNoneHint",
+        "hint:connection.sshExposeLan",
+        "hint:connection.sshAllowExecChannelProxy",
+        "connection.sshConnectTimeout",
+        "hint:connection.sshTunnelTesting"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "sqlite+hop:proxy": {
+      "setup": {
+        "picker": "sqlite",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": "proxy"
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.filePath",
+        "connection.sqliteCipherKey",
+        "connection.sqliteExtensions",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops",
+        "connection.sshHopName",
+        "connection.proxyType",
+        "connection.proxyHost",
+        "connection.proxyUsername",
+        "connection.proxyPassword"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "sqlite+hop:http_tunnel": {
+      "setup": {
+        "picker": "sqlite",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": "http_tunnel"
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.filePath",
+        "connection.sqliteCipherKey",
+        "connection.sqliteExtensions",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops",
+        "connection.sshHopName",
+        "connection.httpTunnelUrl",
+        "connection.httpTunnelToken",
+        "connection.httpTunnelConnectTimeout"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    },
+    "sqlite+hop:none": {
+      "setup": {
+        "picker": "sqlite",
+        "mode": null,
+        "editing": false,
+        "groups": false,
+        "databaseInfo": false,
+        "hop": null
+      },
+      "tabs": [
+        "connection",
+        "transport",
+        "advanced"
+      ],
+      "connection": [
+        "connection.connectionUrlOptional",
+        "connection.name",
+        "connection.type",
+        "connection.color",
+        "connection.filePath",
+        "connection.sqliteCipherKey",
+        "connection.sqliteExtensions",
+        "connection.databaseInfo.title",
+        "connection.note"
+      ],
+      "tls": [],
+      "transport": [
+        "connection.sshHops"
+      ],
+      "advanced": [
+        "connection.connectTimeout",
+        "connection.queryTimeout",
+        "connection.keepaliveInterval",
+        "connection.readOnly",
+        "text:PROD"
+      ]
+    }
+  }
+}

@@ -1,0 +1,3920 @@
+{
+  "analyze": [
+    {
+      "input": {
+        "histories": [
+          {
+            "executed_at": "2026-11-01 10:00:00",
+            "id": "h1",
+            "sql": "SELECT * FROM orders WHERE customer_id = 1"
+          },
+          {
+            "id": "h2",
+            "sql": "UPDATE audit SET customer_id = 2"
+          },
+          {
+            "id": "h3",
+            "sql": "SELECT 1"
+          }
+        ],
+        "tables": [
+          {
+            "columns": [
+              "id",
+              "name"
+            ],
+            "foreignKeys": [],
+            "name": "customers",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "total"
+            ],
+            "foreignKeys": [
+              {
+                "column": "customer_id",
+                "name": "fk_orders_customer",
+                "ref_column": "id",
+                "ref_table": "customers"
+              }
+            ],
+            "name": "orders",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "order_id",
+              "customer_id"
+            ],
+            "foreignKeys": [
+              {
+                "column": "order_id",
+                "name": "fk_inv_order",
+                "ref_column": "id",
+                "ref_table": "orders"
+              }
+            ],
+            "name": "invoices",
+            "schema": "public"
+          }
+        ],
+        "target": {
+          "column": "customer_id",
+          "schema": "public",
+          "table": "orders"
+        },
+        "views": [
+          {
+            "ddl": "CREATE VIEW v_orders AS SELECT o.id, c.name FROM orders o JOIN customers c ON c.id = o.customer_id",
+            "name": "v_orders",
+            "schema": "public"
+          },
+          {
+            "ddl": "CREATE VIEW v_names AS SELECT name FROM customers",
+            "name": "v_names",
+            "schema": "public"
+          },
+          {
+            "ddl": "CREATE VIEW v_ids AS SELECT customer_id FROM audit",
+            "name": "v_ids",
+            "schema": "public"
+          }
+        ]
+      },
+      "name": "outgoing foreign key from the target table",
+      "result": {
+        "items": [
+          {
+            "column": "id",
+            "confidence": "certain",
+            "description": "Foreign key fk_orders_customer references customers.id.",
+            "direction": "outgoing",
+            "id": "fk-out:public:orders:fk_orders_customer:customer_id",
+            "kind": "foreignKey",
+            "schema": "public",
+            "table": "customers",
+            "title": "orders.customer_id -> customers.id"
+          },
+          {
+            "confidence": "likely",
+            "description": "View definition mentions both orders and customer_id.",
+            "direction": "reference",
+            "id": "view:public:v_orders",
+            "kind": "viewReference",
+            "schema": "public",
+            "sqlSnippet": "...VIEW v_orders AS SELECT o.id, c.name FROM orders o JOIN customers c ON c.id = o.customer_id",
+            "table": "v_orders",
+            "title": "v_orders references customer_id"
+          },
+          {
+            "confidence": "possible",
+            "description": "View definition mentions customer_id.",
+            "direction": "reference",
+            "id": "view:public:v_ids",
+            "kind": "viewReference",
+            "schema": "public",
+            "sqlSnippet": "CREATE VIEW v_ids AS SELECT customer_id FROM audit",
+            "table": "v_ids",
+            "title": "v_ids references customer_id"
+          },
+          {
+            "confidence": "likely",
+            "description": "Executed at 2026-11-01 10:00:00.",
+            "direction": "reference",
+            "id": "history:h1",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT * FROM orders WHERE customer_id = 1",
+            "title": "Query history references table and field"
+          },
+          {
+            "confidence": "possible",
+            "description": "Found in query history.",
+            "direction": "reference",
+            "id": "history:h2",
+            "kind": "historyReference",
+            "sqlSnippet": "UPDATE audit SET customer_id = 2",
+            "title": "Query history references field"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:invoices:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "invoices",
+            "title": "invoices.customer_id"
+          }
+        ],
+        "target": {
+          "column": "customer_id",
+          "schema": "public",
+          "table": "orders"
+        }
+      }
+    },
+    {
+      "input": {
+        "histories": [
+          {
+            "executed_at": "2026-11-01 10:00:00",
+            "id": "h1",
+            "sql": "SELECT * FROM orders WHERE customer_id = 1"
+          },
+          {
+            "id": "h2",
+            "sql": "UPDATE audit SET customer_id = 2"
+          },
+          {
+            "id": "h3",
+            "sql": "SELECT 1"
+          }
+        ],
+        "tables": [
+          {
+            "columns": [
+              "id",
+              "name"
+            ],
+            "foreignKeys": [],
+            "name": "customers",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "total"
+            ],
+            "foreignKeys": [
+              {
+                "column": "customer_id",
+                "name": "fk_orders_customer",
+                "ref_column": "id",
+                "ref_table": "customers"
+              }
+            ],
+            "name": "orders",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "order_id",
+              "customer_id"
+            ],
+            "foreignKeys": [
+              {
+                "column": "order_id",
+                "name": "fk_inv_order",
+                "ref_column": "id",
+                "ref_table": "orders"
+              }
+            ],
+            "name": "invoices",
+            "schema": "public"
+          }
+        ],
+        "target": {
+          "column": "id",
+          "schema": "public",
+          "table": "customers"
+        },
+        "views": [
+          {
+            "ddl": "CREATE VIEW v_orders AS SELECT o.id, c.name FROM orders o JOIN customers c ON c.id = o.customer_id",
+            "name": "v_orders",
+            "schema": "public"
+          },
+          {
+            "ddl": "CREATE VIEW v_names AS SELECT name FROM customers",
+            "name": "v_names",
+            "schema": "public"
+          },
+          {
+            "ddl": "CREATE VIEW v_ids AS SELECT customer_id FROM audit",
+            "name": "v_ids",
+            "schema": "public"
+          }
+        ]
+      },
+      "name": "incoming foreign key to the target",
+      "result": {
+        "items": [
+          {
+            "column": "customer_id",
+            "confidence": "certain",
+            "description": "Foreign key fk_orders_customer points to this field.",
+            "direction": "incoming",
+            "id": "fk-in:public:orders:fk_orders_customer:customer_id",
+            "kind": "foreignKey",
+            "schema": "public",
+            "table": "orders",
+            "title": "orders.customer_id -> customers.id"
+          },
+          {
+            "confidence": "likely",
+            "description": "View definition mentions both customers and id.",
+            "direction": "reference",
+            "id": "view:public:v_orders",
+            "kind": "viewReference",
+            "schema": "public",
+            "sqlSnippet": "CREATE VIEW v_orders AS SELECT o.id, c.name FROM orders o JOIN customers c ON c.id = o.customer_id",
+            "table": "v_orders",
+            "title": "v_orders references id"
+          },
+          {
+            "column": "id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:orders:id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "orders",
+            "title": "orders.id"
+          },
+          {
+            "column": "id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:invoices:id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "invoices",
+            "title": "invoices.id"
+          }
+        ],
+        "target": {
+          "column": "id",
+          "schema": "public",
+          "table": "customers"
+        }
+      }
+    },
+    {
+      "input": {
+        "histories": [],
+        "tables": [
+          {
+            "columns": [
+              "id",
+              "name"
+            ],
+            "foreignKeys": [],
+            "name": "customers"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "total"
+            ],
+            "foreignKeys": [
+              {
+                "column": "customer_id",
+                "name": "fk_orders_customer",
+                "ref_column": "id",
+                "ref_table": "customers"
+              }
+            ],
+            "name": "orders"
+          },
+          {
+            "columns": [
+              "id",
+              "order_id",
+              "customer_id"
+            ],
+            "foreignKeys": [
+              {
+                "column": "order_id",
+                "name": "fk_inv_order",
+                "ref_column": "id",
+                "ref_table": "orders"
+              }
+            ],
+            "name": "invoices"
+          }
+        ],
+        "target": {
+          "column": "customer_id",
+          "table": "orders"
+        },
+        "views": []
+      },
+      "name": "no schema on the target",
+      "result": {
+        "items": [
+          {
+            "column": "id",
+            "confidence": "certain",
+            "description": "Foreign key fk_orders_customer references customers.id.",
+            "direction": "outgoing",
+            "id": "fk-out::orders:fk_orders_customer:customer_id",
+            "kind": "foreignKey",
+            "table": "customers",
+            "title": "orders.customer_id -> customers.id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same::invoices:customer_id",
+            "kind": "sameName",
+            "table": "invoices",
+            "title": "invoices.customer_id"
+          }
+        ],
+        "target": {
+          "column": "customer_id",
+          "table": "orders"
+        }
+      }
+    },
+    {
+      "input": {
+        "histories": [],
+        "tables": [
+          {
+            "columns": [
+              "id",
+              "name"
+            ],
+            "foreignKeys": [],
+            "name": "customers",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "total"
+            ],
+            "foreignKeys": [
+              {
+                "column": "customer_id",
+                "name": "fk_orders_customer",
+                "ref_column": "id",
+                "ref_table": "customers"
+              }
+            ],
+            "name": "orders",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "order_id",
+              "customer_id"
+            ],
+            "foreignKeys": [
+              {
+                "column": "order_id",
+                "name": "fk_inv_order",
+                "ref_column": "id",
+                "ref_table": "orders"
+              }
+            ],
+            "name": "invoices",
+            "schema": "public"
+          }
+        ],
+        "target": {
+          "column": "customer_id",
+          "schema": "public",
+          "table": "orders"
+        },
+        "views": []
+      },
+      "name": "same-name columns skip the target table",
+      "result": {
+        "items": [
+          {
+            "column": "id",
+            "confidence": "certain",
+            "description": "Foreign key fk_orders_customer references customers.id.",
+            "direction": "outgoing",
+            "id": "fk-out:public:orders:fk_orders_customer:customer_id",
+            "kind": "foreignKey",
+            "schema": "public",
+            "table": "customers",
+            "title": "orders.customer_id -> customers.id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:invoices:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "invoices",
+            "title": "invoices.customer_id"
+          }
+        ],
+        "target": {
+          "column": "customer_id",
+          "schema": "public",
+          "table": "orders"
+        }
+      }
+    },
+    {
+      "input": {
+        "histories": [
+          {
+            "executed_at": "2026-11-01 10:00:00",
+            "id": "h1",
+            "sql": "SELECT * FROM orders WHERE customer_id = 1"
+          },
+          {
+            "id": "h2",
+            "sql": "UPDATE audit SET customer_id = 2"
+          },
+          {
+            "id": "h3",
+            "sql": "SELECT 1"
+          }
+        ],
+        "tables": [
+          {
+            "columns": [
+              "id",
+              "name"
+            ],
+            "foreignKeys": [],
+            "name": "customers",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "total"
+            ],
+            "foreignKeys": [
+              {
+                "column": "customer_id",
+                "name": "fk_orders_customer",
+                "ref_column": "id",
+                "ref_table": "customers"
+              }
+            ],
+            "name": "orders",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "order_id",
+              "customer_id"
+            ],
+            "foreignKeys": [
+              {
+                "column": "order_id",
+                "name": "fk_inv_order",
+                "ref_column": "id",
+                "ref_table": "orders"
+              }
+            ],
+            "name": "invoices",
+            "schema": "public"
+          }
+        ],
+        "target": {
+          "column": "customer_id",
+          "schema": "other",
+          "table": "orders"
+        },
+        "views": [
+          {
+            "ddl": "CREATE VIEW v_orders AS SELECT o.id, c.name FROM orders o JOIN customers c ON c.id = o.customer_id",
+            "name": "v_orders",
+            "schema": "public"
+          },
+          {
+            "ddl": "CREATE VIEW v_names AS SELECT name FROM customers",
+            "name": "v_names",
+            "schema": "public"
+          },
+          {
+            "ddl": "CREATE VIEW v_ids AS SELECT customer_id FROM audit",
+            "name": "v_ids",
+            "schema": "public"
+          }
+        ]
+      },
+      "name": "target schema mismatch",
+      "result": {
+        "items": [
+          {
+            "confidence": "likely",
+            "description": "View definition mentions both orders and customer_id.",
+            "direction": "reference",
+            "id": "view:public:v_orders",
+            "kind": "viewReference",
+            "schema": "public",
+            "sqlSnippet": "...VIEW v_orders AS SELECT o.id, c.name FROM orders o JOIN customers c ON c.id = o.customer_id",
+            "table": "v_orders",
+            "title": "v_orders references customer_id"
+          },
+          {
+            "confidence": "possible",
+            "description": "View definition mentions customer_id.",
+            "direction": "reference",
+            "id": "view:public:v_ids",
+            "kind": "viewReference",
+            "schema": "public",
+            "sqlSnippet": "CREATE VIEW v_ids AS SELECT customer_id FROM audit",
+            "table": "v_ids",
+            "title": "v_ids references customer_id"
+          },
+          {
+            "confidence": "likely",
+            "description": "Executed at 2026-11-01 10:00:00.",
+            "direction": "reference",
+            "id": "history:h1",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT * FROM orders WHERE customer_id = 1",
+            "title": "Query history references table and field"
+          },
+          {
+            "confidence": "possible",
+            "description": "Found in query history.",
+            "direction": "reference",
+            "id": "history:h2",
+            "kind": "historyReference",
+            "sqlSnippet": "UPDATE audit SET customer_id = 2",
+            "title": "Query history references field"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:orders:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "orders",
+            "title": "orders.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:invoices:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "invoices",
+            "title": "invoices.customer_id"
+          }
+        ],
+        "target": {
+          "column": "customer_id",
+          "schema": "other",
+          "table": "orders"
+        }
+      }
+    },
+    {
+      "input": {
+        "histories": [
+          {
+            "id": "hq",
+            "sql": "select [CUSTOMER_ID] from `Orders`"
+          }
+        ],
+        "tables": [
+          {
+            "columns": [
+              "Customer_Id",
+              "id"
+            ],
+            "foreignKeys": [
+              {
+                "column": "CUSTOMER_ID",
+                "name": "fk_q",
+                "ref_column": "[Id]",
+                "ref_table": "\"Customers\""
+              }
+            ],
+            "name": "orders",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "Id"
+            ],
+            "foreignKeys": [],
+            "name": "\"Customers\"",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "Other",
+            "schema": "PUBLIC"
+          }
+        ],
+        "target": {
+          "column": "`Customer_ID`",
+          "schema": "\"Public\"",
+          "table": "[Orders]"
+        },
+        "views": [
+          {
+            "ddl": "CREATE VIEW v_q AS SELECT \"customer_id\", `x` FROM [orders]",
+            "name": "v_q",
+            "schema": "public"
+          }
+        ]
+      },
+      "name": "quoted and mixed-case names",
+      "result": {
+        "items": [
+          {
+            "column": "[Id]",
+            "confidence": "certain",
+            "description": "Foreign key fk_q references \"Customers\".[Id].",
+            "direction": "outgoing",
+            "id": "fk-out:public:orders:fk_q:CUSTOMER_ID",
+            "kind": "foreignKey",
+            "schema": "public",
+            "table": "\"Customers\"",
+            "title": "orders.CUSTOMER_ID -> \"Customers\".[Id]"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:PUBLIC:Other:customer_id",
+            "kind": "sameName",
+            "schema": "PUBLIC",
+            "table": "Other",
+            "title": "Other.customer_id"
+          }
+        ],
+        "target": {
+          "column": "`Customer_ID`",
+          "schema": "\"Public\"",
+          "table": "[Orders]"
+        }
+      }
+    },
+    {
+      "input": {
+        "histories": [],
+        "tables": [
+          {
+            "columns": [
+              "customer_id"
+            ],
+            "name": "orders",
+            "schema": "public"
+          }
+        ],
+        "target": {
+          "column": "customer_id",
+          "schema": "public",
+          "table": "orders"
+        },
+        "views": []
+      },
+      "name": "foreign keys omitted",
+      "result": {
+        "items": [],
+        "target": {
+          "column": "customer_id",
+          "schema": "public",
+          "table": "orders"
+        }
+      }
+    },
+    {
+      "input": {
+        "histories": [
+          {
+            "executed_at": "2026-11-01 10:00:00",
+            "id": "h1",
+            "sql": "SELECT * FROM orders WHERE customer_id = 1"
+          },
+          {
+            "id": "h2",
+            "sql": "UPDATE audit SET customer_id = 2"
+          },
+          {
+            "id": "h3",
+            "sql": "SELECT 1"
+          }
+        ],
+        "tables": [
+          {
+            "columns": [
+              "id",
+              "name"
+            ],
+            "foreignKeys": [],
+            "name": "customers",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "total"
+            ],
+            "foreignKeys": [
+              {
+                "column": "customer_id",
+                "name": "fk_orders_customer",
+                "ref_column": "id",
+                "ref_table": "customers"
+              }
+            ],
+            "name": "orders",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "order_id",
+              "customer_id"
+            ],
+            "foreignKeys": [
+              {
+                "column": "order_id",
+                "name": "fk_inv_order",
+                "ref_column": "id",
+                "ref_table": "orders"
+              }
+            ],
+            "name": "invoices",
+            "schema": "public"
+          }
+        ],
+        "target": {
+          "column": "",
+          "table": "orders"
+        },
+        "views": [
+          {
+            "ddl": "CREATE VIEW v_orders AS SELECT o.id, c.name FROM orders o JOIN customers c ON c.id = o.customer_id",
+            "name": "v_orders",
+            "schema": "public"
+          },
+          {
+            "ddl": "CREATE VIEW v_names AS SELECT name FROM customers",
+            "name": "v_names",
+            "schema": "public"
+          },
+          {
+            "ddl": "CREATE VIEW v_ids AS SELECT customer_id FROM audit",
+            "name": "v_ids",
+            "schema": "public"
+          }
+        ]
+      },
+      "name": "an empty target column name",
+      "result": {
+        "items": [
+          {
+            "confidence": "likely",
+            "description": "View definition mentions both orders and .",
+            "direction": "reference",
+            "id": "view:public:v_orders",
+            "kind": "viewReference",
+            "schema": "public",
+            "sqlSnippet": "CREATE VIEW v_orders AS SELECT o.id, c.name FROM orders o JOIN customers c ON c....",
+            "table": "v_orders",
+            "title": "v_orders references "
+          },
+          {
+            "confidence": "likely",
+            "description": "Executed at 2026-11-01 10:00:00.",
+            "direction": "reference",
+            "id": "history:h1",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT * FROM orders WHERE customer_id = 1",
+            "title": "Query history references table and field"
+          },
+          {
+            "confidence": "possible",
+            "description": "Found in query history.",
+            "direction": "reference",
+            "id": "history:h2",
+            "kind": "historyReference",
+            "sqlSnippet": "UPDATE audit SET customer_id = 2",
+            "title": "Query history references field"
+          }
+        ],
+        "target": {
+          "column": "",
+          "table": "orders"
+        }
+      }
+    },
+    {
+      "input": {
+        "histories": [
+          {
+            "id": "he1",
+            "sql": "SELECT archived_customer_id"
+          },
+          {
+            "id": "he2",
+            "sql": "SELECT customer_id"
+          }
+        ],
+        "tables": [],
+        "target": {
+          "column": "customer_id",
+          "schema": "public",
+          "table": "orders"
+        },
+        "views": [
+          {
+            "ddl": "SELECT customer_identifier, archived_customer_id, customer_id_v2, $customer_id FROM orders",
+            "name": "v_embed"
+          }
+        ]
+      },
+      "name": "embedded identifiers are not references",
+      "result": {
+        "items": [
+          {
+            "confidence": "possible",
+            "description": "Found in query history.",
+            "direction": "reference",
+            "id": "history:he2",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id",
+            "title": "Query history references field"
+          }
+        ],
+        "target": {
+          "column": "customer_id",
+          "schema": "public",
+          "table": "orders"
+        }
+      }
+    },
+    {
+      "input": {
+        "histories": [
+          {
+            "id": "m0",
+            "sql": "SELECT x FROM t0"
+          },
+          {
+            "executed_at": "2026-11-11",
+            "id": "m1",
+            "sql": "SELECT customer_id FROM orders /* 1 */"
+          },
+          {
+            "executed_at": "2026-11-12",
+            "id": "m2",
+            "sql": "SELECT customer_id FROM other /* 2 */"
+          },
+          {
+            "id": "m3",
+            "sql": "SELECT customer_id FROM orders /* 3 */"
+          },
+          {
+            "executed_at": "2026-11-14",
+            "id": "m4",
+            "sql": "SELECT customer_id FROM other /* 4 */"
+          },
+          {
+            "executed_at": "2026-11-15",
+            "id": "m5",
+            "sql": "SELECT x FROM t5"
+          },
+          {
+            "id": "m6",
+            "sql": "SELECT customer_id FROM other /* 6 */"
+          },
+          {
+            "executed_at": "2026-11-17",
+            "id": "m7",
+            "sql": "SELECT customer_id FROM orders /* 7 */"
+          },
+          {
+            "executed_at": "2026-11-18",
+            "id": "m8",
+            "sql": "SELECT customer_id FROM other /* 8 */"
+          },
+          {
+            "id": "m9",
+            "sql": "SELECT customer_id FROM orders /* 9 */"
+          },
+          {
+            "executed_at": "2026-11-20",
+            "id": "m10",
+            "sql": "SELECT x FROM t10"
+          },
+          {
+            "executed_at": "2026-11-21",
+            "id": "m11",
+            "sql": "SELECT customer_id FROM orders /* 11 */"
+          },
+          {
+            "id": "m12",
+            "sql": "SELECT customer_id FROM other /* 12 */"
+          },
+          {
+            "executed_at": "2026-11-23",
+            "id": "m13",
+            "sql": "SELECT customer_id FROM orders /* 13 */"
+          },
+          {
+            "executed_at": "2026-11-24",
+            "id": "m14",
+            "sql": "SELECT customer_id FROM other /* 14 */"
+          },
+          {
+            "id": "m15",
+            "sql": "SELECT x FROM t15"
+          },
+          {
+            "executed_at": "2026-11-26",
+            "id": "m16",
+            "sql": "SELECT customer_id FROM other /* 16 */"
+          },
+          {
+            "executed_at": "2026-11-27",
+            "id": "m17",
+            "sql": "SELECT customer_id FROM orders /* 17 */"
+          },
+          {
+            "id": "m18",
+            "sql": "SELECT customer_id FROM other /* 18 */"
+          },
+          {
+            "executed_at": "2026-11-11",
+            "id": "m19",
+            "sql": "SELECT customer_id FROM orders /* 19 */"
+          },
+          {
+            "executed_at": "2026-11-12",
+            "id": "m20",
+            "sql": "SELECT x FROM t20"
+          },
+          {
+            "id": "m21",
+            "sql": "SELECT customer_id FROM orders /* 21 */"
+          },
+          {
+            "executed_at": "2026-11-14",
+            "id": "m22",
+            "sql": "SELECT customer_id FROM other /* 22 */"
+          },
+          {
+            "executed_at": "2026-11-15",
+            "id": "m23",
+            "sql": "SELECT customer_id FROM orders /* 23 */"
+          },
+          {
+            "id": "m24",
+            "sql": "SELECT customer_id FROM other /* 24 */"
+          },
+          {
+            "executed_at": "2026-11-17",
+            "id": "m25",
+            "sql": "SELECT x FROM t25"
+          },
+          {
+            "executed_at": "2026-11-18",
+            "id": "m26",
+            "sql": "SELECT customer_id FROM other /* 26 */"
+          },
+          {
+            "id": "m27",
+            "sql": "SELECT customer_id FROM orders /* 27 */"
+          },
+          {
+            "executed_at": "2026-11-20",
+            "id": "m28",
+            "sql": "SELECT customer_id FROM other /* 28 */"
+          },
+          {
+            "executed_at": "2026-11-21",
+            "id": "m29",
+            "sql": "SELECT customer_id FROM orders /* 29 */"
+          },
+          {
+            "id": "m30",
+            "sql": "SELECT x FROM t30"
+          },
+          {
+            "executed_at": "2026-11-23",
+            "id": "m31",
+            "sql": "SELECT customer_id FROM orders /* 31 */"
+          }
+        ],
+        "tables": [],
+        "target": {
+          "column": "customer_id",
+          "schema": "public",
+          "table": "orders"
+        },
+        "views": []
+      },
+      "name": "more than 20 matching histories",
+      "result": {
+        "items": [
+          {
+            "confidence": "likely",
+            "description": "Executed at 2026-11-11.",
+            "direction": "reference",
+            "id": "history:m1",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id FROM orders /* 1 */",
+            "title": "Query history references table and field"
+          },
+          {
+            "confidence": "possible",
+            "description": "Executed at 2026-11-12.",
+            "direction": "reference",
+            "id": "history:m2",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id FROM other /* 2 */",
+            "title": "Query history references field"
+          },
+          {
+            "confidence": "likely",
+            "description": "Found in query history.",
+            "direction": "reference",
+            "id": "history:m3",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id FROM orders /* 3 */",
+            "title": "Query history references table and field"
+          },
+          {
+            "confidence": "possible",
+            "description": "Executed at 2026-11-14.",
+            "direction": "reference",
+            "id": "history:m4",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id FROM other /* 4 */",
+            "title": "Query history references field"
+          },
+          {
+            "confidence": "possible",
+            "description": "Found in query history.",
+            "direction": "reference",
+            "id": "history:m6",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id FROM other /* 6 */",
+            "title": "Query history references field"
+          },
+          {
+            "confidence": "likely",
+            "description": "Executed at 2026-11-17.",
+            "direction": "reference",
+            "id": "history:m7",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id FROM orders /* 7 */",
+            "title": "Query history references table and field"
+          },
+          {
+            "confidence": "possible",
+            "description": "Executed at 2026-11-18.",
+            "direction": "reference",
+            "id": "history:m8",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id FROM other /* 8 */",
+            "title": "Query history references field"
+          },
+          {
+            "confidence": "likely",
+            "description": "Found in query history.",
+            "direction": "reference",
+            "id": "history:m9",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id FROM orders /* 9 */",
+            "title": "Query history references table and field"
+          },
+          {
+            "confidence": "likely",
+            "description": "Executed at 2026-11-21.",
+            "direction": "reference",
+            "id": "history:m11",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id FROM orders /* 11 */",
+            "title": "Query history references table and field"
+          },
+          {
+            "confidence": "possible",
+            "description": "Found in query history.",
+            "direction": "reference",
+            "id": "history:m12",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id FROM other /* 12 */",
+            "title": "Query history references field"
+          },
+          {
+            "confidence": "likely",
+            "description": "Executed at 2026-11-23.",
+            "direction": "reference",
+            "id": "history:m13",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id FROM orders /* 13 */",
+            "title": "Query history references table and field"
+          },
+          {
+            "confidence": "possible",
+            "description": "Executed at 2026-11-24.",
+            "direction": "reference",
+            "id": "history:m14",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id FROM other /* 14 */",
+            "title": "Query history references field"
+          },
+          {
+            "confidence": "possible",
+            "description": "Executed at 2026-11-26.",
+            "direction": "reference",
+            "id": "history:m16",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id FROM other /* 16 */",
+            "title": "Query history references field"
+          },
+          {
+            "confidence": "likely",
+            "description": "Executed at 2026-11-27.",
+            "direction": "reference",
+            "id": "history:m17",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id FROM orders /* 17 */",
+            "title": "Query history references table and field"
+          },
+          {
+            "confidence": "possible",
+            "description": "Found in query history.",
+            "direction": "reference",
+            "id": "history:m18",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id FROM other /* 18 */",
+            "title": "Query history references field"
+          },
+          {
+            "confidence": "likely",
+            "description": "Executed at 2026-11-11.",
+            "direction": "reference",
+            "id": "history:m19",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id FROM orders /* 19 */",
+            "title": "Query history references table and field"
+          },
+          {
+            "confidence": "likely",
+            "description": "Found in query history.",
+            "direction": "reference",
+            "id": "history:m21",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id FROM orders /* 21 */",
+            "title": "Query history references table and field"
+          },
+          {
+            "confidence": "possible",
+            "description": "Executed at 2026-11-14.",
+            "direction": "reference",
+            "id": "history:m22",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id FROM other /* 22 */",
+            "title": "Query history references field"
+          },
+          {
+            "confidence": "likely",
+            "description": "Executed at 2026-11-15.",
+            "direction": "reference",
+            "id": "history:m23",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id FROM orders /* 23 */",
+            "title": "Query history references table and field"
+          },
+          {
+            "confidence": "possible",
+            "description": "Found in query history.",
+            "direction": "reference",
+            "id": "history:m24",
+            "kind": "historyReference",
+            "sqlSnippet": "SELECT customer_id FROM other /* 24 */",
+            "title": "Query history references field"
+          }
+        ],
+        "target": {
+          "column": "customer_id",
+          "schema": "public",
+          "table": "orders"
+        }
+      }
+    },
+    {
+      "input": {
+        "histories": [],
+        "tables": [
+          {
+            "columns": [
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "orders",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "CUSTOMER_ID",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t0",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t1",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t2",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t3",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "CUSTOMER_ID",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t4",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t5",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t6",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t7",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "CUSTOMER_ID",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t8",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t9",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t10",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t11",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "CUSTOMER_ID",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t12",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t13",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t14",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t15",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "CUSTOMER_ID",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t16",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t17",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t18",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t19",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "CUSTOMER_ID",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t20",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t21",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t22",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t23",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "CUSTOMER_ID",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t24",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t25",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t26",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t27",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "CUSTOMER_ID",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t28",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t29",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t30",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t31",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "CUSTOMER_ID",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t32",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t33",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t34",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t35",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "CUSTOMER_ID",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t36",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t37",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t38",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t39",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "CUSTOMER_ID",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t40",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t41",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t42",
+            "schema": "other"
+          },
+          {
+            "columns": [
+              "id",
+              "customer_id",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t43",
+            "schema": "public"
+          },
+          {
+            "columns": [
+              "id",
+              "CUSTOMER_ID",
+              "customer_id"
+            ],
+            "foreignKeys": [],
+            "name": "t44",
+            "schema": "other"
+          }
+        ],
+        "target": {
+          "column": "customer_id",
+          "schema": "public",
+          "table": "orders"
+        },
+        "views": []
+      },
+      "name": "more than 40 same-name columns",
+      "result": {
+        "items": [
+          {
+            "column": "CUSTOMER_ID",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:other:t0:CUSTOMER_ID",
+            "kind": "sameName",
+            "schema": "other",
+            "table": "t0",
+            "title": "t0.CUSTOMER_ID"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:other:t0:customer_id",
+            "kind": "sameName",
+            "schema": "other",
+            "table": "t0",
+            "title": "t0.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:t1:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "t1",
+            "title": "t1.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:t1:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "t1",
+            "title": "t1.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:other:t2:customer_id",
+            "kind": "sameName",
+            "schema": "other",
+            "table": "t2",
+            "title": "t2.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:other:t2:customer_id",
+            "kind": "sameName",
+            "schema": "other",
+            "table": "t2",
+            "title": "t2.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:t3:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "t3",
+            "title": "t3.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:t3:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "t3",
+            "title": "t3.customer_id"
+          },
+          {
+            "column": "CUSTOMER_ID",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:other:t4:CUSTOMER_ID",
+            "kind": "sameName",
+            "schema": "other",
+            "table": "t4",
+            "title": "t4.CUSTOMER_ID"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:other:t4:customer_id",
+            "kind": "sameName",
+            "schema": "other",
+            "table": "t4",
+            "title": "t4.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:t5:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "t5",
+            "title": "t5.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:t5:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "t5",
+            "title": "t5.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:other:t6:customer_id",
+            "kind": "sameName",
+            "schema": "other",
+            "table": "t6",
+            "title": "t6.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:other:t6:customer_id",
+            "kind": "sameName",
+            "schema": "other",
+            "table": "t6",
+            "title": "t6.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:t7:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "t7",
+            "title": "t7.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:t7:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "t7",
+            "title": "t7.customer_id"
+          },
+          {
+            "column": "CUSTOMER_ID",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:other:t8:CUSTOMER_ID",
+            "kind": "sameName",
+            "schema": "other",
+            "table": "t8",
+            "title": "t8.CUSTOMER_ID"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:other:t8:customer_id",
+            "kind": "sameName",
+            "schema": "other",
+            "table": "t8",
+            "title": "t8.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:t9:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "t9",
+            "title": "t9.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:t9:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "t9",
+            "title": "t9.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:other:t10:customer_id",
+            "kind": "sameName",
+            "schema": "other",
+            "table": "t10",
+            "title": "t10.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:other:t10:customer_id",
+            "kind": "sameName",
+            "schema": "other",
+            "table": "t10",
+            "title": "t10.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:t11:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "t11",
+            "title": "t11.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:t11:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "t11",
+            "title": "t11.customer_id"
+          },
+          {
+            "column": "CUSTOMER_ID",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:other:t12:CUSTOMER_ID",
+            "kind": "sameName",
+            "schema": "other",
+            "table": "t12",
+            "title": "t12.CUSTOMER_ID"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:other:t12:customer_id",
+            "kind": "sameName",
+            "schema": "other",
+            "table": "t12",
+            "title": "t12.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:t13:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "t13",
+            "title": "t13.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:t13:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "t13",
+            "title": "t13.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:other:t14:customer_id",
+            "kind": "sameName",
+            "schema": "other",
+            "table": "t14",
+            "title": "t14.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:other:t14:customer_id",
+            "kind": "sameName",
+            "schema": "other",
+            "table": "t14",
+            "title": "t14.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:t15:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "t15",
+            "title": "t15.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:t15:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "t15",
+            "title": "t15.customer_id"
+          },
+          {
+            "column": "CUSTOMER_ID",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:other:t16:CUSTOMER_ID",
+            "kind": "sameName",
+            "schema": "other",
+            "table": "t16",
+            "title": "t16.CUSTOMER_ID"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:other:t16:customer_id",
+            "kind": "sameName",
+            "schema": "other",
+            "table": "t16",
+            "title": "t16.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:t17:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "t17",
+            "title": "t17.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:t17:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "t17",
+            "title": "t17.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:other:t18:customer_id",
+            "kind": "sameName",
+            "schema": "other",
+            "table": "t18",
+            "title": "t18.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:other:t18:customer_id",
+            "kind": "sameName",
+            "schema": "other",
+            "table": "t18",
+            "title": "t18.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:t19:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "t19",
+            "title": "t19.customer_id"
+          },
+          {
+            "column": "customer_id",
+            "confidence": "possible",
+            "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+            "direction": "reference",
+            "id": "same:public:t19:customer_id",
+            "kind": "sameName",
+            "schema": "public",
+            "table": "t19",
+            "title": "t19.customer_id"
+          }
+        ],
+        "target": {
+          "column": "customer_id",
+          "schema": "public",
+          "table": "orders"
+        }
+      }
+    },
+    {
+      "input": {
+        "histories": [
+          {
+            "id": "hs",
+            "sql": "😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 customer_id orders ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ"
+          }
+        ],
+        "tables": [],
+        "target": {
+          "column": "customer_id",
+          "schema": "public",
+          "table": "orders"
+        },
+        "views": [
+          {
+            "ddl": "naïve 😀 customer_id",
+            "name": "v_naive",
+            "schema": "public"
+          },
+          {
+            "ddl": "customer_id FROM orders",
+            "name": "v_start",
+            "schema": "public"
+          },
+          {
+            "ddl": "SELECT FROM orders WHERE customer_id",
+            "name": "v_end",
+            "schema": "public"
+          },
+          {
+            "ddl": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx customer_id yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+            "name": "v_long",
+            "schema": "public"
+          },
+          {
+            "ddl": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀 customer_id éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+            "name": "v_emoji_long",
+            "schema": "public"
+          },
+          {
+            "ddl": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz \"customer_id\" zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+            "name": "v_quoted"
+          }
+        ]
+      },
+      "name": "snippet windows",
+      "result": {
+        "items": [
+          {
+            "confidence": "possible",
+            "description": "View definition mentions customer_id.",
+            "direction": "reference",
+            "id": "view:public:v_naive",
+            "kind": "viewReference",
+            "schema": "public",
+            "sqlSnippet": "naïve 😀 customer_id",
+            "table": "v_naive",
+            "title": "v_naive references customer_id"
+          },
+          {
+            "confidence": "likely",
+            "description": "View definition mentions both orders and customer_id.",
+            "direction": "reference",
+            "id": "view:public:v_start",
+            "kind": "viewReference",
+            "schema": "public",
+            "sqlSnippet": "customer_id FROM orders",
+            "table": "v_start",
+            "title": "v_start references customer_id"
+          },
+          {
+            "confidence": "likely",
+            "description": "View definition mentions both orders and customer_id.",
+            "direction": "reference",
+            "id": "view:public:v_end",
+            "kind": "viewReference",
+            "schema": "public",
+            "sqlSnippet": "SELECT FROM orders WHERE customer_id",
+            "table": "v_end",
+            "title": "v_end references customer_id"
+          },
+          {
+            "confidence": "possible",
+            "description": "View definition mentions customer_id.",
+            "direction": "reference",
+            "id": "view:public:v_long",
+            "kind": "viewReference",
+            "schema": "public",
+            "sqlSnippet": "...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx customer_id yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy...",
+            "table": "v_long",
+            "title": "v_long references customer_id"
+          },
+          {
+            "confidence": "possible",
+            "description": "View definition mentions customer_id.",
+            "direction": "reference",
+            "id": "view:public:v_emoji_long",
+            "kind": "viewReference",
+            "schema": "public",
+            "sqlSnippet": "...�😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀 customer_id éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+            "table": "v_emoji_long",
+            "title": "v_emoji_long references customer_id"
+          },
+          {
+            "confidence": "possible",
+            "description": "View definition mentions customer_id.",
+            "direction": "reference",
+            "id": "view::v_quoted",
+            "kind": "viewReference",
+            "sqlSnippet": "...zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz \"customer_id\" zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz...",
+            "table": "v_quoted",
+            "title": "v_quoted references customer_id"
+          },
+          {
+            "confidence": "likely",
+            "description": "Found in query history.",
+            "direction": "reference",
+            "id": "history:hs",
+            "kind": "historyReference",
+            "sqlSnippet": "...� 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 customer_id orders ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ...",
+            "title": "Query history references table and field"
+          }
+        ],
+        "target": {
+          "column": "customer_id",
+          "schema": "public",
+          "table": "orders"
+        }
+      }
+    }
+  ],
+  "constants": {
+    "confidences": [
+      "certain",
+      "likely",
+      "possible"
+    ],
+    "directions": [
+      "incoming",
+      "outgoing",
+      "reference"
+    ],
+    "kinds": [
+      "foreignKey",
+      "viewReference",
+      "historyReference",
+      "sameName"
+    ]
+  },
+  "counts": [
+    {
+      "name": "outgoing foreign key from the target table",
+      "result": {
+        "certain": 1,
+        "likely": 2,
+        "possible": 3
+      }
+    },
+    {
+      "name": "incoming foreign key to the target",
+      "result": {
+        "certain": 1,
+        "likely": 1,
+        "possible": 2
+      }
+    },
+    {
+      "name": "no schema on the target",
+      "result": {
+        "certain": 1,
+        "likely": 0,
+        "possible": 1
+      }
+    },
+    {
+      "name": "same-name columns skip the target table",
+      "result": {
+        "certain": 1,
+        "likely": 0,
+        "possible": 1
+      }
+    },
+    {
+      "name": "target schema mismatch",
+      "result": {
+        "certain": 0,
+        "likely": 2,
+        "possible": 4
+      }
+    },
+    {
+      "name": "quoted and mixed-case names",
+      "result": {
+        "certain": 1,
+        "likely": 0,
+        "possible": 1
+      }
+    },
+    {
+      "name": "foreign keys omitted",
+      "result": {
+        "certain": 0,
+        "likely": 0,
+        "possible": 0
+      }
+    },
+    {
+      "name": "an empty target column name",
+      "result": {
+        "certain": 0,
+        "likely": 2,
+        "possible": 1
+      }
+    },
+    {
+      "name": "embedded identifiers are not references",
+      "result": {
+        "certain": 0,
+        "likely": 0,
+        "possible": 1
+      }
+    },
+    {
+      "name": "more than 20 matching histories",
+      "result": {
+        "certain": 0,
+        "likely": 10,
+        "possible": 10
+      }
+    },
+    {
+      "name": "more than 40 same-name columns",
+      "result": {
+        "certain": 0,
+        "likely": 0,
+        "possible": 40
+      }
+    },
+    {
+      "name": "snippet windows",
+      "result": {
+        "certain": 0,
+        "likely": 3,
+        "possible": 4
+      }
+    }
+  ],
+  "filter": {
+    "cases": [
+      {
+        "filter": "all",
+        "ids": [
+          "fk-out:public:orders:fk_orders_customer:customer_id",
+          "fk-in:public:orders:fk_orders_customer:customer_id",
+          "view:public:v_orders",
+          "view:public:v_start",
+          "view:public:v_end",
+          "history:h1",
+          "history:hs",
+          "view:public:v_ids",
+          "view:public:v_naive",
+          "view:public:v_long",
+          "view:public:v_emoji_long",
+          "view::v_quoted",
+          "history:h2",
+          "same:public:invoices:customer_id",
+          "same:public:orders:id",
+          "same:public:invoices:id"
+        ],
+        "query": ""
+      },
+      {
+        "filter": "all",
+        "ids": [
+          "fk-out:public:orders:fk_orders_customer:customer_id",
+          "fk-in:public:orders:fk_orders_customer:customer_id",
+          "view:public:v_orders",
+          "view:public:v_start",
+          "view:public:v_end",
+          "history:h1",
+          "history:hs",
+          "view:public:v_ids",
+          "view:public:v_naive",
+          "view:public:v_long",
+          "view:public:v_emoji_long",
+          "view::v_quoted",
+          "history:h2",
+          "same:public:invoices:customer_id",
+          "same:public:orders:id",
+          "same:public:invoices:id"
+        ],
+        "query": "  "
+      },
+      {
+        "filter": "all",
+        "ids": [
+          "fk-out:public:orders:fk_orders_customer:customer_id",
+          "fk-in:public:orders:fk_orders_customer:customer_id",
+          "view:public:v_orders",
+          "view:public:v_start",
+          "view:public:v_end",
+          "history:h1",
+          "history:hs",
+          "view:public:v_ids",
+          "view:public:v_naive",
+          "view:public:v_long",
+          "view:public:v_emoji_long",
+          "view::v_quoted",
+          "history:h2",
+          "same:public:invoices:customer_id"
+        ],
+        "query": "CUSTOMER"
+      },
+      {
+        "filter": "all",
+        "ids": [
+          "fk-out:public:orders:fk_orders_customer:customer_id",
+          "fk-in:public:orders:fk_orders_customer:customer_id",
+          "view:public:v_orders",
+          "view:public:v_start",
+          "view:public:v_end",
+          "history:h1",
+          "history:hs",
+          "view:public:v_ids",
+          "view:public:v_naive",
+          "view:public:v_long",
+          "view:public:v_emoji_long",
+          "view::v_quoted",
+          "history:h2",
+          "same:public:invoices:customer_id"
+        ],
+        "query": " customer_id "
+      },
+      {
+        "filter": "all",
+        "ids": [
+          "fk-in:public:orders:fk_orders_customer:customer_id"
+        ],
+        "query": "desc:fk-in"
+      },
+      {
+        "filter": "all",
+        "ids": [
+          "view:public:v_orders",
+          "view:public:v_start",
+          "view:public:v_end",
+          "view:public:v_ids",
+          "view:public:v_naive",
+          "view:public:v_long",
+          "view:public:v_emoji_long",
+          "view::v_quoted"
+        ],
+        "query": "kind:viewreference"
+      },
+      {
+        "filter": "all",
+        "ids": [
+          "same:public:invoices:customer_id",
+          "same:public:orders:id",
+          "same:public:invoices:id"
+        ],
+        "query": "kind:samename"
+      },
+      {
+        "filter": "all",
+        "ids": [
+          "view:public:v_orders",
+          "view:public:v_end",
+          "history:h1",
+          "view:public:v_ids"
+        ],
+        "query": "select"
+      },
+      {
+        "filter": "all",
+        "ids": [
+          "fk-out:public:orders:fk_orders_customer:customer_id",
+          "fk-in:public:orders:fk_orders_customer:customer_id",
+          "view:public:v_orders",
+          "view:public:v_start",
+          "view:public:v_end",
+          "view:public:v_ids",
+          "view:public:v_naive",
+          "view:public:v_long",
+          "view:public:v_emoji_long",
+          "same:public:invoices:customer_id",
+          "same:public:orders:id",
+          "same:public:invoices:id"
+        ],
+        "query": "public"
+      },
+      {
+        "filter": "all",
+        "ids": [],
+        "query": "title"
+      },
+      {
+        "filter": "all",
+        "ids": [
+          "view:public:v_naive"
+        ],
+        "query": "naïve"
+      },
+      {
+        "filter": "all",
+        "ids": [
+          "view::v_quoted"
+        ],
+        "query": "zzz"
+      },
+      {
+        "filter": "all",
+        "ids": [
+          "view:public:v_orders"
+        ],
+        "query": "v_orders"
+      },
+      {
+        "filter": "certain",
+        "ids": [
+          "fk-out:public:orders:fk_orders_customer:customer_id",
+          "fk-in:public:orders:fk_orders_customer:customer_id"
+        ],
+        "query": ""
+      },
+      {
+        "filter": "certain",
+        "ids": [
+          "fk-out:public:orders:fk_orders_customer:customer_id",
+          "fk-in:public:orders:fk_orders_customer:customer_id"
+        ],
+        "query": "  "
+      },
+      {
+        "filter": "certain",
+        "ids": [
+          "fk-out:public:orders:fk_orders_customer:customer_id",
+          "fk-in:public:orders:fk_orders_customer:customer_id"
+        ],
+        "query": "CUSTOMER"
+      },
+      {
+        "filter": "certain",
+        "ids": [
+          "fk-out:public:orders:fk_orders_customer:customer_id",
+          "fk-in:public:orders:fk_orders_customer:customer_id"
+        ],
+        "query": " customer_id "
+      },
+      {
+        "filter": "certain",
+        "ids": [
+          "fk-in:public:orders:fk_orders_customer:customer_id"
+        ],
+        "query": "desc:fk-in"
+      },
+      {
+        "filter": "certain",
+        "ids": [],
+        "query": "kind:viewreference"
+      },
+      {
+        "filter": "certain",
+        "ids": [],
+        "query": "kind:samename"
+      },
+      {
+        "filter": "certain",
+        "ids": [],
+        "query": "select"
+      },
+      {
+        "filter": "certain",
+        "ids": [
+          "fk-out:public:orders:fk_orders_customer:customer_id",
+          "fk-in:public:orders:fk_orders_customer:customer_id"
+        ],
+        "query": "public"
+      },
+      {
+        "filter": "certain",
+        "ids": [],
+        "query": "title"
+      },
+      {
+        "filter": "certain",
+        "ids": [],
+        "query": "naïve"
+      },
+      {
+        "filter": "certain",
+        "ids": [],
+        "query": "zzz"
+      },
+      {
+        "filter": "certain",
+        "ids": [],
+        "query": "v_orders"
+      },
+      {
+        "filter": "likely",
+        "ids": [
+          "view:public:v_orders",
+          "view:public:v_start",
+          "view:public:v_end",
+          "history:h1",
+          "history:hs"
+        ],
+        "query": ""
+      },
+      {
+        "filter": "likely",
+        "ids": [
+          "view:public:v_orders",
+          "view:public:v_start",
+          "view:public:v_end",
+          "history:h1",
+          "history:hs"
+        ],
+        "query": "  "
+      },
+      {
+        "filter": "likely",
+        "ids": [
+          "view:public:v_orders",
+          "view:public:v_start",
+          "view:public:v_end",
+          "history:h1",
+          "history:hs"
+        ],
+        "query": "CUSTOMER"
+      },
+      {
+        "filter": "likely",
+        "ids": [
+          "view:public:v_orders",
+          "view:public:v_start",
+          "view:public:v_end",
+          "history:h1",
+          "history:hs"
+        ],
+        "query": " customer_id "
+      },
+      {
+        "filter": "likely",
+        "ids": [],
+        "query": "desc:fk-in"
+      },
+      {
+        "filter": "likely",
+        "ids": [
+          "view:public:v_orders",
+          "view:public:v_start",
+          "view:public:v_end"
+        ],
+        "query": "kind:viewreference"
+      },
+      {
+        "filter": "likely",
+        "ids": [],
+        "query": "kind:samename"
+      },
+      {
+        "filter": "likely",
+        "ids": [
+          "view:public:v_orders",
+          "view:public:v_end",
+          "history:h1"
+        ],
+        "query": "select"
+      },
+      {
+        "filter": "likely",
+        "ids": [
+          "view:public:v_orders",
+          "view:public:v_start",
+          "view:public:v_end"
+        ],
+        "query": "public"
+      },
+      {
+        "filter": "likely",
+        "ids": [],
+        "query": "title"
+      },
+      {
+        "filter": "likely",
+        "ids": [],
+        "query": "naïve"
+      },
+      {
+        "filter": "likely",
+        "ids": [],
+        "query": "zzz"
+      },
+      {
+        "filter": "likely",
+        "ids": [
+          "view:public:v_orders"
+        ],
+        "query": "v_orders"
+      },
+      {
+        "filter": "possible",
+        "ids": [
+          "view:public:v_ids",
+          "view:public:v_naive",
+          "view:public:v_long",
+          "view:public:v_emoji_long",
+          "view::v_quoted",
+          "history:h2",
+          "same:public:invoices:customer_id",
+          "same:public:orders:id",
+          "same:public:invoices:id"
+        ],
+        "query": ""
+      },
+      {
+        "filter": "possible",
+        "ids": [
+          "view:public:v_ids",
+          "view:public:v_naive",
+          "view:public:v_long",
+          "view:public:v_emoji_long",
+          "view::v_quoted",
+          "history:h2",
+          "same:public:invoices:customer_id",
+          "same:public:orders:id",
+          "same:public:invoices:id"
+        ],
+        "query": "  "
+      },
+      {
+        "filter": "possible",
+        "ids": [
+          "view:public:v_ids",
+          "view:public:v_naive",
+          "view:public:v_long",
+          "view:public:v_emoji_long",
+          "view::v_quoted",
+          "history:h2",
+          "same:public:invoices:customer_id"
+        ],
+        "query": "CUSTOMER"
+      },
+      {
+        "filter": "possible",
+        "ids": [
+          "view:public:v_ids",
+          "view:public:v_naive",
+          "view:public:v_long",
+          "view:public:v_emoji_long",
+          "view::v_quoted",
+          "history:h2",
+          "same:public:invoices:customer_id"
+        ],
+        "query": " customer_id "
+      },
+      {
+        "filter": "possible",
+        "ids": [],
+        "query": "desc:fk-in"
+      },
+      {
+        "filter": "possible",
+        "ids": [
+          "view:public:v_ids",
+          "view:public:v_naive",
+          "view:public:v_long",
+          "view:public:v_emoji_long",
+          "view::v_quoted"
+        ],
+        "query": "kind:viewreference"
+      },
+      {
+        "filter": "possible",
+        "ids": [
+          "same:public:invoices:customer_id",
+          "same:public:orders:id",
+          "same:public:invoices:id"
+        ],
+        "query": "kind:samename"
+      },
+      {
+        "filter": "possible",
+        "ids": [
+          "view:public:v_ids"
+        ],
+        "query": "select"
+      },
+      {
+        "filter": "possible",
+        "ids": [
+          "view:public:v_ids",
+          "view:public:v_naive",
+          "view:public:v_long",
+          "view:public:v_emoji_long",
+          "same:public:invoices:customer_id",
+          "same:public:orders:id",
+          "same:public:invoices:id"
+        ],
+        "query": "public"
+      },
+      {
+        "filter": "possible",
+        "ids": [],
+        "query": "title"
+      },
+      {
+        "filter": "possible",
+        "ids": [
+          "view:public:v_naive"
+        ],
+        "query": "naïve"
+      },
+      {
+        "filter": "possible",
+        "ids": [
+          "view::v_quoted"
+        ],
+        "query": "zzz"
+      },
+      {
+        "filter": "possible",
+        "ids": [],
+        "query": "v_orders"
+      }
+    ],
+    "items": [
+      {
+        "column": "id",
+        "confidence": "certain",
+        "description": "Foreign key fk_orders_customer references customers.id.",
+        "direction": "outgoing",
+        "id": "fk-out:public:orders:fk_orders_customer:customer_id",
+        "kind": "foreignKey",
+        "schema": "public",
+        "table": "customers",
+        "title": "orders.customer_id -> customers.id"
+      },
+      {
+        "confidence": "likely",
+        "description": "View definition mentions both orders and customer_id.",
+        "direction": "reference",
+        "id": "view:public:v_orders",
+        "kind": "viewReference",
+        "schema": "public",
+        "sqlSnippet": "...VIEW v_orders AS SELECT o.id, c.name FROM orders o JOIN customers c ON c.id = o.customer_id",
+        "table": "v_orders",
+        "title": "v_orders references customer_id"
+      },
+      {
+        "confidence": "possible",
+        "description": "View definition mentions customer_id.",
+        "direction": "reference",
+        "id": "view:public:v_ids",
+        "kind": "viewReference",
+        "schema": "public",
+        "sqlSnippet": "CREATE VIEW v_ids AS SELECT customer_id FROM audit",
+        "table": "v_ids",
+        "title": "v_ids references customer_id"
+      },
+      {
+        "confidence": "likely",
+        "description": "Executed at 2026-11-01 10:00:00.",
+        "direction": "reference",
+        "id": "history:h1",
+        "kind": "historyReference",
+        "sqlSnippet": "SELECT * FROM orders WHERE customer_id = 1",
+        "title": "Query history references table and field"
+      },
+      {
+        "confidence": "possible",
+        "description": "Found in query history.",
+        "direction": "reference",
+        "id": "history:h2",
+        "kind": "historyReference",
+        "sqlSnippet": "UPDATE audit SET customer_id = 2",
+        "title": "Query history references field"
+      },
+      {
+        "column": "customer_id",
+        "confidence": "possible",
+        "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+        "direction": "reference",
+        "id": "same:public:invoices:customer_id",
+        "kind": "sameName",
+        "schema": "public",
+        "table": "invoices",
+        "title": "invoices.customer_id"
+      },
+      {
+        "column": "customer_id",
+        "confidence": "certain",
+        "description": "Foreign key fk_orders_customer points to this field.",
+        "direction": "incoming",
+        "id": "fk-in:public:orders:fk_orders_customer:customer_id",
+        "kind": "foreignKey",
+        "schema": "public",
+        "table": "orders",
+        "title": "orders.customer_id -> customers.id"
+      },
+      {
+        "column": "id",
+        "confidence": "possible",
+        "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+        "direction": "reference",
+        "id": "same:public:orders:id",
+        "kind": "sameName",
+        "schema": "public",
+        "table": "orders",
+        "title": "orders.id"
+      },
+      {
+        "column": "id",
+        "confidence": "possible",
+        "description": "Another field has the same name. This is a possible semantic relationship, not a verified dependency.",
+        "direction": "reference",
+        "id": "same:public:invoices:id",
+        "kind": "sameName",
+        "schema": "public",
+        "table": "invoices",
+        "title": "invoices.id"
+      },
+      {
+        "confidence": "possible",
+        "description": "View definition mentions customer_id.",
+        "direction": "reference",
+        "id": "view:public:v_naive",
+        "kind": "viewReference",
+        "schema": "public",
+        "sqlSnippet": "naïve 😀 customer_id",
+        "table": "v_naive",
+        "title": "v_naive references customer_id"
+      },
+      {
+        "confidence": "likely",
+        "description": "View definition mentions both orders and customer_id.",
+        "direction": "reference",
+        "id": "view:public:v_start",
+        "kind": "viewReference",
+        "schema": "public",
+        "sqlSnippet": "customer_id FROM orders",
+        "table": "v_start",
+        "title": "v_start references customer_id"
+      },
+      {
+        "confidence": "likely",
+        "description": "View definition mentions both orders and customer_id.",
+        "direction": "reference",
+        "id": "view:public:v_end",
+        "kind": "viewReference",
+        "schema": "public",
+        "sqlSnippet": "SELECT FROM orders WHERE customer_id",
+        "table": "v_end",
+        "title": "v_end references customer_id"
+      },
+      {
+        "confidence": "possible",
+        "description": "View definition mentions customer_id.",
+        "direction": "reference",
+        "id": "view:public:v_long",
+        "kind": "viewReference",
+        "schema": "public",
+        "sqlSnippet": "...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx customer_id yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy...",
+        "table": "v_long",
+        "title": "v_long references customer_id"
+      },
+      {
+        "confidence": "possible",
+        "description": "View definition mentions customer_id.",
+        "direction": "reference",
+        "id": "view:public:v_emoji_long",
+        "kind": "viewReference",
+        "schema": "public",
+        "sqlSnippet": "...�😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀 customer_id éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+        "table": "v_emoji_long",
+        "title": "v_emoji_long references customer_id"
+      },
+      {
+        "confidence": "possible",
+        "description": "View definition mentions customer_id.",
+        "direction": "reference",
+        "id": "view::v_quoted",
+        "kind": "viewReference",
+        "sqlSnippet": "...zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz \"customer_id\" zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz...",
+        "table": "v_quoted",
+        "title": "v_quoted references customer_id"
+      },
+      {
+        "confidence": "likely",
+        "description": "Found in query history.",
+        "direction": "reference",
+        "id": "history:hs",
+        "kind": "historyReference",
+        "sqlSnippet": "...� 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 😀 customer_id orders ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ñ ...",
+        "title": "Query history references table and field"
+      }
+    ]
+  },
+  "generatedBy": "scripts/gpui/lineage-parity.mjs",
+  "identifier": {
+    "matrix": [
+      {
+        "identifier": "customer_id",
+        "result": true,
+        "sql": "customer_id = 1"
+      },
+      {
+        "identifier": "customer_id",
+        "result": true,
+        "sql": "SELECT account.customer_id"
+      },
+      {
+        "identifier": "customer_id",
+        "result": true,
+        "sql": "SELECT (CUSTOMER_ID)"
+      },
+      {
+        "identifier": "customer_id",
+        "result": false,
+        "sql": "SELECT customer_identifier"
+      },
+      {
+        "identifier": "customer_id",
+        "result": false,
+        "sql": "SELECT archived_customer_id"
+      },
+      {
+        "identifier": "customer_id",
+        "result": false,
+        "sql": "SELECT customer_id_v2"
+      },
+      {
+        "identifier": "customer_id",
+        "result": false,
+        "sql": "SELECT $customer_id"
+      },
+      {
+        "identifier": "customer_id",
+        "result": false,
+        "sql": "SELECT customer_id$"
+      },
+      {
+        "identifier": "customer_id",
+        "result": true,
+        "sql": "SELECT \"customer_id\""
+      },
+      {
+        "identifier": "customer_id",
+        "result": true,
+        "sql": "SELECT `customer_id`"
+      },
+      {
+        "identifier": "customer_id",
+        "result": true,
+        "sql": "SELECT [customer_id]"
+      },
+      {
+        "identifier": "customer_id",
+        "result": true,
+        "sql": "SELECT x\"customer_id\"y"
+      },
+      {
+        "identifier": "customer_id",
+        "result": true,
+        "sql": "SELECT x[customer_id]y"
+      },
+      {
+        "identifier": "customer_id",
+        "result": true,
+        "sql": "SELECT 'customer_id'"
+      },
+      {
+        "identifier": "Customer_ID",
+        "result": true,
+        "sql": "SELECT customer_id"
+      },
+      {
+        "identifier": "customer_id",
+        "result": false,
+        "sql": "SELECT 1customer_id"
+      },
+      {
+        "identifier": "customer_id",
+        "result": false,
+        "sql": "SELECT customer_id1"
+      },
+      {
+        "identifier": "customer_id",
+        "result": true,
+        "sql": "SELECT é.customer_id"
+      },
+      {
+        "identifier": "customer_id",
+        "result": true,
+        "sql": "SELECT ücustomer_id"
+      },
+      {
+        "identifier": "customer_id",
+        "result": true,
+        "sql": "SELECT 😀customer_id"
+      },
+      {
+        "identifier": "customer_id",
+        "result": true,
+        "sql": "SELECT customer_idé"
+      },
+      {
+        "identifier": "customer_id",
+        "result": true,
+        "sql": "customer_id"
+      },
+      {
+        "identifier": "customer_id",
+        "result": false,
+        "sql": ""
+      },
+      {
+        "identifier": "",
+        "result": false,
+        "sql": "customer_id"
+      },
+      {
+        "identifier": "",
+        "result": true,
+        "sql": ""
+      },
+      {
+        "identifier": "a.b",
+        "result": true,
+        "sql": "a.b"
+      },
+      {
+        "identifier": "a.b",
+        "result": true,
+        "sql": "SELECT a.b FROM t"
+      },
+      {
+        "identifier": "a.b",
+        "result": false,
+        "sql": "SELECT axb FROM t"
+      },
+      {
+        "identifier": "a+b",
+        "result": true,
+        "sql": "x (a+b) y"
+      },
+      {
+        "identifier": "a*b",
+        "result": false,
+        "sql": "x (a+b) y"
+      },
+      {
+        "identifier": "a]b",
+        "result": false,
+        "sql": "SELECT [a]]b]"
+      },
+      {
+        "identifier": "a.b",
+        "result": true,
+        "sql": "SELECT \"a.b\""
+      },
+      {
+        "identifier": "id",
+        "result": false,
+        "sql": "SELECT İd FROM t"
+      },
+      {
+        "identifier": "İD",
+        "result": false,
+        "sql": "SELECT ID FROM t"
+      },
+      {
+        "identifier": "orders",
+        "result": true,
+        "sql": "ORDERS\nWHERE"
+      },
+      {
+        "identifier": "customer_id",
+        "result": true,
+        "sql": "a\tcustomer_id\tb"
+      }
+    ],
+    "spec": [
+      {
+        "args": [
+          "customer_id = 1",
+          "customer_id"
+        ],
+        "fn": "identifierInSql",
+        "module": "lib/diagram/fieldLineage.ts",
+        "platform": "MacIntel",
+        "result": true,
+        "test": "fieldLineage.spec.ts > identifierInSql > matches unquoted identifiers at the start or after punctuation"
+      },
+      {
+        "args": [
+          "SELECT account.customer_id",
+          "customer_id"
+        ],
+        "fn": "identifierInSql",
+        "module": "lib/diagram/fieldLineage.ts",
+        "platform": "MacIntel",
+        "result": true,
+        "test": "fieldLineage.spec.ts > identifierInSql > matches unquoted identifiers at the start or after punctuation"
+      },
+      {
+        "args": [
+          "SELECT (CUSTOMER_ID)",
+          "customer_id"
+        ],
+        "fn": "identifierInSql",
+        "module": "lib/diagram/fieldLineage.ts",
+        "platform": "MacIntel",
+        "result": true,
+        "test": "fieldLineage.spec.ts > identifierInSql > matches unquoted identifiers at the start or after punctuation"
+      },
+      {
+        "args": [
+          "SELECT customer_identifier",
+          "customer_id"
+        ],
+        "fn": "identifierInSql",
+        "module": "lib/diagram/fieldLineage.ts",
+        "platform": "MacIntel",
+        "result": false,
+        "test": "fieldLineage.spec.ts > identifierInSql > does not match identifiers embedded in longer identifiers"
+      },
+      {
+        "args": [
+          "SELECT archived_customer_id",
+          "customer_id"
+        ],
+        "fn": "identifierInSql",
+        "module": "lib/diagram/fieldLineage.ts",
+        "platform": "MacIntel",
+        "result": false,
+        "test": "fieldLineage.spec.ts > identifierInSql > does not match identifiers embedded in longer identifiers"
+      },
+      {
+        "args": [
+          "SELECT customer_id_v2",
+          "customer_id"
+        ],
+        "fn": "identifierInSql",
+        "module": "lib/diagram/fieldLineage.ts",
+        "platform": "MacIntel",
+        "result": false,
+        "test": "fieldLineage.spec.ts > identifierInSql > does not match identifiers embedded in longer identifiers"
+      },
+      {
+        "args": [
+          "SELECT $customer_id",
+          "customer_id"
+        ],
+        "fn": "identifierInSql",
+        "module": "lib/diagram/fieldLineage.ts",
+        "platform": "MacIntel",
+        "result": false,
+        "test": "fieldLineage.spec.ts > identifierInSql > does not match identifiers embedded in longer identifiers"
+      },
+      {
+        "args": [
+          "SELECT \"customer_id\"",
+          "customer_id"
+        ],
+        "fn": "identifierInSql",
+        "module": "lib/diagram/fieldLineage.ts",
+        "platform": "MacIntel",
+        "result": true,
+        "test": "fieldLineage.spec.ts > identifierInSql > matches identifiers quoted with supported SQL delimiters"
+      },
+      {
+        "args": [
+          "SELECT `customer_id`",
+          "customer_id"
+        ],
+        "fn": "identifierInSql",
+        "module": "lib/diagram/fieldLineage.ts",
+        "platform": "MacIntel",
+        "result": true,
+        "test": "fieldLineage.spec.ts > identifierInSql > matches identifiers quoted with supported SQL delimiters"
+      },
+      {
+        "args": [
+          "SELECT [customer_id]",
+          "customer_id"
+        ],
+        "fn": "identifierInSql",
+        "module": "lib/diagram/fieldLineage.ts",
+        "platform": "MacIntel",
+        "result": true,
+        "test": "fieldLineage.spec.ts > identifierInSql > matches identifiers quoted with supported SQL delimiters"
+      }
+    ]
+  },
+  "itemText": [
+    {
+      "description": "lineage.description.foreignKeyOutgoing|customers.id",
+      "item": {
+        "column": "id",
+        "confidence": "certain",
+        "direction": "outgoing",
+        "id": "i0",
+        "kind": "foreignKey",
+        "schema": "public",
+        "table": "customers",
+        "title": "title-a"
+      },
+      "kindLabel": "lineage.kind.foreignKey",
+      "prefillColumn": "customer_id",
+      "primaryLabel": "customers.id"
+    },
+    {
+      "description": "lineage.description.foreignKeyOutgoing|customers.id",
+      "item": {
+        "column": "id",
+        "confidence": "certain",
+        "direction": "outgoing",
+        "id": "i0",
+        "kind": "foreignKey",
+        "schema": "public",
+        "table": "customers",
+        "title": "title-a"
+      },
+      "kindLabel": "lineage.kind.foreignKey",
+      "prefillColumn": "id",
+      "primaryLabel": "customers.id"
+    },
+    {
+      "description": "lineage.description.foreignKeyIncoming|orders.customer_id",
+      "item": {
+        "column": "customer_id",
+        "confidence": "certain",
+        "direction": "incoming",
+        "id": "i1",
+        "kind": "foreignKey",
+        "table": "orders",
+        "title": "title-b"
+      },
+      "kindLabel": "lineage.kind.foreignKey",
+      "prefillColumn": "customer_id",
+      "primaryLabel": "orders.customer_id"
+    },
+    {
+      "description": "lineage.description.foreignKeyIncoming|orders.customer_id",
+      "item": {
+        "column": "customer_id",
+        "confidence": "certain",
+        "direction": "incoming",
+        "id": "i1",
+        "kind": "foreignKey",
+        "table": "orders",
+        "title": "title-b"
+      },
+      "kindLabel": "lineage.kind.foreignKey",
+      "prefillColumn": "id",
+      "primaryLabel": "orders.customer_id"
+    },
+    {
+      "description": "lineage.description.viewLikely",
+      "item": {
+        "confidence": "likely",
+        "direction": "reference",
+        "id": "i2",
+        "kind": "viewReference",
+        "table": "v_orders",
+        "title": "title-c"
+      },
+      "kindLabel": "lineage.kind.viewReference",
+      "prefillColumn": "customer_id",
+      "primaryLabel": "v_orders.customer_id"
+    },
+    {
+      "description": "lineage.description.viewLikely",
+      "item": {
+        "confidence": "likely",
+        "direction": "reference",
+        "id": "i2",
+        "kind": "viewReference",
+        "table": "v_orders",
+        "title": "title-c"
+      },
+      "kindLabel": "lineage.kind.viewReference",
+      "prefillColumn": "id",
+      "primaryLabel": "v_orders.id"
+    },
+    {
+      "description": "lineage.description.viewPossible",
+      "item": {
+        "confidence": "possible",
+        "direction": "reference",
+        "id": "i3",
+        "kind": "viewReference",
+        "table": "v_names",
+        "title": "title-d"
+      },
+      "kindLabel": "lineage.kind.viewReference",
+      "prefillColumn": "customer_id",
+      "primaryLabel": "v_names.customer_id"
+    },
+    {
+      "description": "lineage.description.viewPossible",
+      "item": {
+        "confidence": "possible",
+        "direction": "reference",
+        "id": "i3",
+        "kind": "viewReference",
+        "table": "v_names",
+        "title": "title-d"
+      },
+      "kindLabel": "lineage.kind.viewReference",
+      "prefillColumn": "id",
+      "primaryLabel": "v_names.id"
+    },
+    {
+      "description": "lineage.description.historyLikely",
+      "item": {
+        "confidence": "likely",
+        "direction": "reference",
+        "id": "i4",
+        "kind": "historyReference",
+        "title": "title-e"
+      },
+      "kindLabel": "lineage.kind.historyReference",
+      "prefillColumn": "customer_id",
+      "primaryLabel": "lineage.queryHistory"
+    },
+    {
+      "description": "lineage.description.historyLikely",
+      "item": {
+        "confidence": "likely",
+        "direction": "reference",
+        "id": "i4",
+        "kind": "historyReference",
+        "title": "title-e"
+      },
+      "kindLabel": "lineage.kind.historyReference",
+      "prefillColumn": "id",
+      "primaryLabel": "lineage.queryHistory"
+    },
+    {
+      "description": "lineage.description.historyPossible",
+      "item": {
+        "confidence": "possible",
+        "direction": "reference",
+        "id": "i5",
+        "kind": "historyReference",
+        "title": "title-f"
+      },
+      "kindLabel": "lineage.kind.historyReference",
+      "prefillColumn": "customer_id",
+      "primaryLabel": "lineage.queryHistory"
+    },
+    {
+      "description": "lineage.description.historyPossible",
+      "item": {
+        "confidence": "possible",
+        "direction": "reference",
+        "id": "i5",
+        "kind": "historyReference",
+        "title": "title-f"
+      },
+      "kindLabel": "lineage.kind.historyReference",
+      "prefillColumn": "id",
+      "primaryLabel": "lineage.queryHistory"
+    },
+    {
+      "description": "lineage.description.sameName",
+      "item": {
+        "column": "customer_id",
+        "confidence": "possible",
+        "direction": "reference",
+        "id": "i6",
+        "kind": "sameName",
+        "table": "t1",
+        "title": "title-g"
+      },
+      "kindLabel": "lineage.kind.sameName",
+      "prefillColumn": "customer_id",
+      "primaryLabel": "t1.customer_id"
+    },
+    {
+      "description": "lineage.description.sameName",
+      "item": {
+        "column": "customer_id",
+        "confidence": "possible",
+        "direction": "reference",
+        "id": "i6",
+        "kind": "sameName",
+        "table": "t1",
+        "title": "title-g"
+      },
+      "kindLabel": "lineage.kind.sameName",
+      "prefillColumn": "id",
+      "primaryLabel": "t1.customer_id"
+    },
+    {
+      "description": "lineage.description.sameName",
+      "item": {
+        "column": "",
+        "confidence": "possible",
+        "direction": "reference",
+        "id": "i7",
+        "kind": "sameName",
+        "table": "t2",
+        "title": "title-h"
+      },
+      "kindLabel": "lineage.kind.sameName",
+      "prefillColumn": "customer_id",
+      "primaryLabel": "t2.customer_id"
+    },
+    {
+      "description": "lineage.description.sameName",
+      "item": {
+        "column": "",
+        "confidence": "possible",
+        "direction": "reference",
+        "id": "i7",
+        "kind": "sameName",
+        "table": "t2",
+        "title": "title-h"
+      },
+      "kindLabel": "lineage.kind.sameName",
+      "prefillColumn": "id",
+      "primaryLabel": "t2.id"
+    },
+    {
+      "description": "lineage.description.sameName",
+      "item": {
+        "column": "x",
+        "confidence": "possible",
+        "direction": "reference",
+        "id": "i8",
+        "kind": "sameName",
+        "table": "",
+        "title": "title-i"
+      },
+      "kindLabel": "lineage.kind.sameName",
+      "prefillColumn": "customer_id",
+      "primaryLabel": "title-i"
+    },
+    {
+      "description": "lineage.description.sameName",
+      "item": {
+        "column": "x",
+        "confidence": "possible",
+        "direction": "reference",
+        "id": "i8",
+        "kind": "sameName",
+        "table": "",
+        "title": "title-i"
+      },
+      "kindLabel": "lineage.kind.sameName",
+      "prefillColumn": "id",
+      "primaryLabel": "title-i"
+    },
+    {
+      "description": "lineage.description.foreignKeyOutgoing|undefined.undefined",
+      "item": {
+        "confidence": "certain",
+        "direction": "outgoing",
+        "id": "i9",
+        "kind": "foreignKey",
+        "title": "title-j"
+      },
+      "kindLabel": "lineage.kind.foreignKey",
+      "prefillColumn": "customer_id",
+      "primaryLabel": "title-j"
+    },
+    {
+      "description": "lineage.description.foreignKeyOutgoing|undefined.undefined",
+      "item": {
+        "confidence": "certain",
+        "direction": "outgoing",
+        "id": "i9",
+        "kind": "foreignKey",
+        "title": "title-j"
+      },
+      "kindLabel": "lineage.kind.foreignKey",
+      "prefillColumn": "id",
+      "primaryLabel": "title-j"
+    }
+  ],
+  "prioritize": [
+    {
+      "names": [
+        "a",
+        "b",
+        "orders",
+        "c"
+      ],
+      "result": [
+        "orders",
+        "a",
+        "b",
+        "c"
+      ],
+      "target": "orders"
+    },
+    {
+      "names": [
+        "orders",
+        "a",
+        "b"
+      ],
+      "result": [
+        "orders",
+        "a",
+        "b"
+      ],
+      "target": "orders"
+    },
+    {
+      "names": [
+        "a",
+        "b"
+      ],
+      "result": [
+        "a",
+        "b"
+      ],
+      "target": "orders"
+    },
+    {
+      "names": [
+        "a",
+        "Orders",
+        "orders",
+        "orders",
+        "z"
+      ],
+      "result": [
+        "orders",
+        "orders",
+        "a",
+        "Orders",
+        "z"
+      ],
+      "target": "orders"
+    },
+    {
+      "names": [],
+      "result": [],
+      "target": "orders"
+    }
+  ],
+  "rank": [
+    {
+      "confidence": "certain",
+      "kind": "foreignKey",
+      "result": 0
+    },
+    {
+      "confidence": "likely",
+      "kind": "foreignKey",
+      "result": 10
+    },
+    {
+      "confidence": "possible",
+      "kind": "foreignKey",
+      "result": 20
+    },
+    {
+      "confidence": "certain",
+      "kind": "viewReference",
+      "result": 1
+    },
+    {
+      "confidence": "likely",
+      "kind": "viewReference",
+      "result": 11
+    },
+    {
+      "confidence": "possible",
+      "kind": "viewReference",
+      "result": 21
+    },
+    {
+      "confidence": "certain",
+      "kind": "historyReference",
+      "result": 2
+    },
+    {
+      "confidence": "likely",
+      "kind": "historyReference",
+      "result": 12
+    },
+    {
+      "confidence": "possible",
+      "kind": "historyReference",
+      "result": 22
+    },
+    {
+      "confidence": "certain",
+      "kind": "sameName",
+      "result": 3
+    },
+    {
+      "confidence": "likely",
+      "kind": "sameName",
+      "result": 13
+    },
+    {
+      "confidence": "possible",
+      "kind": "sameName",
+      "result": 23
+    }
+  ],
+  "snippet": [
+    {
+      "needle": "customer_id",
+      "result": "customer_id FROM orders",
+      "sql": "customer_id FROM orders"
+    },
+    {
+      "needle": "customer_id",
+      "result": "SELECT FROM orders WHERE customer_id",
+      "sql": "SELECT FROM orders WHERE customer_id"
+    },
+    {
+      "needle": "customer_id",
+      "result": "SELECT customer_id FROM orders",
+      "sql": "SELECT customer_id FROM orders"
+    },
+    {
+      "needle": "customer_id",
+      "result": "naïve 😀 customer_id",
+      "sql": "naïve 😀 customer_id"
+    },
+    {
+      "needle": "customer_id",
+      "result": "...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx customer_id yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy...",
+      "sql": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx customer_id yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+    },
+    {
+      "needle": "customer_id",
+      "result": "...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxcustomer_idyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy...",
+      "sql": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxcustomer_idyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+    },
+    {
+      "needle": "customer_id",
+      "result": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxcustomer_idyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "sql": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxcustomer_idyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+    },
+    {
+      "needle": "customer_id",
+      "result": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxcustomer_idyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy...",
+      "sql": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxcustomer_idyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+    },
+    {
+      "needle": "customer_id",
+      "result": "...�😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀 customer_id éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+      "sql": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀 customer_id éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"
+    },
+    {
+      "needle": "customer_id",
+      "result": "...😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀customer_id",
+      "sql": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀customer_id"
+    },
+    {
+      "needle": "customer_id",
+      "result": "customer_id😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀...",
+      "sql": "customer_id😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+    },
+    {
+      "needle": "customer_id",
+      "result": "SELECT CUSTOMER_ID FROM t",
+      "sql": "SELECT CUSTOMER_ID FROM t"
+    },
+    {
+      "needle": "CUSTOMER_ID",
+      "result": "SELECT customer_id FROM t",
+      "sql": "SELECT customer_id FROM t"
+    },
+    {
+      "needle": "customer_id",
+      "result": "SELECT 1",
+      "sql": "SELECT 1"
+    },
+    {
+      "needle": "customer_id",
+      "result": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "sql": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    },
+    {
+      "needle": "customer_id",
+      "result": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+      "sql": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+    },
+    {
+      "needle": "😀",
+      "result": "ab😀cd",
+      "sql": "ab😀cd"
+    },
+    {
+      "needle": "customer_id",
+      "result": "",
+      "sql": ""
+    },
+    {
+      "needle": "",
+      "result": "abc",
+      "sql": "abc"
+    },
+    {
+      "needle": "customer_id",
+      "result": "İstanbul customer_id",
+      "sql": "İstanbul customer_id"
+    },
+    {
+      "needle": "customer_id",
+      "result": "...yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "sql": "İİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİ customer_id yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+    },
+    {
+      "needle": "customer_id",
+      "result": "SELECT\n  customer_id\nFROM\n  orders",
+      "sql": "SELECT\n  customer_id\nFROM\n  orders"
+    }
+  ],
+  "sourceHashes": {
+    "FieldLineageDialog.vue#filteredItems": "78cfb30b5fa9e7c33646280537b880d074e7356f7cd43e62d221e7fd64606254",
+    "FieldLineageDialog.vue#itemDescription": "b5e3b3a5fdf49f901875177664f7ec658cc7af91c29ff25c3feead5201de2a94",
+    "FieldLineageDialog.vue#itemKindLabel": "84655757bdadb36cfd74a1686da2493ab16d1be143d343ab82ef76f987428bff",
+    "FieldLineageDialog.vue#itemOpenTarget": "15b59b8fb88531c063f97b0537c5f732382442c8f3b8043c7f8059ed2bee0e88",
+    "FieldLineageDialog.vue#itemPrimaryLabel": "537b9ded6f9097fcadc854327367da40ada542cad0fa710db84ebc11958a5730",
+    "FieldLineageDialog.vue#itemRank": "04f37bee4f2712175339ce512a5aab26c712a24e6c55150ec68bf90d6df4ebff",
+    "FieldLineageDialog.vue#prioritizeTargetTable": "912cbad0a848a94a85495e3e07bd7dd4e2d8cdc2ffd471b3cf0a6287111056d6",
+    "lib/diagram/__tests__/fieldLineage.spec.ts": "8a0b37b1ed8fa7b1fc2401a2c511b2241ed5c22926283feede85a55f9574de3b",
+    "lib/diagram/fieldLineage.ts": "6d9db94efadd74d85085e105547e07a9e7426a3caa677ba0ce04cf46b5a9a202"
+  }
+}

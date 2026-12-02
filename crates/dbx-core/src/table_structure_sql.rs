@@ -19,6 +19,12 @@ mod tests;
 
 pub use column_alter::build_single_column_alter_sql;
 pub use create_table::build_create_table_sql;
+pub use dialect::{
+    capabilities_for as table_structure_capabilities,
+    capabilities_for_connection as table_structure_capabilities_for_connection,
+    dialect_label as structure_dialect_label, postgres_major_version, AlterStrategy, StructureDialect,
+    TableStructureCapabilities,
+};
 pub use owner::build_table_owner_change_sql;
 pub use sqlite_rebuild::{apply_sqlite_table_structure_change, preview_sqlite_table_structure_change};
 pub use types::*;

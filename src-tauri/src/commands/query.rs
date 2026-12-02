@@ -1,27 +1,15 @@
 use std::sync::Arc;
-use std::time::{Duration, Instant};
-use tauri::{AppHandle, Emitter, State};
+use std::time::Duration;
+use tauri::{AppHandle, State};
 
+use crate::app_events::TauriEventSink;
 use crate::commands::connection::AppState;
+use dbx_app::query::{ExecuteMultiRequest, ExecuteQueryRequest};
 use dbx_core::backend_error::BackendError;
 use dbx_core::db;
 use dbx_core::models::connection::DatabaseType;
 use dbx_core::query_cancel::RunningTaskMetadata;
 use dbx_core::sql::split_sql_statements;
-
-#[derive(Clone, serde::Serialize)]
-#[serde(rename_all = "camelCase")]
-struct ExecuteMultiProgress {
-    execution_id: String,
-    statement_index: usize,
-    completed: usize,
-    total: usize,
-    success: bool,
-    execution_time_ms: u128,
-    affected_rows: u64,
-    #[serde(skip_serializing_if = "Option::is_none")]
-    error: Option<BackendError>,
-}
 
 #[derive(Debug, serde::Serialize)]
 #[serde(untagged)]
@@ -49,43 +37,23 @@ pub async fn execute_query(
     timeout_secs: Option<u64>,
     execution_mode: Option<dbx_core::query::QueryExecutionMode>,
 ) -> Result<db::QueryResult, BackendError> {
-    let execution_id = execution_id.filter(|id| !id.trim().is_empty());
-    let registered_query = execution_id.as_ref().map(|id| {
-        state.running_queries.register_task(
-            id.clone(),
-            RunningTaskMetadata::query(connection_id.clone(), database.clone(), client_session_id.clone()),
-        )
-    });
-    let cancel_token = registered_query.as_ref().map(|query| query.token());
-
-    let result = dbx_core::query::execute_sql_statement_with_options_typed(
-        &state,
-        &connection_id,
-        &database,
-        &sql,
-        schema.as_deref(),
-        cancel_token,
-        dbx_core::query::QueryExecutionOptions {
-            max_rows,
-            fetch_size,
-            page_size,
-            row_offset,
-            catalog,
-            result_session_id,
-            client_session_id,
-            timeout_secs,
-            execution_id,
-            execution_mode: execution_mode.unwrap_or_default(),
-            ..Default::default()
-        },
-    )
-    .await;
-
-    if let Some(registered_query) = registered_query {
-        registered_query.finish(&result);
-    }
-
-    result.map_err(dbx_core::query::QueryExecutionError::into_backend_error)
+    let request = ExecuteQueryRequest {
+        connection_id,
+        database,
+        sql,
+        schema,
+        catalog,
+        execution_id,
+        max_rows,
+        fetch_size,
+        page_size,
+        row_offset,
+        result_session_id,
+        client_session_id,
+        timeout_secs,
+        execution_mode,
+    };
+    dbx_app::query::execute_query(state.inner(), request).await
 }
 
 #[tauri::command]
@@ -194,99 +162,33 @@ pub async fn execute_multi(
     continue_on_error: Option<bool>,
     execution_mode: Option<dbx_core::query::QueryExecutionMode>,
 ) -> Result<Vec<dbx_core::query::ExecuteMultiResult>, BackendError> {
-    let execution_id = execution_id.filter(|id| !id.trim().is_empty());
-    let registered_query = execution_id.as_ref().map(|id| {
-        state.running_queries.register_task(
-            id.clone(),
-            RunningTaskMetadata::query(connection_id.clone(), database.clone(), client_session_id.clone()),
-        )
-    });
-    let cancel_token = registered_query.as_ref().map(|query| query.token());
-    let progress = execution_id.as_ref().map(|execution_id| {
-        let app = app.clone();
-        let execution_id = execution_id.clone();
-        Arc::new(move |progress: dbx_core::query::ExecuteMultiProgress| {
-            let _ = app.emit(
-                "query-batch-progress",
-                ExecuteMultiProgress {
-                    execution_id: execution_id.clone(),
-                    statement_index: progress.statement_index,
-                    completed: progress.completed,
-                    total: progress.total,
-                    success: progress.success,
-                    execution_time_ms: progress.execution_time_ms,
-                    affected_rows: progress.affected_rows,
-                    error: progress.error,
-                },
-            );
-        }) as dbx_core::query::ExecuteMultiProgressCallback
-    });
-    let trace_id = execution_id.as_deref().unwrap_or("no-execution-id").to_string();
-    let started_at = Instant::now();
-    dbx_core::sql_diagnostics::debug_sql("query:execute_multi:start", &sql);
-    log::info!(
-        "[query][execute_multi:start] trace_id={} connection_id={} database={} schema={:?}",
-        trace_id,
+    let request = ExecuteMultiRequest {
         connection_id,
         database,
-        schema
-    );
-
-    let result = dbx_core::query::execute_multi_core_with_options_for_client_and_progress_typed(
-        &state,
-        &connection_id,
-        &database,
-        &sql,
-        schema.as_deref(),
-        cancel_token,
-        dbx_core::query::QueryExecutionOptions {
-            max_rows,
-            fetch_size,
-            page_size,
-            row_offset,
-            max_result_bytes,
-            result_key_columns: result_key_columns.unwrap_or_default(),
-            table_data_preview: table_data_preview.unwrap_or(false),
-            catalog,
-            result_session_id,
-            client_session_id,
-            timeout_secs,
-            await_cancel_completion: false,
-            execution_id,
-            use_transaction,
-            continue_on_error: continue_on_error.unwrap_or(false),
-            execution_mode: execution_mode.unwrap_or_default(),
-        },
-        progress,
-    )
-    .await;
-    match &result {
-        Ok(results) => log::info!(
-            "[query][execute_multi:done] trace_id={} elapsed_ms={} result_count={} row_counts={:?} backend_execution_times_ms={:?}",
-            trace_id,
-            started_at.elapsed().as_millis(),
-            results.len(),
-            results.iter().map(|result| result.result.rows.len()).collect::<Vec<_>>(),
-            results.iter().map(|result| result.result.execution_time_ms).collect::<Vec<_>>()
-        ),
-        Err(error) => log::error!(
-            "[query][execute_multi:error] trace_id={} elapsed_ms={} error={}",
-            trace_id,
-            started_at.elapsed().as_millis(),
-            error
-        ),
-    }
-
-    if let Some(registered_query) = registered_query {
-        registered_query.finish(&result);
-    }
-
-    result.map_err(dbx_core::query::QueryExecutionError::into_backend_error)
+        sql,
+        schema,
+        catalog,
+        execution_id,
+        max_rows,
+        fetch_size,
+        page_size,
+        row_offset,
+        max_result_bytes,
+        result_key_columns,
+        table_data_preview,
+        result_session_id,
+        client_session_id,
+        timeout_secs,
+        use_transaction,
+        continue_on_error,
+        execution_mode,
+    };
+    dbx_app::query::execute_multi(state.inner(), request, Arc::new(TauriEventSink(app))).await
 }
 
 #[tauri::command]
 pub async fn cancel_query(state: State<'_, Arc<AppState>>, execution_id: String) -> Result<bool, String> {
-    Ok(state.running_queries.cancel(&execution_id))
+    Ok(dbx_app::query::cancel_query(state.inner(), &execution_id).await)
 }
 
 #[tauri::command]

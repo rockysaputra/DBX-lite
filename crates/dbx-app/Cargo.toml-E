@@ -1,0 +1,24 @@
+[package]
+name = "dbx-app"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+publish = false
+description = "UI-agnostic service layer shared by the Tauri and GPUI front ends"
+
+[features]
+mq-admin = ["dbx-core/mq-admin"]
+
+[dependencies]
+dbx-core = { path = "../dbx-core", default-features = false }
+serde = { version = "=1.0.229", features = ["derive"] }
+serde_json = "=1.0.151"
+futures = "=0.3.34"
+log = "=0.4.33"
+tokio = { version = "=1.53.1", features = ["rt-multi-thread", "macros"] }
+
+[dev-dependencies]
+# Tests open local SQLite files; macOS system SQLite lacks load_extension, so
+# link the same SQLite source as the Tauri `lite` build and dbx-gpui.
+dbx-core = { path = "../dbx-core", default-features = false, features = ["sqlite-multiple-ciphers"] }
+tempfile = "=3.27.0"

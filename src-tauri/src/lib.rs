@@ -1,3 +1,4 @@
+mod app_events;
 mod commands;
 mod data_dir;
 mod db;
@@ -16,6 +17,7 @@ mod webview2_recovery;
 mod window_state_guard;
 
 use commands::connection::AppState;
+use dbx_app::locale_labels::{app_menu_copy_support_info_label, app_menu_quit_label, tray_menu_labels_for_locale};
 use dbx_core::sql_dialect::dialect_loader::{register_core_dialects, DialectPluginLoader, DialectRegistry};
 use dbx_core::sql_dialect::hot_reload::DialectHotReload;
 use dbx_core::storage::{maybe_import_user_data_db, DesktopIconTheme, DesktopSettings, Storage};
@@ -208,7 +210,7 @@ fn build_app_menu<R: tauri::Runtime>(app_handle: &tauri::AppHandle<R>) -> tauri:
     let about_metadata = AboutMetadata {
         name: Some(app_name.clone()),
         version: Some(pkg_info.version.to_string()),
-        copyright: Some(commands::support_info::format_support_info_for_native_about()),
+        copyright: Some(dbx_app::support_info::format_support_info_for_native_about(env!("CARGO_PKG_VERSION"))),
         icon: Some(ABOUT_APP_ICON),
         ..Default::default()
     };
@@ -694,101 +696,6 @@ fn open_ai_config_deep_links(app: &tauri::AppHandle, links: Vec<String>) {
     show_main_window(app);
 }
 
-#[derive(Debug, Clone, Copy, PartialEq, Eq)]
-enum LocaleFamily {
-    Azerbaijani,
-    English,
-    SimplifiedChinese,
-    TraditionalChinese,
-    Japanese,
-    Korean,
-    Spanish,
-    Italian,
-    Portuguese,
-    Turkish,
-}
-
-// Mirrors the frontend language mapping in apps/desktop/src/i18n/index.ts
-// (localeFromLanguageTag) so native menus agree with the UI language.
-fn locale_family(locale: &str) -> LocaleFamily {
-    let normalized = locale.replace('_', "-").to_ascii_lowercase();
-    let is_language = |language: &str| normalized == language || normalized.starts_with(&format!("{language}-"));
-    if is_language("zh") {
-        if normalized.contains("hant")
-            || normalized.starts_with("zh-tw")
-            || normalized.starts_with("zh-hk")
-            || normalized.starts_with("zh-mo")
-        {
-            LocaleFamily::TraditionalChinese
-        } else {
-            LocaleFamily::SimplifiedChinese
-        }
-    } else if is_language("ja") {
-        LocaleFamily::Japanese
-    } else if is_language("ko") {
-        LocaleFamily::Korean
-    } else if is_language("az") {
-        LocaleFamily::Azerbaijani
-    } else if is_language("es") {
-        LocaleFamily::Spanish
-    } else if is_language("tr") {
-        LocaleFamily::Turkish
-    } else if is_language("it") {
-        LocaleFamily::Italian
-    } else if is_language("pt") {
-        LocaleFamily::Portuguese
-    } else {
-        LocaleFamily::English
-    }
-}
-
-fn tray_menu_labels_for_locale(locale: &str) -> (&'static str, &'static str) {
-    match locale_family(locale) {
-        LocaleFamily::SimplifiedChinese => ("显示 DBX", "退出 DBX"),
-        LocaleFamily::TraditionalChinese => ("顯示 DBX", "退出 DBX"),
-        LocaleFamily::Japanese => ("DBXを表示", "DBXを終了"),
-        LocaleFamily::Korean => ("DBX 표시", "DBX 종료"),
-        LocaleFamily::Azerbaijani => ("DBX-i göstər", "DBX-dən çıx"),
-        LocaleFamily::Spanish => ("Mostrar DBX", "Salir de DBX"),
-        LocaleFamily::Italian => ("Mostra DBX", "Esci da DBX"),
-        LocaleFamily::Turkish => ("DBX'i Göster", "DBX'ten Çık"),
-        LocaleFamily::Portuguese => ("Mostrar DBX", "Sair do DBX"),
-        LocaleFamily::English => ("Show DBX", "Quit DBX"),
-    }
-}
-
-// Matches the frontend supportInfoCopy translations in apps/desktop/src/i18n/locales/*.ts.
-#[cfg_attr(not(target_os = "macos"), allow(dead_code))]
-fn app_menu_copy_support_info_label(locale: &str) -> &'static str {
-    match locale_family(locale) {
-        LocaleFamily::SimplifiedChinese => "复制支持信息",
-        LocaleFamily::TraditionalChinese => "複製支援資訊",
-        LocaleFamily::Japanese => "サポート情報をコピー",
-        LocaleFamily::Korean => "지원 정보 복사",
-        LocaleFamily::Azerbaijani => "Dəstək məlumatlarını kopyala",
-        LocaleFamily::Spanish => "Copiar información",
-        LocaleFamily::Italian => "Copia informazioni",
-        LocaleFamily::Turkish => "Destek bilgilerini kopyala",
-        LocaleFamily::Portuguese => "Copiar informações",
-        LocaleFamily::English => "Copy Support Info",
-    }
-}
-
-#[cfg_attr(not(target_os = "macos"), allow(dead_code))]
-fn app_menu_quit_label(locale: &str, app_name: &str) -> String {
-    match locale_family(locale) {
-        LocaleFamily::SimplifiedChinese | LocaleFamily::TraditionalChinese => format!("退出 {app_name}"),
-        LocaleFamily::Japanese => format!("{app_name}を終了"),
-        LocaleFamily::Korean => format!("{app_name} 종료"),
-        LocaleFamily::Azerbaijani => format!("{app_name}-dən çıx"),
-        LocaleFamily::Spanish => format!("Salir de {app_name}"),
-        LocaleFamily::Italian => format!("Esci da {app_name}"),
-        LocaleFamily::Turkish => format!("{app_name} Uygulamasından Çık"),
-        LocaleFamily::Portuguese => format!("Sair do {app_name}"),
-        LocaleFamily::English => format!("Quit {app_name}"),
-    }
-}
-
 fn current_app_locale<R: tauri::Runtime, M: Manager<R>>(manager: &M) -> String {
     match manager.try_state::<AppLocaleState>() {
         Some(state) => state.get(),
@@ -967,16 +874,17 @@ pub(crate) fn apply_desktop_settings(app: &tauri::AppHandle, desktop_settings: &
 #[allow(clippy::items_after_test_module)]
 mod tests {
     use super::{
-        app_menu_copy_support_info_label, app_menu_quit_label, linux_appimage_requires_dmabuf_workaround,
-        linux_drm_driver_is_software_only, linux_drm_render_devices_from_paths, linux_nvidia_driver_from_state,
-        linux_pci_id_from_sysfs_value, linux_selected_drm_render_device, linux_uses_native_wayland,
-        linux_webkit_environment_override, linux_webkit_rendering_workarounds, native_window_decorations_override,
-        should_confirm_app_exit_request, should_enable_single_instance, should_fallback_to_native_quit,
-        should_hide_window_before_exit, should_hide_window_on_close, should_setup_desktop_tray,
-        should_show_main_window_after_setup, should_show_main_window_before_setup_tasks, startup_data_dir_mode,
-        tray_menu_labels_for_locale, uses_application_level_icon, LinuxDrmRenderDevice, LinuxNvidiaDriver,
+        linux_appimage_requires_dmabuf_workaround, linux_drm_driver_is_software_only,
+        linux_drm_render_devices_from_paths, linux_nvidia_driver_from_state, linux_pci_id_from_sysfs_value,
+        linux_selected_drm_render_device, linux_uses_native_wayland, linux_webkit_environment_override,
+        linux_webkit_rendering_workarounds, native_window_decorations_override, should_confirm_app_exit_request,
+        should_enable_single_instance, should_fallback_to_native_quit, should_hide_window_before_exit,
+        should_hide_window_on_close, should_setup_desktop_tray, should_show_main_window_after_setup,
+        should_show_main_window_before_setup_tasks, startup_data_dir_mode, uses_application_level_icon,
+        LinuxDrmRenderDevice, LinuxNvidiaDriver,
     };
     use crate::data_dir::DataDirMode;
+    use dbx_app::locale_labels::{app_menu_copy_support_info_label, app_menu_quit_label, tray_menu_labels_for_locale};
     use std::ffi::OsStr;
     use std::path::{Path, PathBuf};
 
@@ -1468,7 +1376,10 @@ pub fn run() {
         if event.id() == APP_MENU_QUIT_ID {
             request_app_close(app, "quit");
         } else if event.id() == APP_MENU_COPY_SUPPORT_INFO_ID {
-            if let Err(err) = app.clipboard().write_text(commands::support_info::format_support_info_for_clipboard()) {
+            if let Err(err) = app
+                .clipboard()
+                .write_text(dbx_app::support_info::format_support_info_for_clipboard(env!("CARGO_PKG_VERSION")))
+            {
                 log::warn!("Failed to copy support info from app menu: {err}");
             }
         }

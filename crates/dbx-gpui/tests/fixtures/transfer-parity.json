@@ -1,0 +1,6227 @@
+{
+  "crossFamilyTransferableKinds": [
+    {
+      "a": "mysql",
+      "b": "mysql",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "EVENT"
+      ]
+    },
+    {
+      "a": "mysql",
+      "b": "postgres",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "kingbase",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "gaussdb",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "kwdb",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "opengauss",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "mysql",
+      "b": "gbase",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "EVENT"
+      ]
+    },
+    {
+      "a": "postgres",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "postgres",
+      "b": "postgres",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "postgres",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "postgres",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "postgres",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "postgres",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "postgres",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "postgres",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "postgres",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "postgres",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "postgres",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "postgres",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "postgres",
+      "b": "kingbase",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "postgres",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "postgres",
+      "b": "gaussdb",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "postgres",
+      "b": "kwdb",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "postgres",
+      "b": "opengauss",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "postgres",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "postgres",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "postgres",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "postgres",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "postgres",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "postgres",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "postgres",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "postgres",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "postgres",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "kingbase",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "gaussdb",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "kwdb",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "opengauss",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "sqlite",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "postgres",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "kingbase",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "gaussdb",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "kwdb",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "opengauss",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "rqlite",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "postgres",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "kingbase",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "gaussdb",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "kwdb",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "opengauss",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "turso",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "postgres",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "kingbase",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "gaussdb",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "kwdb",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "opengauss",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "cloudflare-d1",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "postgres",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "kingbase",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "gaussdb",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "kwdb",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "opengauss",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "duckdb",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "postgres",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "kingbase",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "gaussdb",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "kwdb",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "opengauss",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "clickhouse",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "postgres",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "sqlserver",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "sqlserver",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "oracle",
+      "result": [
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "sqlserver",
+      "b": "dameng",
+      "result": [
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "sqlserver",
+      "b": "kingbase",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "gaussdb",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "kwdb",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "opengauss",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "oceanbase-oracle",
+      "result": [
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "sqlserver",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "sqlserver",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "postgres",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "kingbase",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "gaussdb",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "kwdb",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "opengauss",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "mongodb",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "postgres",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "sqlserver",
+      "result": [
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "oracle",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "oracle",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "oracle",
+      "b": "dameng",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "oracle",
+      "b": "kingbase",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "gaussdb",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "kwdb",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "opengauss",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "oceanbase-oracle",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "oracle",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "oracle",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "postgres",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "sqlserver",
+      "result": [
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "dameng",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "oracle",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "dameng",
+      "b": "dameng",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "dameng",
+      "b": "kingbase",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "gaussdb",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "kwdb",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "opengauss",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "oceanbase-oracle",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "dameng",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "dameng",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "kingbase",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "kingbase",
+      "b": "postgres",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "kingbase",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "kingbase",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "kingbase",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "kingbase",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "kingbase",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "kingbase",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "kingbase",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "kingbase",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "kingbase",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "kingbase",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "kingbase",
+      "b": "kingbase",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "kingbase",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "kingbase",
+      "b": "gaussdb",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "kingbase",
+      "b": "kwdb",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "kingbase",
+      "b": "opengauss",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "kingbase",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "kingbase",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "kingbase",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "kingbase",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "kingbase",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "kingbase",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "kingbase",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "kingbase",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "postgres",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "kingbase",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "gaussdb",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "kwdb",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "opengauss",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "goldendb",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "gaussdb",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "gaussdb",
+      "b": "postgres",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "gaussdb",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "gaussdb",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "gaussdb",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "gaussdb",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "gaussdb",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "gaussdb",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "gaussdb",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "gaussdb",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "gaussdb",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "gaussdb",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "gaussdb",
+      "b": "kingbase",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "gaussdb",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "gaussdb",
+      "b": "gaussdb",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "gaussdb",
+      "b": "kwdb",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "gaussdb",
+      "b": "opengauss",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "gaussdb",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "gaussdb",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "gaussdb",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "gaussdb",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "gaussdb",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "gaussdb",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "gaussdb",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "gaussdb",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "kwdb",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "kwdb",
+      "b": "postgres",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "kwdb",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "kwdb",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "kwdb",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "kwdb",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "kwdb",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "kwdb",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "kwdb",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "kwdb",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "kwdb",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "kwdb",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "kwdb",
+      "b": "kingbase",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "kwdb",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "kwdb",
+      "b": "gaussdb",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "kwdb",
+      "b": "kwdb",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "kwdb",
+      "b": "opengauss",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "kwdb",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "kwdb",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "kwdb",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "kwdb",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "kwdb",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "kwdb",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "kwdb",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "kwdb",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "opengauss",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "opengauss",
+      "b": "postgres",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "opengauss",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "opengauss",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "opengauss",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "opengauss",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "opengauss",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "opengauss",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "opengauss",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "opengauss",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "opengauss",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "opengauss",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "opengauss",
+      "b": "kingbase",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "opengauss",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "opengauss",
+      "b": "gaussdb",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "opengauss",
+      "b": "kwdb",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "opengauss",
+      "b": "opengauss",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "opengauss",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "opengauss",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "opengauss",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "opengauss",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "opengauss",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "opengauss",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "opengauss",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "opengauss",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "postgres",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "kingbase",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "gaussdb",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "kwdb",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "opengauss",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "questdb",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "postgres",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "sqlserver",
+      "result": [
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "oracle",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "dameng",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "kingbase",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "gaussdb",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "kwdb",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "opengauss",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "oceanbase-oracle",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "oceanbase-oracle",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "postgres",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "kingbase",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "gaussdb",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "kwdb",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "opengauss",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "hive",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "postgres",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "kingbase",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "gaussdb",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "kwdb",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "opengauss",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "argo",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "postgres",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "kingbase",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "gaussdb",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "kwdb",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "opengauss",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "kyuubi",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "postgres",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "kingbase",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "gaussdb",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "kwdb",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "opengauss",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "impala",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "mysql",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "postgres",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "kingbase",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "gaussdb",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "kwdb",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "opengauss",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "spark",
+      "b": "gbase",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "mysql",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "EVENT"
+      ]
+    },
+    {
+      "a": "gbase",
+      "b": "postgres",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "sqlite",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "rqlite",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "turso",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "cloudflare-d1",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "duckdb",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "clickhouse",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "sqlserver",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "mongodb",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "oracle",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "dameng",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "kingbase",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "goldendb",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "gaussdb",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "kwdb",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "opengauss",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "questdb",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "oceanbase-oracle",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "hive",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "argo",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "kyuubi",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "impala",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "spark",
+      "result": []
+    },
+    {
+      "a": "gbase",
+      "b": "gbase",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "EVENT"
+      ]
+    }
+  ],
+  "generatedBy": "scripts/gpui/transfer-parity.mjs",
+  "rebuildUnavailableReason": [
+    {
+      "content": "structureAndData",
+      "target": "mysql"
+    },
+    {
+      "content": "structureAndData",
+      "target": "postgres"
+    },
+    {
+      "content": "structureAndData",
+      "target": "sqlite"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "rqlite"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "turso"
+    },
+    {
+      "content": "structureAndData",
+      "target": "cloudflare-d1"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "redis"
+    },
+    {
+      "content": "structureAndData",
+      "target": "duckdb"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "clickhouse"
+    },
+    {
+      "content": "structureAndData",
+      "target": "sqlserver"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "mongodb"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "dynamodb"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "oracle"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "elasticsearch"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "easysearch"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "meilisearch"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "hbase"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "qdrant"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "chromadb"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "milvus"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "weaviate"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "doris"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "starrocks"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "manticoresearch"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "redshift"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "dameng"
+    },
+    {
+      "content": "structureAndData",
+      "target": "kingbase"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "highgo"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "uxdb"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "vastbase"
+    },
+    {
+      "content": "structureAndData",
+      "target": "goldendb"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "databend"
+    },
+    {
+      "content": "structureAndData",
+      "target": "gaussdb"
+    },
+    {
+      "content": "structureAndData",
+      "target": "kwdb"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "yashandb"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "databricks"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "saphana"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "teradata"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "vertica"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "firebird"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "exasol"
+    },
+    {
+      "content": "structureAndData",
+      "target": "opengauss"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "questdb"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "oceanbase-oracle"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "gbase"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "access"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "h2"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "snowflake"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "trino"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "prestosql"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "hive"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "argo"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "kyuubi"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "impala"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "db2"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "informix"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "neo4j"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "cassandra"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "bigquery"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "spanner"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "kylin"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "ignite"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "ignite3"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "sundb"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "oscar"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "tdengine"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "xugu"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "etcd"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "zookeeper"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "nacos"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "consul"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "mq"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "mqtt"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "iotdb"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "iris"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "influxdb"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "influxdb3"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "victoriametrics"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "jdbc"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported",
+      "target": "spark"
+    },
+    {
+      "content": "structureAndData",
+      "result": "unsupported"
+    },
+    {
+      "content": "structureOnly",
+      "target": "mysql"
+    },
+    {
+      "content": "structureOnly",
+      "target": "postgres"
+    },
+    {
+      "content": "structureOnly",
+      "target": "sqlite"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "rqlite"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "turso"
+    },
+    {
+      "content": "structureOnly",
+      "target": "cloudflare-d1"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "redis"
+    },
+    {
+      "content": "structureOnly",
+      "target": "duckdb"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "clickhouse"
+    },
+    {
+      "content": "structureOnly",
+      "target": "sqlserver"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "mongodb"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "dynamodb"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "oracle"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "elasticsearch"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "easysearch"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "meilisearch"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "hbase"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "qdrant"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "chromadb"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "milvus"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "weaviate"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "doris"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "starrocks"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "manticoresearch"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "redshift"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "dameng"
+    },
+    {
+      "content": "structureOnly",
+      "target": "kingbase"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "highgo"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "uxdb"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "vastbase"
+    },
+    {
+      "content": "structureOnly",
+      "target": "goldendb"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "databend"
+    },
+    {
+      "content": "structureOnly",
+      "target": "gaussdb"
+    },
+    {
+      "content": "structureOnly",
+      "target": "kwdb"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "yashandb"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "databricks"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "saphana"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "teradata"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "vertica"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "firebird"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "exasol"
+    },
+    {
+      "content": "structureOnly",
+      "target": "opengauss"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "questdb"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "oceanbase-oracle"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "gbase"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "access"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "h2"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "snowflake"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "trino"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "prestosql"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "hive"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "argo"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "kyuubi"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "impala"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "db2"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "informix"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "neo4j"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "cassandra"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "bigquery"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "spanner"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "kylin"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "ignite"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "ignite3"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "sundb"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "oscar"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "tdengine"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "xugu"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "etcd"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "zookeeper"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "nacos"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "consul"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "mq"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "mqtt"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "iotdb"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "iris"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "influxdb"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "influxdb3"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "victoriametrics"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "jdbc"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported",
+      "target": "spark"
+    },
+    {
+      "content": "structureOnly",
+      "result": "unsupported"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "mysql"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "postgres"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "sqlite"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "rqlite"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "turso"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "cloudflare-d1"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "redis"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "duckdb"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "clickhouse"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "sqlserver"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "mongodb"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "dynamodb"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "oracle"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "elasticsearch"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "easysearch"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "meilisearch"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "hbase"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "qdrant"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "chromadb"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "milvus"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "weaviate"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "doris"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "starrocks"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "manticoresearch"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "redshift"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "dameng"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "kingbase"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "highgo"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "uxdb"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "vastbase"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "goldendb"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "databend"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "gaussdb"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "kwdb"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "yashandb"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "databricks"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "saphana"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "teradata"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "vertica"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "firebird"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "exasol"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "opengauss"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "questdb"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "oceanbase-oracle"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "gbase"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "access"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "h2"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "snowflake"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "trino"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "prestosql"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "hive"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "argo"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "kyuubi"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "impala"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "db2"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "informix"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "neo4j"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "cassandra"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "bigquery"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "spanner"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "kylin"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "ignite"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "ignite3"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "sundb"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "oscar"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "tdengine"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "xugu"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "etcd"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "zookeeper"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "nacos"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "consul"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "mq"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "mqtt"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "iotdb"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "iris"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "influxdb"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "influxdb3"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "victoriametrics"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "jdbc"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly",
+      "target": "spark"
+    },
+    {
+      "content": "dataOnly",
+      "result": "dataOnly"
+    }
+  ],
+  "sourceHashes": {
+    "components/transfer/transferStrategy.ts": "38d55f84831cb6257fd2ab03378e651ea0f428df73ba8880003c77c987497d7b",
+    "lib/database/jdbcDialect.ts": "2ed042dde5ace329552aa0fe2145e48f8a853abebda614eb02f3e67d6db6add8",
+    "lib/database/transferObjectKinds.ts": "51442dff57dd2f3f3dc80844ffa05db5dfbe443eaba5f6bda1b1b7ceaab32e06"
+  },
+  "transferDatabaseTypeForConnection": [
+    {
+      "config": {
+        "db_type": "mysql",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "mysql"
+    },
+    {
+      "config": {
+        "db_type": "postgres",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "postgres"
+    },
+    {
+      "config": {
+        "db_type": "sqlite",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "sqlite"
+    },
+    {
+      "config": {
+        "db_type": "rqlite",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "rqlite"
+    },
+    {
+      "config": {
+        "db_type": "turso",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "turso"
+    },
+    {
+      "config": {
+        "db_type": "cloudflare-d1",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "cloudflare-d1"
+    },
+    {
+      "config": {
+        "db_type": "redis",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "redis"
+    },
+    {
+      "config": {
+        "db_type": "duckdb",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "duckdb"
+    },
+    {
+      "config": {
+        "db_type": "clickhouse",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "clickhouse"
+    },
+    {
+      "config": {
+        "db_type": "sqlserver",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "sqlserver"
+    },
+    {
+      "config": {
+        "db_type": "mongodb",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "mongodb"
+    },
+    {
+      "config": {
+        "db_type": "dynamodb",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "dynamodb"
+    },
+    {
+      "config": {
+        "db_type": "oracle",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "oracle"
+    },
+    {
+      "config": {
+        "db_type": "elasticsearch",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "elasticsearch"
+    },
+    {
+      "config": {
+        "db_type": "easysearch",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "easysearch"
+    },
+    {
+      "config": {
+        "db_type": "meilisearch",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "meilisearch"
+    },
+    {
+      "config": {
+        "db_type": "hbase",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "hbase"
+    },
+    {
+      "config": {
+        "db_type": "qdrant",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "qdrant"
+    },
+    {
+      "config": {
+        "db_type": "chromadb",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "chromadb"
+    },
+    {
+      "config": {
+        "db_type": "milvus",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "milvus"
+    },
+    {
+      "config": {
+        "db_type": "weaviate",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "weaviate"
+    },
+    {
+      "config": {
+        "db_type": "doris",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "doris"
+    },
+    {
+      "config": {
+        "db_type": "starrocks",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "starrocks"
+    },
+    {
+      "config": {
+        "db_type": "manticoresearch",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "manticoresearch"
+    },
+    {
+      "config": {
+        "db_type": "redshift",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "redshift"
+    },
+    {
+      "config": {
+        "db_type": "dameng",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "dameng"
+    },
+    {
+      "config": {
+        "db_type": "kingbase",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "kingbase"
+    },
+    {
+      "config": {
+        "db_type": "highgo",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "highgo"
+    },
+    {
+      "config": {
+        "db_type": "uxdb",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "uxdb"
+    },
+    {
+      "config": {
+        "db_type": "vastbase",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "vastbase"
+    },
+    {
+      "config": {
+        "db_type": "goldendb",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "goldendb"
+    },
+    {
+      "config": {
+        "db_type": "databend",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "databend"
+    },
+    {
+      "config": {
+        "db_type": "gaussdb",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "gaussdb"
+    },
+    {
+      "config": {
+        "db_type": "kwdb",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "kwdb"
+    },
+    {
+      "config": {
+        "db_type": "yashandb",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "yashandb"
+    },
+    {
+      "config": {
+        "db_type": "databricks",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "databricks"
+    },
+    {
+      "config": {
+        "db_type": "saphana",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "saphana"
+    },
+    {
+      "config": {
+        "db_type": "teradata",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "teradata"
+    },
+    {
+      "config": {
+        "db_type": "vertica",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "vertica"
+    },
+    {
+      "config": {
+        "db_type": "firebird",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "firebird"
+    },
+    {
+      "config": {
+        "db_type": "exasol",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "exasol"
+    },
+    {
+      "config": {
+        "db_type": "opengauss",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "opengauss"
+    },
+    {
+      "config": {
+        "db_type": "questdb",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "questdb"
+    },
+    {
+      "config": {
+        "db_type": "oceanbase-oracle",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "oceanbase-oracle"
+    },
+    {
+      "config": {
+        "db_type": "gbase",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "mysql"
+    },
+    {
+      "config": {
+        "db_type": "access",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "access"
+    },
+    {
+      "config": {
+        "db_type": "h2",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "h2"
+    },
+    {
+      "config": {
+        "db_type": "snowflake",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "snowflake"
+    },
+    {
+      "config": {
+        "db_type": "trino",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "trino"
+    },
+    {
+      "config": {
+        "db_type": "prestosql",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "prestosql"
+    },
+    {
+      "config": {
+        "db_type": "hive",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "hive"
+    },
+    {
+      "config": {
+        "db_type": "argo",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "argo"
+    },
+    {
+      "config": {
+        "db_type": "kyuubi",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "kyuubi"
+    },
+    {
+      "config": {
+        "db_type": "impala",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "impala"
+    },
+    {
+      "config": {
+        "db_type": "db2",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "db2"
+    },
+    {
+      "config": {
+        "db_type": "informix",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "informix"
+    },
+    {
+      "config": {
+        "db_type": "neo4j",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "neo4j"
+    },
+    {
+      "config": {
+        "db_type": "cassandra",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "cassandra"
+    },
+    {
+      "config": {
+        "db_type": "bigquery",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "bigquery"
+    },
+    {
+      "config": {
+        "db_type": "spanner",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "spanner"
+    },
+    {
+      "config": {
+        "db_type": "kylin",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "kylin"
+    },
+    {
+      "config": {
+        "db_type": "ignite",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "ignite"
+    },
+    {
+      "config": {
+        "db_type": "ignite3",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "ignite3"
+    },
+    {
+      "config": {
+        "db_type": "sundb",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "sundb"
+    },
+    {
+      "config": {
+        "db_type": "oscar",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "oscar"
+    },
+    {
+      "config": {
+        "db_type": "tdengine",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "tdengine"
+    },
+    {
+      "config": {
+        "db_type": "xugu",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "xugu"
+    },
+    {
+      "config": {
+        "db_type": "etcd",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "etcd"
+    },
+    {
+      "config": {
+        "db_type": "zookeeper",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "zookeeper"
+    },
+    {
+      "config": {
+        "db_type": "nacos",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "nacos"
+    },
+    {
+      "config": {
+        "db_type": "consul",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "consul"
+    },
+    {
+      "config": {
+        "db_type": "mq",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "mq"
+    },
+    {
+      "config": {
+        "db_type": "mqtt",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "mqtt"
+    },
+    {
+      "config": {
+        "db_type": "iotdb",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "iotdb"
+    },
+    {
+      "config": {
+        "db_type": "iris",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "iris"
+    },
+    {
+      "config": {
+        "db_type": "influxdb",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "influxdb"
+    },
+    {
+      "config": {
+        "db_type": "influxdb3",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "influxdb3"
+    },
+    {
+      "config": {
+        "db_type": "victoriametrics",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "victoriametrics"
+    },
+    {
+      "config": {
+        "db_type": "jdbc",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "jdbc"
+    },
+    {
+      "config": {
+        "db_type": "spark",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "spark"
+    },
+    {
+      "config": {
+        "db_type": "mysql",
+        "driver_profile": "starrocks",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "mysql"
+    },
+    {
+      "config": {
+        "db_type": "mysql",
+        "driver_profile": "doris",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "mysql"
+    },
+    {
+      "config": {
+        "db_type": "mysql",
+        "driver_profile": "selectdb",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "mysql"
+    },
+    {
+      "config": {
+        "db_type": "mysql",
+        "driver_profile": "STARROCKS",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "mysql"
+    },
+    {
+      "config": {
+        "db_type": "mysql",
+        "driver_profile": "manticore",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "mysql"
+    },
+    {
+      "config": {
+        "db_type": "gbase",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "mysql"
+    },
+    {
+      "config": {
+        "db_type": "gbase",
+        "driver_profile": "gbase8s",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "informix"
+    },
+    {
+      "config": {
+        "db_type": "jdbc",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "jdbc"
+    },
+    {
+      "config": {
+        "connection_string": "jdbc:starrocks://h:9030/db",
+        "db_type": "jdbc",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "jdbc"
+    },
+    {
+      "config": {
+        "connection_string": "jdbc:mysql://h/db",
+        "db_type": "jdbc",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "mysql"
+    },
+    {
+      "config": {
+        "connection_string": "jdbc:oracle:thin:@h:1521/x",
+        "db_type": "jdbc",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "oracle"
+    },
+    {
+      "config": {
+        "db_type": "jdbc",
+        "driver_label": "Apache Doris",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "jdbc"
+    },
+    {
+      "config": {
+        "connection_string": "jdbc:postgresql://h/db",
+        "db_type": "jdbc",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "postgres"
+    },
+    {
+      "config": {
+        "connection_string": "jdbc:gbasedbt-sqli://h",
+        "db_type": "jdbc",
+        "driver_profile": "gbase8s",
+        "host": "db.example.com",
+        "id": "c1",
+        "name": "Conn",
+        "password": "",
+        "port": 1,
+        "username": "root"
+      },
+      "result": "jdbc"
+    }
+  ],
+  "transferObjectKindsForDatabase": [
+    {
+      "db": "mysql",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "EVENT"
+      ]
+    },
+    {
+      "db": "postgres",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "db": "sqlite",
+      "result": [
+        "TABLE"
+      ]
+    },
+    {
+      "db": "rqlite",
+      "result": [
+        "TABLE"
+      ]
+    },
+    {
+      "db": "turso",
+      "result": [
+        "TABLE"
+      ]
+    },
+    {
+      "db": "cloudflare-d1",
+      "result": [
+        "TABLE"
+      ]
+    },
+    {
+      "db": "redis",
+      "result": []
+    },
+    {
+      "db": "duckdb",
+      "result": [
+        "TABLE"
+      ]
+    },
+    {
+      "db": "clickhouse",
+      "result": [
+        "TABLE"
+      ]
+    },
+    {
+      "db": "sqlserver",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "db": "mongodb",
+      "result": [
+        "TABLE"
+      ]
+    },
+    {
+      "db": "dynamodb",
+      "result": []
+    },
+    {
+      "db": "oracle",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "db": "elasticsearch",
+      "result": []
+    },
+    {
+      "db": "easysearch",
+      "result": []
+    },
+    {
+      "db": "meilisearch",
+      "result": []
+    },
+    {
+      "db": "hbase",
+      "result": []
+    },
+    {
+      "db": "qdrant",
+      "result": []
+    },
+    {
+      "db": "chromadb",
+      "result": []
+    },
+    {
+      "db": "milvus",
+      "result": []
+    },
+    {
+      "db": "weaviate",
+      "result": []
+    },
+    {
+      "db": "doris",
+      "result": []
+    },
+    {
+      "db": "starrocks",
+      "result": []
+    },
+    {
+      "db": "manticoresearch",
+      "result": []
+    },
+    {
+      "db": "redshift",
+      "result": []
+    },
+    {
+      "db": "dameng",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "db": "kingbase",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "db": "highgo",
+      "result": []
+    },
+    {
+      "db": "uxdb",
+      "result": []
+    },
+    {
+      "db": "vastbase",
+      "result": []
+    },
+    {
+      "db": "goldendb",
+      "result": [
+        "TABLE"
+      ]
+    },
+    {
+      "db": "databend",
+      "result": []
+    },
+    {
+      "db": "gaussdb",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "db": "kwdb",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "db": "yashandb",
+      "result": []
+    },
+    {
+      "db": "databricks",
+      "result": []
+    },
+    {
+      "db": "saphana",
+      "result": []
+    },
+    {
+      "db": "teradata",
+      "result": []
+    },
+    {
+      "db": "vertica",
+      "result": []
+    },
+    {
+      "db": "firebird",
+      "result": []
+    },
+    {
+      "db": "exasol",
+      "result": []
+    },
+    {
+      "db": "opengauss",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "db": "questdb",
+      "result": [
+        "TABLE"
+      ]
+    },
+    {
+      "db": "oceanbase-oracle",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "MATERIALIZED_VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "SEQUENCE"
+      ]
+    },
+    {
+      "db": "gbase",
+      "result": [
+        "TABLE",
+        "VIEW",
+        "PROCEDURE",
+        "FUNCTION",
+        "TRIGGER",
+        "EVENT"
+      ]
+    },
+    {
+      "db": "access",
+      "result": []
+    },
+    {
+      "db": "h2",
+      "result": []
+    },
+    {
+      "db": "snowflake",
+      "result": []
+    },
+    {
+      "db": "trino",
+      "result": []
+    },
+    {
+      "db": "prestosql",
+      "result": []
+    },
+    {
+      "db": "hive",
+      "result": [
+        "TABLE"
+      ]
+    },
+    {
+      "db": "argo",
+      "result": [
+        "TABLE"
+      ]
+    },
+    {
+      "db": "kyuubi",
+      "result": [
+        "TABLE"
+      ]
+    },
+    {
+      "db": "impala",
+      "result": [
+        "TABLE"
+      ]
+    },
+    {
+      "db": "db2",
+      "result": []
+    },
+    {
+      "db": "informix",
+      "result": []
+    },
+    {
+      "db": "neo4j",
+      "result": []
+    },
+    {
+      "db": "cassandra",
+      "result": []
+    },
+    {
+      "db": "bigquery",
+      "result": []
+    },
+    {
+      "db": "spanner",
+      "result": []
+    },
+    {
+      "db": "kylin",
+      "result": []
+    },
+    {
+      "db": "ignite",
+      "result": []
+    },
+    {
+      "db": "ignite3",
+      "result": []
+    },
+    {
+      "db": "sundb",
+      "result": []
+    },
+    {
+      "db": "oscar",
+      "result": []
+    },
+    {
+      "db": "tdengine",
+      "result": []
+    },
+    {
+      "db": "xugu",
+      "result": []
+    },
+    {
+      "db": "etcd",
+      "result": []
+    },
+    {
+      "db": "zookeeper",
+      "result": []
+    },
+    {
+      "db": "nacos",
+      "result": []
+    },
+    {
+      "db": "consul",
+      "result": []
+    },
+    {
+      "db": "mq",
+      "result": []
+    },
+    {
+      "db": "mqtt",
+      "result": []
+    },
+    {
+      "db": "iotdb",
+      "result": []
+    },
+    {
+      "db": "iris",
+      "result": []
+    },
+    {
+      "db": "influxdb",
+      "result": []
+    },
+    {
+      "db": "influxdb3",
+      "result": []
+    },
+    {
+      "db": "victoriametrics",
+      "result": []
+    },
+    {
+      "db": "jdbc",
+      "result": []
+    },
+    {
+      "db": "spark",
+      "result": [
+        "TABLE"
+      ]
+    },
+    {
+      "result": []
+    }
+  ]
+}

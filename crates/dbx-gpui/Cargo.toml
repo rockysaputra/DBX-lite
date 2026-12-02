@@ -1,0 +1,79 @@
+[package]
+name = "dbx-gpui"
+version = "0.6.11"
+edition = "2021"
+license = "Apache-2.0"
+publish = false
+default-run = "dbx-gpui"
+
+[dependencies]
+# Same dbx-core feature set as the Tauri `lite` build.
+dbx-core = { path = "../dbx-core", default-features = false, features = ["dynamodb", "sqlite-multiple-ciphers", "system-fonts"] }
+dbx-app = { path = "../dbx-app", default-features = false }
+tokio = { version = "1", features = ["rt-multi-thread", "sync", "time"] }
+serde_json = "1.0"
+# GPUI Kit is the upstream one-dependency entry point: it pins the matching
+# GPUI (`gpui-pre` =0.3.11, needs Rust >= 1.95) and re-exports it as
+# `gpui_kit::*`, with gpui-component 0.9 at `gpui_kit::component`. Its platform
+# crate enables `runtime_shaders` (Metal shaders compile at launch, so the build
+# does not need the separately downloaded Xcode Metal Toolchain).
+# `tree-sitter-sql` registers only the SQL grammar (tree-sitter-sequel) with
+# the highlighter, instead of `tree-sitter-languages` (~35 grammars).
+gpui-kit = { version = "=0.9.0", features = ["tree-sitter-sql"] }
+# gpui-component's CompletionProvider speaks lsp-types (not re-exported).
+lsp-types = "=0.97.0"
+# SyntaxHighlighter::update takes tree-sitter's InputEdit (not re-exported); same version gpui-component pins.
+tree-sitter = "=0.26.13"
+dirs = "=6.0.0"
+futures = "0.3"
+# Debug logs of the document browser (ids and counts only); the version dbx-app already pins in Cargo.lock.
+log = "=0.4.33"
+# System UI language for first-run locale detection.
+sys-locale = "=0.3.2"
+# Read-only import of the Tauri build's WebKit localStorage (features unify with dbx-core's).
+rusqlite = { version = "=0.32.1", default-features = false, features = ["backup", "serialize"] }
+tempfile = "=3.27.0"
+sha2 = "=0.10.9"
+# Duplicated connection ids (Vue `uuid()`); the version dbx-core already resolves.
+uuid = { version = "=1.24.0", features = ["v4"] }
+# Connection URL parsing (WHATWG `new URL`, `URLSearchParams`) and the Vue helpers' regexes (versions already in Cargo.lock).
+url = "=2.5.8"
+regex = "=1.13.1"
+serde = { version = "=1.0.229", features = ["derive"] }
+# SQL formatter engine (P2.8 Ruling Q1): QuickJS runs the bundled Vue formatter
+# (assets/sql-format/bundle.js) on a lazily started `sql-format` thread.
+rquickjs = { version = "=0.14.0", default-features = false, features = ["std"] }
+# Sidebar name collation (Intl.Collator base sensitivity): NFD, then combining marks dropped (already in Cargo.lock).
+unicode-normalization = "=0.1.25"
+# Connection import (P2.8 Task 10c): the configCrypto format (PBKDF2-SHA256 + AES-256-GCM), the Navicat /
+# DBeaver credential ciphers (AES-128-CBC) and the Navicat / DataGrip XML files. All versions are already in Cargo.lock.
+aes = "=0.8.4"
+aes-gcm = "=0.10.3"
+base64 = "=0.22.1"
+# Redis value codecs (P5.3 T2): gzip / zlib / raw deflate decoding; the version dbx-core already resolves (Cargo.lock).
+flate2 = "=1.1.9"
+cbc = "=0.1.2"
+pbkdf2 = "=0.12.2"
+roxmltree = "=0.20.0"
+# Canvas strokes with round caps and joins (EPD:229): StrokeOptions takes lyon LineCap / LineJoin, which gpui does not re-export (already in Cargo.lock at this version).
+lyon = "=1.0.19"
+# ER diagram PNG export (P4.5 T7): rasterises the exported SVG; text and system fonts so labels render (already in Cargo.lock at this version).
+resvg = { version = "=0.46.0", default-features = false, features = ["text", "system-fonts"] }
+
+# Importer: secrets from the Tauri dbx.db go to the Keychain (already in Cargo.lock).
+[target.'cfg(target_os = "macos")'.dependencies]
+security-framework = "=3.7.0"
+# About panel, native menu fix-ups and window hiding (versions gpui-pre-macos 0.3.11 resolves).
+objc2 = "=0.6.4"
+objc2-app-kit = { version = "=0.3.2", default-features = false, features = ["std", "NSApplication", "NSButton", "NSControl", "NSImage", "NSMenu", "NSMenuItem", "NSResponder", "NSView", "NSWindow", "NSWorkspace"] }
+objc2-foundation = { version = "=0.3.2", default-features = false, features = ["std", "NSData", "NSDate", "NSDictionary", "NSString", "NSTimeZone"] }
+# NSWindow behind a GPUI window (traffic-light measurement); the version gpui-pre resolves.
+raw-window-handle = "=0.6.2"
+
+[dev-dependencies]
+gpui-kit = { version = "=0.9.0", features = ["tree-sitter-sql", "test-support"] }
+
+# The owner's read-only importer from the Tauri Lite build (Task 16).
+[[bin]]
+name = "dbx-gpui-import"
+path = "src/bin/dbx-gpui-import.rs"

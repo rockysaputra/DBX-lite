@@ -348,6 +348,9 @@ pub struct AppState {
     pub write_unlock_windows: crate::write_unlock::WriteUnlockWindows,
     metadata_gates: Arc<Mutex<HashMap<String, Arc<Semaphore>>>>,
     mongo_oidc_browser_opener: std::sync::RwLock<Option<MongoOidcBrowserOpener>>,
+    /// Host-supplied tunnel profiles (secrets resolved from the OS keychain). When `Some`,
+    /// replaces `storage.load_tunnel_profiles()` in `resolved_transport_layers`.
+    tunnel_profiles_override: RwLock<Option<Vec<TransportLayerConfig>>>,
     #[cfg(feature = "mq-admin")]
     pub mq_registry: crate::mq::MqAdminRegistry,
 }
@@ -1371,9 +1374,18 @@ impl AppState {
             write_unlock_windows: crate::write_unlock::WriteUnlockWindows::default(),
             metadata_gates: Arc::new(Mutex::new(HashMap::new())),
             mongo_oidc_browser_opener: std::sync::RwLock::new(None),
+            tunnel_profiles_override: RwLock::new(None),
             #[cfg(feature = "mq-admin")]
             mq_registry: crate::mq::MqAdminRegistry::new(),
         }
+    }
+
+    pub async fn set_tunnel_profiles_override(&self, profiles: Option<Vec<TransportLayerConfig>>) {
+        *self.tunnel_profiles_override.write().await = profiles;
+    }
+
+    pub async fn tunnel_profiles_override(&self) -> Option<Vec<TransportLayerConfig>> {
+        self.tunnel_profiles_override.read().await.clone()
     }
 
     pub fn set_mongo_oidc_browser_opener(&self, opener: MongoOidcBrowserOpener) {
@@ -2860,13 +2872,12 @@ impl AppState {
             return Ok(layers);
         }
 
-        let profiles: HashMap<String, TransportLayerConfig> = self
-            .storage
-            .load_tunnel_profiles()
-            .await?
-            .into_iter()
-            .map(|profile| (profile.id().to_string(), profile))
-            .collect();
+        let source = match self.tunnel_profiles_override().await {
+            Some(profiles) => profiles,
+            None => self.storage.load_tunnel_profiles().await?,
+        };
+        let profiles: HashMap<String, TransportLayerConfig> =
+            source.into_iter().map(|profile| (profile.id().to_string(), profile)).collect();
 
         layers
             .into_iter()
@@ -9329,6 +9340,50 @@ for line in sys.stdin:
                 assert_eq!(ssh.user, "deploy");
                 assert_eq!(ssh.password, "s3cret");
             }
+            other => panic!("expected ssh layer, got {other:?}"),
+        }
+
+        let _ = std::fs::remove_dir_all(dir);
+    }
+
+    #[tokio::test]
+    async fn override_profiles_are_used_by_resolved_transport_layers() {
+        let (state, dir) = test_app_state().await;
+
+        let mut stored = ssh_layer("shared-bastion", "");
+        stored.host = "bastion.example.com".to_string();
+        stored.password = String::new();
+        state.storage.save_tunnel_profiles(&[TransportLayerConfig::Ssh(stored.clone())]).await.unwrap();
+        let mut overridden = stored;
+        overridden.password = "s3cret".to_string();
+        state.set_tunnel_profiles_override(Some(vec![TransportLayerConfig::Ssh(overridden)])).await;
+
+        let mut config = mysql_config(Some("app"));
+        config.transport_layers = vec![TransportLayerConfig::Ssh(ssh_layer("layer-1", "shared-bastion"))];
+        let resolved = state.resolved_transport_layers(&config).await.unwrap();
+        match &resolved[0] {
+            TransportLayerConfig::Ssh(ssh) => assert_eq!(ssh.password, "s3cret"),
+            other => panic!("expected ssh layer, got {other:?}"),
+        }
+
+        let _ = std::fs::remove_dir_all(dir);
+    }
+
+    #[tokio::test]
+    async fn no_override_keeps_storage_behaviour() {
+        let (state, dir) = test_app_state().await;
+
+        let mut stored = ssh_layer("shared-bastion", "");
+        stored.host = "bastion.example.com".to_string();
+        stored.password = "from-storage".to_string();
+        state.storage.save_tunnel_profiles(&[TransportLayerConfig::Ssh(stored)]).await.unwrap();
+        assert!(state.tunnel_profiles_override().await.is_none());
+
+        let mut config = mysql_config(Some("app"));
+        config.transport_layers = vec![TransportLayerConfig::Ssh(ssh_layer("layer-1", "shared-bastion"))];
+        let resolved = state.resolved_transport_layers(&config).await.unwrap();
+        match &resolved[0] {
+            TransportLayerConfig::Ssh(ssh) => assert_eq!(ssh.password, "from-storage"),
             other => panic!("expected ssh layer, got {other:?}"),
         }
 

@@ -1,0 +1,3 @@
+{
+  "gpui.transfer.mongoStructureOnlyUnsupported": "MongoDB does not support structure-only transfer"
+}

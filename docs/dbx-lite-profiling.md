@@ -4,7 +4,7 @@ Use commit/version, macOS version, machine architecture, window size, display sc
 
 ## Build and launch
 
-Install Rust 1.94.1 (`rustup toolchain install 1.94.1 --profile minimal`) and Node >=22.13. Install dependencies with `npx pnpm@10.27.0 install --frozen-lockfile`.
+Install Rust 1.99.1 (`rustup toolchain install 1.99.1 --profile minimal`) and Node >=22.13. Install dependencies with `npx pnpm@10.27.0 install --frozen-lockfile`.
 
 ```
 node scripts/lite/run.mjs build

@@ -1,0 +1,905 @@
+{
+  "desktopSettings": {
+    "agent_store_dir": null,
+    "close_action_prompted": false,
+    "debug_logging_enabled": false,
+    "driver_store_dir": null,
+    "duckdb_worker_max_processes": 4,
+    "duckdb_worker_process_isolation": false,
+    "icon_theme": "default",
+    "metadata_cache_max_memory_mb": 64,
+    "plugin_store_dir": null,
+    "quit_on_close": false,
+    "saved_sql_sync_dir": null,
+    "show_tray_icon": true,
+    "sidebar_table_page_size": 1000
+  },
+  "editorSettings": {
+    "activeCustomThemeId": "default",
+    "activeDataGridTypeColorSchemeId": "auto",
+    "appCloseUnsavedTabsMode": "keep-drafts",
+    "appLayout": "classic",
+    "autoAliasTables": true,
+    "autoCalculateTotalRows": false,
+    "autoCloseBrackets": true,
+    "autoSelectActiveSidebarNode": false,
+    "backgroundImage": {
+      "blur": 0,
+      "displayMode": "fill",
+      "fileName": null,
+      "filePath": null,
+      "opacity": 0.8
+    },
+    "cellDetailDrawerWidth": 380,
+    "cellDetailJsonFormatted": false,
+    "cellDetailMetadataCollapsed": false,
+    "cellDetailPanelLayout": "bottom",
+    "clickTableNavigationTarget": "data",
+    "colorizeDataGridCellTypes": false,
+    "columnFormatters": {},
+    "columnWidthDensity": "standard",
+    "compactColumnHeaderActions": true,
+    "compactTabTitle": false,
+    "completionTriggerMode": "positional",
+    "confirmDangerousSqlExecution": true,
+    "confirmUnsavedSqlClose": true,
+    "connectTimeoutInheritConnectionIds": [],
+    "continueOnErrorOnBatch": false,
+    "csvQuoteMode": "all",
+    "customColumnFormatters": {},
+    "customThemeColors": {
+      "builtin": "#f38ba8",
+      "comment": "#6c7086",
+      "field": "#f9e2af",
+      "function": "#89dceb",
+      "keyword": "#cba6f7",
+      "number": "#fab387",
+      "operator": "#89b4fa",
+      "string": "#a6e3a1",
+      "table": "#a6e3a1",
+      "type": "#89b4fa"
+    },
+    "customThemes": [
+      {
+        "colors": {
+          "builtin": "#f38ba8",
+          "comment": "#6c7086",
+          "field": "#f9e2af",
+          "function": "#89dceb",
+          "keyword": "#cba6f7",
+          "number": "#fab387",
+          "operator": "#89b4fa",
+          "string": "#a6e3a1",
+          "table": "#a6e3a1",
+          "type": "#89b4fa"
+        },
+        "ddlColors": {
+          "addedRowBg": "#22c55e",
+          "addedRowBgAlpha": 10,
+          "modifiedCharBg": "#f59e0b",
+          "modifiedCharBgAlpha": 50,
+          "modifiedRowBg": "#eab308",
+          "modifiedRowBgAlpha": 10,
+          "removedRowBg": "#ef4444",
+          "removedRowBgAlpha": 10
+        },
+        "id": "default",
+        "name": "Custom"
+      }
+    ],
+    "dataGridAutoTransposeSingleRow": false,
+    "dataGridBooleanDisplayMode": "dropdown",
+    "dataGridCellDetailButtonVisible": true,
+    "dataGridCopyExtractor": "smart",
+    "dataGridCrosshairHighlight": false,
+    "dataGridExtractorOptions": {
+      "dsv": {
+        "columnSeparator": ",",
+        "includeColumnHeader": false,
+        "includeRowHeader": false,
+        "nullText": "",
+        "quote": "\"",
+        "quotePolicy": "minimal",
+        "rowSeparator": "\n"
+      },
+      "json": {
+        "camelCaseFieldNames": false,
+        "pretty": true
+      },
+      "sql": {
+        "excludePrimaryKeysFromInsert": false,
+        "insertMode": "merged",
+        "skipComputedColumns": true,
+        "skipGeneratedColumns": true
+      }
+    },
+    "dataGridExtractorOptionsMigrationVersion": 1,
+    "dataGridFilterEditorView": "quick",
+    "dataGridHideNullColumns": false,
+    "dataGridKeepFilterEditorExpanded": false,
+    "dataGridMultiRowTranspose": false,
+    "dataGridQuickEntry": false,
+    "dataGridRenderMode": "canvas",
+    "dataGridSearchMode": "filter",
+    "dataGridShowTransposeFieldMetadata": false,
+    "dataGridShowWhitespace": false,
+    "dataGridTextFilterPanelHeight": 168,
+    "dataGridTypeColorSchemes": [],
+    "dataTabReuseMode": "same-table",
+    "defaultAutoKeepResults": false,
+    "defaultTransactionMode": "auto",
+    "disconnectTabHandlingMode": "close-tabs",
+    "executeAllOnBlankLine": false,
+    "executeMode": "current",
+    "executeModeDefaultVersion": 1,
+    "exportBatchSize": 2000,
+    "exportRowLimit": 100000,
+    "exportRowLimitEnabled": false,
+    "externalSqlEditorMaxMb": 64,
+    "flatteningMultiLineText": false,
+    "fontFamily": "'Fira Code', 'Cascadia Code', 'Cascadia Mono', 'JetBrains Mono', monospace",
+    "fontSize": 13,
+    "formatSqlOnSqlFileSave": false,
+    "generateSqlIncludeDatabaseName": false,
+    "generateSqlQuoteIdentifiers": true,
+    "globalConnectTimeoutSecs": 10,
+    "globalDateTimeDisplayFormat": "",
+    "globalDateTimeExportFormat": "",
+    "globalDateTimeImportFormat": "",
+    "globalQueryTimeoutSecs": 60,
+    "ignoredUpdateVersion": "",
+    "infiniteScroll": false,
+    "infiniteScrollMaxRows": 5000,
+    "insertSpaceAfterCompletion": true,
+    "localFilterPopoverWidth": 360,
+    "mongoViewMode": "document",
+    "multiStatementDefaultView": "result",
+    "numericColumnRightAlign": true,
+    "objectBrowserShowCheckbox": false,
+    "objectBrowserViewMode": "list",
+    "openDataTabsNextToActive": false,
+    "openTabsRestoreMode": "all",
+    "pageSize": 100,
+    "prefillNewQueryWithSelect": true,
+    "queryExportKeysetOptimizationEnabled": true,
+    "queryResultMaxRows": 100000,
+    "queryResultMaxRowsEnabled": true,
+    "queryTimeoutInheritConnectionIds": [],
+    "redisKeyTemplates": [],
+    "refreshDdlOnOpen": false,
+    "regexMaxMatchCount": 1000,
+    "resultRunDisplayMode": "tabs",
+    "routineSourceOpenMode": "query-tab",
+    "savedSqlOpenTargetMode": "saved",
+    "selectFirstCompletionOnOpen": true,
+    "showColumnCommentsInHeader": true,
+    "showColumnTypesInHeader": true,
+    "showCurrentStatementFrame": true,
+    "showExecutionTargetPicker": false,
+    "showIndexIndicatorsInHeader": true,
+    "showInsertValueHints": true,
+    "showLineNumbers": true,
+    "showStatementRunButtons": true,
+    "showTableDdlHoverPreview": true,
+    "sidebarActivation": "single",
+    "sidebarAllowHorizontalScroll": false,
+    "sidebarBrowseObjectsOnDatabaseActivation": false,
+    "sidebarBrowseObjectsOnDatabaseActivationMigrationVersion": 1,
+    "sidebarConnectionSortMode": "manual",
+    "sidebarCopyTableNameIncludeSchema": false,
+    "sidebarCopyTableNameSeparator": "comma",
+    "sidebarFontSize": 14,
+    "sidebarGlobalSearchLocal": false,
+    "sidebarHiddenTablePrefixes": [],
+    "sidebarIndent": 16,
+    "sidebarObjectDisplay": "grouped",
+    "sidebarObjectInfoMode": "comment-inline",
+    "sidebarShowConnectionNotes": false,
+    "sidebarShowTooltips": true,
+    "sidebarTableSearchEnabled": false,
+    "sidebarTableSearchLocal": true,
+    "snippets": [
+      {
+        "body": "SELECT *\nFROM table\nLIMIT 100;",
+        "enabled": true,
+        "id": "builtin-sel",
+        "label": "select *",
+        "prefix": "sel"
+      },
+      {
+        "body": "INSERT INTO table (columns)\nVALUES (values);",
+        "enabled": true,
+        "id": "builtin-ins",
+        "label": "insert into",
+        "prefix": "ins"
+      },
+      {
+        "body": "UPDATE table\nSET column = value\nWHERE condition;",
+        "enabled": true,
+        "id": "builtin-upd",
+        "label": "update set",
+        "prefix": "upd"
+      },
+      {
+        "body": "WITH name AS (\n  SELECT columns\n  FROM table\n)\nSELECT *\nFROM name;",
+        "enabled": true,
+        "id": "builtin-cte",
+        "label": "common table expression",
+        "prefix": "cte"
+      },
+      {
+        "body": "JOIN table ON left_column = right_column",
+        "enabled": true,
+        "id": "builtin-join",
+        "label": "join",
+        "prefix": "join"
+      },
+      {
+        "body": "CASE\n  WHEN condition THEN value\n  ELSE default\nEND",
+        "enabled": true,
+        "id": "builtin-case",
+        "label": "case when",
+        "prefix": "case"
+      },
+      {
+        "body": "CREATE TABLE table (\n  column type\n);",
+        "enabled": true,
+        "id": "builtin-ct",
+        "label": "create table",
+        "prefix": "ct"
+      },
+      {
+        "body": "EXISTS (\n  SELECT 1\n  FROM table\n  WHERE condition\n)",
+        "enabled": true,
+        "id": "builtin-ex",
+        "label": "exists",
+        "prefix": "ex"
+      },
+      {
+        "body": "NOT EXISTS (\n  SELECT 1\n  FROM table\n  WHERE condition\n)",
+        "enabled": true,
+        "id": "builtin-nex",
+        "label": "not exists",
+        "prefix": "nex"
+      },
+      {
+        "body": "ALTER TABLE table\nADD COLUMN column type;",
+        "enabled": true,
+        "id": "builtin-at",
+        "label": "alter table add column",
+        "prefix": "at"
+      },
+      {
+        "body": "CREATE INDEX idx_name\nON table (column);",
+        "enabled": true,
+        "id": "builtin-ci",
+        "label": "create index",
+        "prefix": "ci"
+      }
+    ],
+    "sortCompletionColumnsAlphabetically": true,
+    "sqlFormatter": {
+      "dataTypeCase": "preserve",
+      "denseOperators": false,
+      "expressionWidth": 50,
+      "fromClauseLayout": "newLine",
+      "functionCase": "preserve",
+      "identifierCase": "preserve",
+      "indentStyle": "standard",
+      "keywordCase": "upper",
+      "linesBetweenQueries": 1,
+      "logicalOperatorNewline": "before",
+      "newlineBeforeSemicolon": false,
+      "paramTypes": null,
+      "preserveEmptyLines": false,
+      "tabWidth": 2,
+      "useTabs": false
+    },
+    "sqlSemanticDiagnosticsEnabled": false,
+    "sqlSemanticDiagnosticsMode": "auto",
+    "sqlShortcuts": [],
+    "sqlVariableSubstitutionEnabled": true,
+    "sqlVariableSyntaxOverrides": {},
+    "structureEditorDensity": "compact",
+    "tabGroupCustomizations": {},
+    "tabGroupMode": "none",
+    "tabLayout": "scroll",
+    "tabPlacement": "top",
+    "tabSortMode": "manual",
+    "tableColumnTemplateFields": [],
+    "tableDdlWordWrap": true,
+    "tableFontFamily": "\"Geist Variable Tabular\", \"Geist Variable\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+    "tableFontSize": 13,
+    "tableInfoActiveTab": "ddl",
+    "tableInfoDrawerPinned": false,
+    "tableInfoDrawerWidth": 320,
+    "tableOpenPageSize": 100,
+    "theme": "app",
+    "timeoutInheritanceMigrationVersion": 2,
+    "toolbarItems": {
+      "ai": true,
+      "checkUpdates": true,
+      "dataCompare": true,
+      "dataTransfer": true,
+      "driverManager": true,
+      "exclusiveRightSidebarPanels": true,
+      "github": true,
+      "history": true,
+      "schemaDiff": true,
+      "sqlFile": true,
+      "sqlFileTree": true,
+      "sqlLibrary": true,
+      "theme": true
+    },
+    "uiFontFamily": "\"Geist Variable\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Segoe UI\", system-ui, sans-serif",
+    "uiScale": 1,
+    "updateDownloadSource": "official",
+    "updateNotificationsEnabled": true,
+    "vimModeEnabled": false,
+    "wordWrap": false
+  },
+  "shortcutDefinitions": [
+    {
+      "defaultShortcut": "Mod+Enter",
+      "id": "executeSql",
+      "mac": "Mod+Enter",
+      "other": "Mod+Enter",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Mod+\\",
+      "id": "executeSqlInNewResultTab",
+      "mac": "Mod+\\",
+      "other": "Mod+\\",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Mod+E",
+      "id": "explainSql",
+      "mac": "Mod+E",
+      "other": "Mod+E",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Shift+Mod+F",
+      "id": "formatSql",
+      "mac": "Shift+Mod+F",
+      "other": "Shift+Mod+F",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Mod+Shift+X",
+      "id": "expandSelectStar",
+      "mac": "Mod+Shift+X",
+      "other": "Mod+Shift+X",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Mod+/",
+      "id": "toggleLineComment",
+      "mac": "Mod+/",
+      "other": "Mod+/",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Shift+Alt+A",
+      "id": "toggleBlockComment",
+      "mac": "Shift+Alt+A",
+      "other": "Shift+Alt+A",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Mod+S",
+      "id": "saveSql",
+      "mac": "Mod+S",
+      "other": "Mod+S",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Tab",
+      "id": "acceptCompletion",
+      "mac": "Tab",
+      "other": "Tab",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Alt+/",
+      "id": "triggerCompletion",
+      "mac": "Alt+/",
+      "other": "Alt+/",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "",
+      "id": "indentMore",
+      "mac": "",
+      "other": "",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Shift+Tab",
+      "id": "indentLess",
+      "mac": "Shift+Tab",
+      "other": "Shift+Tab",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Shift+Enter",
+      "id": "insertLineBelow",
+      "mac": "Shift+Enter",
+      "other": "Shift+Enter",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Mod+J",
+      "id": "joinLines",
+      "mac": "Mod+J",
+      "other": "Mod+J",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Mod+D",
+      "id": "duplicateLine",
+      "mac": "Mod+D",
+      "other": "Mod+D",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Shift+Mod+K",
+      "id": "deleteLine",
+      "mac": "Shift+Mod+K",
+      "other": "Shift+Mod+K",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Alt+ArrowUp",
+      "id": "moveLineUp",
+      "mac": "Alt+ArrowUp",
+      "other": "Alt+ArrowUp",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Alt+ArrowDown",
+      "id": "moveLineDown",
+      "mac": "Alt+ArrowDown",
+      "other": "Alt+ArrowDown",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Shift+Alt+ArrowUp",
+      "id": "copyLineUp",
+      "mac": "Shift+Alt+ArrowUp",
+      "other": "Shift+Alt+ArrowUp",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Shift+Alt+ArrowDown",
+      "id": "copyLineDown",
+      "mac": "Shift+Alt+ArrowDown",
+      "other": "Shift+Alt+ArrowDown",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Mod+Z",
+      "id": "undo",
+      "mac": "Mod+Z",
+      "other": "Mod+Z",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Shift+Mod+Z",
+      "id": "redo",
+      "mac": "Shift+Mod+Z",
+      "other": "Shift+Mod+Z",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Mod+A",
+      "id": "selectAll",
+      "mac": "Mod+A",
+      "other": "Mod+A",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Alt+W",
+      "id": "extendSelection",
+      "mac": "Alt+W",
+      "other": "Alt+W",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Ctrl+G",
+      "id": "addNextSelectionOccurrence",
+      "mac": "Ctrl+G",
+      "other": "Alt+J",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Ctrl+Mod+G",
+      "id": "selectAllSelectionOccurrences",
+      "mac": "Ctrl+Mod+G",
+      "other": "Ctrl+Alt+Shift+J",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Shift+Alt+U",
+      "id": "uppercaseSelection",
+      "mac": "Shift+Alt+U",
+      "other": "Shift+Alt+U",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Shift+Alt+L",
+      "id": "lowercaseSelection",
+      "mac": "Shift+Alt+L",
+      "other": "Shift+Alt+L",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Shift+Alt+C",
+      "id": "convertNamingStyle",
+      "mac": "Shift+Alt+C",
+      "other": "Shift+Alt+C",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "",
+      "id": "exPasteSqlInCondition",
+      "mac": "",
+      "other": "",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Mod+.",
+      "id": "toggleFold",
+      "mac": "Mod+.",
+      "other": "Mod+.",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Mod+Shift+D",
+      "id": "editTableStructure",
+      "mac": "Mod+Shift+D",
+      "other": "Mod+Shift+D",
+      "scope": "grid"
+    },
+    {
+      "defaultShortcut": "Mod+D",
+      "id": "copyCurrentRow",
+      "mac": "Mod+D",
+      "other": "Mod+D",
+      "scope": "grid"
+    },
+    {
+      "defaultShortcut": "Delete",
+      "id": "deleteCurrentRow",
+      "mac": "Delete",
+      "other": "Delete",
+      "scope": "grid"
+    },
+    {
+      "defaultShortcut": "",
+      "id": "goToColumn",
+      "mac": "",
+      "other": "",
+      "scope": "grid"
+    },
+    {
+      "defaultShortcut": "",
+      "id": "goToFirstPage",
+      "mac": "",
+      "other": "",
+      "scope": "grid"
+    },
+    {
+      "defaultShortcut": "",
+      "id": "goToPreviousPage",
+      "mac": "",
+      "other": "",
+      "scope": "grid"
+    },
+    {
+      "defaultShortcut": "",
+      "id": "goToNextPage",
+      "mac": "",
+      "other": "",
+      "scope": "grid"
+    },
+    {
+      "defaultShortcut": "",
+      "id": "goToLastPage",
+      "mac": "",
+      "other": "",
+      "scope": "grid"
+    },
+    {
+      "defaultShortcut": "Mod+T",
+      "id": "newQuery",
+      "mac": "Mod+T",
+      "other": "Mod+T",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Mod+,",
+      "id": "openSettings",
+      "mac": "Mod+,",
+      "other": "Mod+,",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Mod+W",
+      "id": "closeTab",
+      "mac": "Mod+W",
+      "other": "Mod+W",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Alt+Mod+W",
+      "id": "closeOtherTabs",
+      "mac": "Alt+Mod+W",
+      "other": "Shift+Alt+W",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Mod+F",
+      "id": "focusSearch",
+      "mac": "Mod+F",
+      "other": "Mod+F",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Mod+P",
+      "id": "quickOpen",
+      "mac": "Mod+P",
+      "other": "Mod+P",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Ctrl+Mod+I",
+      "id": "toggleAiPanel",
+      "mac": "Ctrl+Mod+I",
+      "other": "Ctrl+Alt+I",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Ctrl+Alt+ArrowLeft",
+      "id": "navigateTabHistoryBack",
+      "mac": "Ctrl+Alt+ArrowLeft",
+      "other": "Mod+Alt+ArrowLeft",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Ctrl+Alt+ArrowRight",
+      "id": "navigateTabHistoryForward",
+      "mac": "Ctrl+Alt+ArrowRight",
+      "other": "Mod+Alt+ArrowRight",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Ctrl+Tab",
+      "id": "tabSwitcher",
+      "mac": "Ctrl+Tab",
+      "other": "Ctrl+Tab",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Shift+Mod+[",
+      "id": "switchToPreviousTab",
+      "mac": "Shift+Mod+[",
+      "other": "Shift+Mod+[",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Shift+Mod+]",
+      "id": "switchToNextTab",
+      "mac": "Shift+Mod+]",
+      "other": "Shift+Mod+]",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Mod+1",
+      "id": "switchToTab1",
+      "mac": "Mod+1",
+      "other": "Mod+1",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Mod+2",
+      "id": "switchToTab2",
+      "mac": "Mod+2",
+      "other": "Mod+2",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Mod+3",
+      "id": "switchToTab3",
+      "mac": "Mod+3",
+      "other": "Mod+3",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Mod+4",
+      "id": "switchToTab4",
+      "mac": "Mod+4",
+      "other": "Mod+4",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Mod+5",
+      "id": "switchToTab5",
+      "mac": "Mod+5",
+      "other": "Mod+5",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Mod+6",
+      "id": "switchToTab6",
+      "mac": "Mod+6",
+      "other": "Mod+6",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Mod+7",
+      "id": "switchToTab7",
+      "mac": "Mod+7",
+      "other": "Mod+7",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Mod+8",
+      "id": "switchToTab8",
+      "mac": "Mod+8",
+      "other": "Mod+8",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Mod+9",
+      "id": "switchToTab9",
+      "mac": "Mod+9",
+      "other": "Mod+9",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Mod+=",
+      "id": "zoomInUi",
+      "mac": "Mod+=",
+      "other": "Mod+=",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Mod+-",
+      "id": "zoomOutUi",
+      "mac": "Mod+-",
+      "other": "Mod+-",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Mod+0",
+      "id": "resetUiZoom",
+      "mac": "Mod+0",
+      "other": "Mod+0",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Mod+F",
+      "id": "find",
+      "mac": "Mod+F",
+      "other": "Mod+F",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Mod+R",
+      "id": "replace",
+      "mac": "Mod+R",
+      "other": "Mod+R",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "F5",
+      "id": "refreshData",
+      "mac": "F5",
+      "other": "F5",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "",
+      "id": "toggleResultsPane",
+      "mac": "",
+      "other": "",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Tab",
+      "id": "toggleTranspose",
+      "mac": "Tab",
+      "other": "Tab",
+      "scope": "grid"
+    },
+    {
+      "defaultShortcut": "Escape",
+      "id": "cancelSearch",
+      "mac": "Escape",
+      "other": "Escape",
+      "scope": "search"
+    },
+    {
+      "defaultShortcut": "Mod+B",
+      "id": "toggleSidebar",
+      "mac": "Mod+B",
+      "other": "Mod+B",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Shift+Mod+F12",
+      "id": "toggleZenMode",
+      "mac": "Shift+Mod+F12",
+      "other": "Shift+Mod+F12",
+      "scope": "global"
+    },
+    {
+      "defaultShortcut": "Mod+C",
+      "id": "copySidebarSelection",
+      "mac": "Mod+C",
+      "other": "Mod+C",
+      "scope": "sidebar"
+    },
+    {
+      "defaultShortcut": "Mod+V",
+      "id": "pasteSidebarSelection",
+      "mac": "Mod+V",
+      "other": "Mod+V",
+      "scope": "sidebar"
+    },
+    {
+      "defaultShortcut": "Mod+E",
+      "id": "editSidebarConnection",
+      "mac": "Mod+E",
+      "other": "Mod+E",
+      "scope": "sidebar"
+    },
+    {
+      "defaultShortcut": "Alt",
+      "id": "openDataInNewTab",
+      "inputKind": "modifier-only",
+      "mac": "Alt",
+      "other": "Alt",
+      "scope": "sidebar"
+    },
+    {
+      "defaultShortcut": "Shift+Mod+D",
+      "id": "viewTableDdl",
+      "mac": "Shift+Mod+D",
+      "other": "Shift+Mod+D",
+      "scope": "sidebar"
+    },
+    {
+      "defaultShortcut": "Mod+Shift+A",
+      "id": "sendSelectionToAi",
+      "mac": "Mod+Shift+A",
+      "other": "Mod+Shift+A",
+      "scope": "editor"
+    },
+    {
+      "defaultShortcut": "Shift+Mod+Enter",
+      "id": "sqlIntentionActions",
+      "mac": "Shift+Mod+Enter",
+      "other": "Shift+Mod+Enter",
+      "scope": "editor"
+    }
+  ],
+  "toolbarItems": {
+    "ai": true,
+    "checkUpdates": true,
+    "dataCompare": true,
+    "dataTransfer": true,
+    "driverManager": true,
+    "exclusiveRightSidebarPanels": true,
+    "github": true,
+    "history": true,
+    "schemaDiff": true,
+    "sqlFile": true,
+    "sqlFileTree": true,
+    "sqlLibrary": true,
+    "theme": true
+  }
+}

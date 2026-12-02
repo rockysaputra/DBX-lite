@@ -10,7 +10,7 @@ Prasyarat:
 
 | Alat | Versi | Sumber |
 | --- | --- | --- |
-| Rust | 1.94.1 | `rust-toolchain.toml` (rustup memasangnya otomatis) |
+| Rust | 1.99.1 | `rust-toolchain.toml` (rustup memasangnya otomatis) |
 | Node | >= 22.13 | `package.json` `engines` |
 | pnpm | 10.27.0 | `package.json` `packageManager` |
 | JDK 21 + Gradle wrapper | hanya untuk `agents/` | tidak perlu untuk build Lite biasa |
@@ -82,6 +82,18 @@ Hal yang perlu diketahui tentang test Rust:
   - 6 test di `src-tauri/src/commands/mcp.rs` soal deteksi instalasi pnpm.
   - `query::tests::external_driver_preview_retry_preserves_marker_truncation` di `crates/dbx-core/src/query.rs` (plugin JDBC tiruan timeout 5 detik).
 - Binary test memakan banyak disk: `target/debug` tumbuh sampai 45 GB setelah satu putaran `cargo-test-fast`. Cek ruang kosong sebelum menjalankan, dan hapus `target/debug` sesudahnya kalau perlu.
+
+### Build GPUI (`crates/dbx-gpui`, `crates/dbx-app`)
+
+```bash
+pnpm gpui:check            # node scripts/gpui/check-all.mjs: test script + cek drift
+cargo fmt -p dbx-gpui -p dbx-app --check
+cargo clippy -p dbx-gpui -p dbx-app --all-targets
+cargo test -p dbx-gpui -p dbx-app
+node scripts/gpui/memory-check.mjs --runs 3   # build release, 3 run skenario, ~15 menit
+```
+
+`pnpm gpui:check` menjalankan `node --test scripts/gpui/*.test.mjs` lalu cek drift: tabel i18n (`generate-i18n.mjs --check`), default settings (`export-settings-defaults.mjs --check`), ikon Lucide (`sync-lucide-icons.mjs --check`), fixture paritas editor (`editor-parity.mjs --check`) dan inventori fitur (`check-inventory.mjs`). Kalau ada drift setelah sumber Vue berubah, jalankan script yang sama tanpa `--check` untuk meregenerasi (yang memakai tsx: `TSX_TSCONFIG_PATH=apps/desktop/tsconfig.json node --import tsx scripts/gpui/<script>.mjs`). Belum terpasang di CI atau hook. Selisih yang diketahui dengan Tauri ada di `docs/gpui/parity-gaps.md`.
 
 Hook pre-commit (`.husky/pre-commit`) menjalankan `lint-staged` (oxfmt untuk `apps/desktop/src`) dan `cargo fmt` pada file Rust yang di-stage di `src-tauri`, `crates/dbx-core`, `crates/dbx-web`.
 

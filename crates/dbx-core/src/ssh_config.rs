@@ -28,8 +28,12 @@ pub struct SshConfigHostEntry {
 /// the file does not exist, since that's a normal state for users without
 /// an SSH config.
 pub fn list_hosts() -> Result<Vec<SshConfigHostEntry>, String> {
-    let path = expand_tilde("~/.ssh/config");
-    match std::fs::read_to_string(&path) {
+    list_hosts_at(&expand_tilde("~/.ssh/config"))
+}
+
+/// [`list_hosts`] over an explicit config file (the GPUI tests point it at a temp file).
+pub fn list_hosts_at(path: &str) -> Result<Vec<SshConfigHostEntry>, String> {
+    match std::fs::read_to_string(path) {
         Ok(content) => Ok(parse_ssh_config(&content)),
         Err(err) if err.kind() == std::io::ErrorKind::NotFound => Ok(Vec::new()),
         Err(err) => Err(format!("Failed to read {path}: {err}")),

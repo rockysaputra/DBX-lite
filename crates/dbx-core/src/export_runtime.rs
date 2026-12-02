@@ -2,6 +2,12 @@
 
 use std::future::Future;
 
+/// `compactLocalTimestamp()` (`lib/export/saveTextFile.ts`): the local time as `yyMMddHHmmss`, the
+/// stamp of every export file name. The GPUI app has no chrono of its own.
+pub fn compact_local_timestamp() -> String {
+    chrono::Local::now().format("%y%m%d%H%M%S").to_string()
+}
+
 /// Spawns a long-running export task that interleaves async database fetches
 /// with synchronous row formatting and buffered disk writes.
 ///

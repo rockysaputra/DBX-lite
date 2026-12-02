@@ -14,18 +14,7 @@ pub(crate) async fn run_cancellable<T, F>(
 where
     F: Future<Output = Result<T, String>>,
 {
-    let registered_query =
-        execution_id.as_ref().filter(|id| !id.trim().is_empty()).map(|id| state.running_queries.register(id.clone()));
-    if let Some(query) = registered_query.as_ref() {
-        let token = query.token();
-        tokio::select! {
-            biased;
-            _ = token.cancelled() => Err(dbx_core::query::canceled_error()),
-            result = future => result,
-        }
-    } else {
-        future.await
-    }
+    dbx_app::documents::run_cancellable(state, execution_id.as_deref(), future).await
 }
 
 #[tauri::command]
@@ -33,7 +22,7 @@ pub async fn document_list_databases(
     state: State<'_, Arc<AppState>>,
     connection_id: String,
 ) -> Result<Vec<String>, String> {
-    dbx_core::document_ops::list_databases_core(&state, &connection_id).await
+    dbx_app::documents::list_databases(&state, &connection_id).await
 }
 
 #[tauri::command]
@@ -42,7 +31,7 @@ pub async fn document_list_collections(
     connection_id: String,
     database: String,
 ) -> Result<Vec<CollectionInfo>, String> {
-    dbx_core::document_ops::list_collections_core(&state, &connection_id, &database).await
+    dbx_app::documents::list_collections(&state, &connection_id, &database).await
 }
 
 #[tauri::command]
@@ -62,24 +51,22 @@ pub async fn document_find_documents(
     cursor_pagination: Option<bool>,
     execution_id: Option<String>,
 ) -> Result<DocumentQueryResult, String> {
-    let app = state.inner().clone();
-    run_cancellable(
-        &app,
-        execution_id,
-        dbx_core::document_ops::find_documents_core(
-            &app,
-            &connection_id,
-            &database,
-            &collection,
+    dbx_app::documents::find_documents(
+        &state,
+        &dbx_app::documents::FindRequest {
+            connection_id,
+            database,
+            collection,
             skip,
             limit,
-            filter.as_deref(),
-            projection.as_deref(),
-            sort.as_deref(),
-            collation.as_deref(),
-            cursor.as_deref(),
-            cursor_pagination.unwrap_or(false),
-        ),
+            filter,
+            projection,
+            sort,
+            collation,
+            cursor,
+            cursor_pagination: cursor_pagination.unwrap_or(false),
+            execution_id,
+        },
     )
     .await
 }
@@ -162,28 +149,16 @@ pub async fn document_insert_document(
     routing: Option<String>,
     preserve_bson_types: Option<bool>,
 ) -> Result<String, String> {
-    ensure_connection_writable(&state, &connection_id, "Insert").await?;
-    if preserve_bson_types.unwrap_or(false) {
-        dbx_core::document_ops::insert_document_preserving_bson_types_core(
-            &state,
-            &connection_id,
-            &database,
-            &collection,
-            &doc_json,
-            routing.as_deref(),
-        )
-        .await
-    } else {
-        dbx_core::document_ops::insert_document_core(
-            &state,
-            &connection_id,
-            &database,
-            &collection,
-            &doc_json,
-            routing.as_deref(),
-        )
-        .await
-    }
+    dbx_app::documents::insert_document(
+        &state,
+        &connection_id,
+        &database,
+        &collection,
+        &doc_json,
+        routing.as_deref(),
+        preserve_bson_types.unwrap_or(false),
+    )
+    .await
 }
 
 #[tauri::command]
@@ -196,8 +171,7 @@ pub async fn document_update_document(
     doc_json: String,
     routing: Option<String>,
 ) -> Result<u64, String> {
-    ensure_connection_writable(&state, &connection_id, "Update").await?;
-    dbx_core::document_ops::update_document_core(
+    dbx_app::documents::update_document(
         &state,
         &connection_id,
         &database,
@@ -219,8 +193,7 @@ pub async fn document_delete_document(
     routing: Option<String>,
     document_type: Option<String>,
 ) -> Result<u64, String> {
-    ensure_connection_writable(&state, &connection_id, "Delete").await?;
-    dbx_core::document_ops::delete_document_core_with_type(
+    dbx_app::documents::delete_document(
         &state,
         &connection_id,
         &database,

@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Ada", "note": "x,y" },
+  { "id": 2, "name": "Bo", "note": null },
+  { "id": 3, "name": "Cy", "note": "say \"hi\"" }
+]

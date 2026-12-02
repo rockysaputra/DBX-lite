@@ -11,7 +11,7 @@ if (!["build", "dev", "start"].includes(mode) || flags.some((flag) => flag !== "
 }
 const environment = {
   ...process.env,
-  RUSTUP_TOOLCHAIN: process.env.RUSTUP_TOOLCHAIN || "1.94.1",
+  RUSTUP_TOOLCHAIN: process.env.RUSTUP_TOOLCHAIN || "1.99.1",
   CARGO_PROFILE_DEV_DEBUG: process.env.CARGO_PROFILE_DEV_DEBUG || "0",
   CARGO_INCREMENTAL: process.env.CARGO_INCREMENTAL || "0",
   DBX_DATA_DIR: resolve(process.env.DBX_DATA_DIR || resolve(root, ".dbx-lite-data")),

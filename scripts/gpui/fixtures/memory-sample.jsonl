@@ -1,0 +1,6 @@
+{"run":1,"mark":"idle","physFootprintBytes":192413696,"rssBytes":173172326,"internalBytes":115448218,"compressedBytes":0,"graphicsFootprintBytes":57724109,"heapInUseBytes":76965478,"peakPhysFootprintBytes":192413696}
+{"run":1,"mark":"five-tabs","physFootprintBytes":415550669,"rssBytes":373995602,"internalBytes":249330401,"compressedBytes":0,"graphicsFootprintBytes":124665201,"heapInUseBytes":166220268,"peakPhysFootprintBytes":415550669}
+{"run":2,"mark":"idle","physFootprintBytes":191574835,"rssBytes":172417352,"internalBytes":114944901,"compressedBytes":0,"graphicsFootprintBytes":57472451,"heapInUseBytes":76629934,"peakPhysFootprintBytes":191574835}
+{"run":2,"mark":"five-tabs","physFootprintBytes":408420352,"rssBytes":367578317,"internalBytes":245052211,"compressedBytes":0,"graphicsFootprintBytes":122526106,"heapInUseBytes":163368141,"peakPhysFootprintBytes":408420352}
+{"run":3,"mark":"idle","physFootprintBytes":89443533,"rssBytes":80499180,"internalBytes":53666120,"compressedBytes":0,"graphicsFootprintBytes":26833060,"heapInUseBytes":35777413,"peakPhysFootprintBytes":89443533}
+{"run":3,"mark":"five-tabs","physFootprintBytes":267806310,"rssBytes":241025679,"internalBytes":160683786,"compressedBytes":0,"graphicsFootprintBytes":80341893,"heapInUseBytes":107122524,"peakPhysFootprintBytes":267806310}

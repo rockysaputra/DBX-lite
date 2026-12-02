@@ -1263,6 +1263,9 @@ pub fn pool_error_action(db_type: Option<DatabaseType>, err: &str) -> PoolErrorA
     let lower = err.to_lowercase();
     if db::sqlserver::is_driver_panic_error(err)
         || (is_dbx_query_timeout_error(&lower) && should_discard_pool_after_query_timeout(db_type))
+        // A cancel abandons the TDS response stream mid-flight; the server keeps running the
+        // request (a `WAITFOR` ran its full delay) until the connection is closed.
+        || (err == QUERY_CANCELED && db_type == Some(DatabaseType::SqlServer))
         || is_schema_reset_cleanup_error(&lower)
         || is_postgres_transaction_cleanup_error(&lower)
     {

@@ -872,6 +872,12 @@ fn normalized_json(input: &str) -> Result<String, String> {
     serde_json::to_string(&value).map_err(|error| error.to_string())
 }
 
+/// The filter-text normaliser of the GPUI document browser (`normalizeJsonArgument`): shell regex literals and
+/// constructors become extended JSON and the text is re-emitted as strict JSON.
+pub fn normalize_json_argument(input: &str) -> Result<String, String> {
+    normalized_json(input)
+}
+
 struct ShellRegexLiteral {
     end: usize,
     pattern: String,
@@ -1456,6 +1462,39 @@ fn split_top_level(source: &str) -> Vec<String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// `packages/app-tests/mongoShellCommand.test.ts:761-815`: the same inputs, the same results (no divergence found).
+    #[test]
+    fn normalize_json_argument_handles_regex_classes_flags_and_comments() {
+        let parse = |src: &str| serde_json::from_str::<Value>(&normalize_json_argument(src).expect("normalises")).unwrap();
+        assert_eq!(
+            parse("{\n    pattern: /a\\/b[/:：]/mi,\n    url: \"https://example.com/a/b\",\n    note: \"// remains text\",\n    // slash comments remain comments\n    active: true\n  }"),
+            serde_json::json!({
+                "pattern": {"$regularExpression": {"pattern": "a\\/b[/:：]", "options": "im"}},
+                "url": "https://example.com/a/b",
+                "note": "// remains text",
+                "active": true
+            })
+        );
+        assert_eq!(
+            parse("{\n    block: /* explain the pattern */ /block/i,\n    line: // explain the next pattern\n      /line/m\n  }"),
+            serde_json::json!({
+                "block": {"$regularExpression": {"pattern": "block", "options": "i"}},
+                "line": {"$regularExpression": {"pattern": "line", "options": "m"}}
+            })
+        );
+        assert_eq!(
+            parse("{\n    global: /value/g,\n    sticky: /value/yd,\n    verbose: /value/givs\n  }"),
+            serde_json::json!({
+                "global": {"$regularExpression": {"pattern": "value", "options": ""}},
+                "sticky": {"$regularExpression": {"pattern": "value", "options": ""}},
+                "verbose": {"$regularExpression": {"pattern": "value", "options": "is"}}
+            })
+        );
+        for src in ["{pattern: /unterminated}", "{pattern: /value/ii}", "{pattern: /value/q}"] {
+            assert!(normalize_json_argument(src).is_err(), "{src}");
+        }
+    }
 
     #[test]
     fn parses_find_with_compass_syntax_and_chain() {
